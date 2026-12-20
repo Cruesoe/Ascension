@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <Ascension.Quests.QuestHoldDef>
+    <defName>Asc_QuestHolds_VanillaQuestsExpandedDroneFactory</defName>
+    <holds>
+      <li>
+        <quest>VQE_DroneScrapyard</quest>
+        <era>Industrial</era>
+      </li>
+    </holds>
+  </Ascension.Quests.QuestHoldDef>
+</Defs>

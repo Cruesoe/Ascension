@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <Ascension.Quests.QuestHoldDef>
+    <defName>Asc_QuestHolds_VanillaQuestsExpandedCryptoforge</defName>
+    <holds>
+      <li>
+        <quest>VQE_Cryptoforge_Chapter1</quest>
+        <era>Medieval</era>
+        <firstDelayDays>0~60</firstDelayDays>
+      </li>
+    </holds>
+  </Ascension.Quests.QuestHoldDef>
+</Defs>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <Ascension.Quests.QuestHoldDef>
+    <defName>Asc_QuestHolds_Royalty</defName>
+    <holds>
+      <li>
+        <quest>BuildMonument_Basic</quest>
+        <era>Medieval</era>
+      </li>
+      <li>
+        <quest>BuildMonument_TimeProtect</quest>
+        <era>Medieval</era>
+      </li>
+      <li>
+        <quest>Hospitality_Refugee</quest>
+        <era>Medieval</era>
+      </li>
+      <li>
+        <quest>Hospitality_Joiners</quest>
+        <era>Medieval</era>
+      </li>
+      <li>
+        <quest>Hospitality_Prisoners</quest>
+        <era>Medieval</era>
+      </li>
+    </holds>
+  </Ascension.Quests.QuestHoldDef>
+</Defs>

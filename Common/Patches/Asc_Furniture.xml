@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="Bed"]/costList</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>/Defs/ThingDef[defName="Bed"]/costList/Cloth</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName="Bed"]/costList/Cloth</xpath>
+        <value>
+          <Cloth>40</Cloth>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ThingDef[defName="Bed"]/costList</xpath>
+        <value>
+          <Cloth>40</Cloth>
+        </value>
+      </nomatch>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="Bed"]</xpath>
+      <value>
+        <costList>
+          <Cloth>40</Cloth>
+        </costList>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="DoubleBed"]/costList</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>/Defs/ThingDef[defName="DoubleBed"]/costList/Cloth</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName="DoubleBed"]/costList/Cloth</xpath>
+        <value>
+          <Cloth>40</Cloth>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ThingDef[defName="DoubleBed"]/costList</xpath>
+        <value>
+          <Cloth>40</Cloth>
+        </value>
+      </nomatch>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="DoubleBed"]</xpath>
+      <value>
+        <costList>
+          <Cloth>40</Cloth>
+        </costList>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="HospitalBed"]/costList</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>/Defs/ThingDef[defName="HospitalBed"]/costList/Cloth</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName="HospitalBed"]/costList/Cloth</xpath>
+        <value>
+          <Cloth>40</Cloth>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ThingDef[defName="HospitalBed"]/costList</xpath>
+        <value>
+          <Cloth>40</Cloth>
+        </value>
+      </nomatch>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="HospitalBed"]</xpath>
+      <value>
+        <costList>
+          <Cloth>40</Cloth>
+        </costList>
+      </value>
+    </nomatch>
+  </Operation>
+  <!-- Vanilla hides these from the architect once the colony is past Neolithic -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="HoopstoneRing"]/maxTechLevelToBuild</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>/Defs/ThingDef[defName="HoopstoneRing"]/maxTechLevelToBuild</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="GameOfUrBoard"]/maxTechLevelToBuild</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>/Defs/ThingDef[defName="GameOfUrBoard"]/maxTechLevelToBuild</xpath>
+    </match>
+  </Operation>
+</Patch>

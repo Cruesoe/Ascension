@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="Apparel_KidWarMask"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="Apparel_KidWarMask"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="Apparel_KidWarMask"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="Apparel_KidWarMask"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite>Asc_Tribalwear</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="Apparel_KidWarMask"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite>Asc_Tribalwear</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="Apparel_KidWarMask"]</xpath>
+            <value>
+              <recipeMaker>
+                <researchPrerequisite>Asc_Tribalwear</researchPrerequisite>
+              </recipeMaker>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]</xpath>
+    <value>
+      <li Class="Ascension.Quests.QuestOnResearchExtension">
+        <questDef>MechanitorShip</questDef>
+        <delayHours>2</delayHours>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/MapGeneratorDef[defName="Base_Player"]/genSteps/li[text()="AncientExostriderRemains"]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>Defs/MapGeneratorDef[defName="Base_Player"]/genSteps/li[text()="AncientExostriderRemains"]</xpath>
+    </match>
+  </Operation>
+</Patch>

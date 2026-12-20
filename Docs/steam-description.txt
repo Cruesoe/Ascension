@@ -1,0 +1,30 @@
+[b]Ascension rebuilds the research tree era by era and makes your colony earn each new one.[/b]
+
+Research opens one era at a time, and each era ends in a gateway that takes the whole colony forward.
+
+[h2]Features[/h2]
+[list]
+[*]Every era ends in a gateway: a research project that opens once every project of its era is finished, and moves your colony into the next era when done.
+[*]Research from later eras stays locked until its gateway is done, shown with a padlock and a tooltip naming the gateway.
+[*]A gateway's card shows how much of its era is finished, and its tooltip lists what's left.
+[*]Some quests wait for the right era: ancient complexes, quest chains and court events don't arrive before your colony is ready for them.
+[*]A scenario that starts above the first era asks whether the research of earlier eras comes finished or stays open.
+[*]With Vanilla Factions Expanded - Tribals, gateways replace its era advancement rituals, and each new era still brings its cornerstone points. Without it, Ascension adds the basic tribal research itself.
+[/list]
+
+[h2]Settings[/h2]
+[list]
+[*][b]Research cost by era[/b]: a multiplier for each era's research costs. 1 by default.
+[*][b]Gateway costs[/b]: each gateway's cost. Twice the dearest project of the era it leaves by default.
+[*][b]Quests held until an era[/b]: switch each held quest off or move it to another era, or hold any other quest.
+[/list]
+
+[h2]Compatibility[/h2]
+Not compatible with the Progression or ProgressionLESS mods, Node Research, Pacing Manager or Research: Unified, which all change the same research.
+Start a new save.
+
+[h2]Credits[/h2]
+Thanks to [b]ferny[/b] for the Progression mods, Node Research and Pacing Manager, which inspired it.
+
+[h2]Discord[/h2]
+Questions, bug reports and suggestions are welcome on [url=https://discord.gg/3Sfwq5C7np]Discord[/url].

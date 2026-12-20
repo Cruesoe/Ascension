@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ResearchProjectDef>
+    <defName>Asc_PrimitiveHygiene</defName>
+    <label>primitive hygiene</label>
+    <description>Build the basics of hygiene without plumbing: pit latrines, burn pits for fecal sludge, water wells for manual collection, water tubs for washing and drinking, bath mats, stall doors, and litter boxes, troughs and bowls for animals.</description>
+    <baseCost>150</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <researchViewX>10.00</researchViewX>
+    <researchViewY>4.00</researchViewY>
+    <prerequisites>
+      <li>Asc_Construction</li>
+      <li>Asc_Carpentry</li>
+    </prerequisites>
+    <tags>
+      <li>ClassicStart</li>
+    </tags>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Asc_Showers</defName>
+    <label>showers</label>
+    <description>Build showers and shower stalls that use water supplied by water towers. They can be heated via plumbed hot water tanks and do not require a sewage outlet.\n65L per wash</description>
+    <baseCost>150</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>13.00</researchViewX>
+    <researchViewY>5.00</researchViewY>
+    <prerequisites>
+      <li MayRequire="dubwise.dubsbadhygiene">Plumbing</li>
+    </prerequisites>
+  </ResearchProjectDef>
+</Defs>

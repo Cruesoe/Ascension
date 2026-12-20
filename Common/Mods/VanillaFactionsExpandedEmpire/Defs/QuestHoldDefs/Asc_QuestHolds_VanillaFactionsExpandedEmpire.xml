@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <Ascension.Quests.QuestHoldDef>
+    <defName>Asc_QuestHolds_VanillaFactionsExpandedEmpire</defName>
+    <holds>
+      <li>
+        <quest>VFEE_NobleVisit</quest>
+        <era>Medieval</era>
+      </li>
+      <li>
+        <quest>VFEE_GrandBall</quest>
+        <era>Medieval</era>
+      </li>
+      <li>
+        <quest>VFEE_ArtExhibit</quest>
+        <era>Medieval</era>
+      </li>
+      <li>
+        <quest>VFEE_Parade</quest>
+        <era>Medieval</era>
+      </li>
+      <li>
+        <quest>VFEE_DeserterHideout</quest>
+        <era>Medieval</era>
+      </li>
+    </holds>
+  </Ascension.Quests.QuestHoldDef>
+</Defs>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ResearchProjectDef>
+    <defName>Asc_Flintlock</defName>
+    <label>flintlock</label>
+    <description>Craft compact firearms with spark-lock mechanisms for faster close-range shots.</description>
+    <baseCost>500</baseCost>
+    <techLevel>Medieval</techLevel>
+    <researchViewX>4.00</researchViewX>
+    <researchViewY>1.40</researchViewY>
+    <prerequisites>
+      <li MayRequire="oskarpotocki.vfe.medieval2">Asc_MatchlockGuns</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Asc_GreatSwords</defName>
+    <label>great swords</label>
+    <description>Forge bastard swords, claymores, rapiers and other masterwork blades.</description>
+    <baseCost>300</baseCost>
+    <techLevel>Medieval</techLevel>
+    <researchViewX>4.00</researchViewX>
+    <researchViewY>4.20</researchViewY>
+    <prerequisites>
+      <li>Asc_Swords</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Asc_LeatherArmor</defName>
+    <label>leather armor</label>
+    <description>Learn how to sew together plates of leather to create sturdy, durable armor.</description>
+    <baseCost>500</baseCost>
+    <techLevel>Medieval</techLevel>
+    <researchViewX>1.00</researchViewX>
+    <researchViewY>0.15</researchViewY>
+    <prerequisites>
+      <li>Asc_TailorBench</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Asc_MatchlockGuns</defName>
+    <label>matchlock guns</label>
+    <description>Craft arquebuses and muskets fired by a slow match.</description>
+    <baseCost>600</baseCost>
+    <techLevel>Medieval</techLevel>
+    <researchViewX>3.00</researchViewX>
+    <researchViewY>0.70</researchViewY>
+    <prerequisites>
+      <li MayRequire="oskarpotocki.vfe.medieval2">VFEM2_Matchlocks</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Asc_WarAxes</defName>
+    <label>war axes</label>
+    <description>Forge halberds and heavy war axes.</description>
+    <baseCost>300</baseCost>
+    <techLevel>Medieval</techLevel>
+    <researchViewX>4.00</researchViewX>
+    <researchViewY>3.50</researchViewY>
+    <prerequisites>
+      <li MayRequireAnyOf="oskarpotocki.vfe.medieval2,vanillaexpanded.vwe">Asc_GreatAxes</li>
+    </prerequisites>
+  </ResearchProjectDef>
+</Defs>

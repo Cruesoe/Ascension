@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <Ascension.Quests.QuestHoldDef>
+    <defName>Asc_QuestHolds_AlphaCrafts</defName>
+    <holds>
+      <li>
+        <quest>AC_ArtisanTradeRequest</quest>
+        <era>Medieval</era>
+      </li>
+    </holds>
+  </Ascension.Quests.QuestHoldDef>
+</Defs>

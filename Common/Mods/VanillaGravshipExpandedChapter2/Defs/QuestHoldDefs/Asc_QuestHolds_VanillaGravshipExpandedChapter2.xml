@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <Ascension.Quests.QuestHoldDef>
+    <defName>Asc_QuestHolds_VanillaGravshipExpandedChapter2</defName>
+    <holds>
+      <li>
+        <quest>VGE_OpportunitySite_VacstoneMeteor</quest>
+        <era>Spacer</era>
+      </li>
+      <li>
+        <quest>VGE_OpportunitySite_DerelictGravship</quest>
+        <era>Spacer</era>
+      </li>
+      <li>
+        <quest>VGE_OpportunitySite_DormantWarplatform</quest>
+        <era>Spacer</era>
+      </li>
+      <li>
+        <quest>VGE_OpportunitySite_GravshipHusk</quest>
+        <era>Spacer</era>
+      </li>
+      <li>
+        <quest>VGE_OpportunitySite_InfestedAsteroid</quest>
+        <era>Spacer</era>
+      </li>
+    </holds>
+  </Ascension.Quests.QuestHoldDef>
+</Defs>

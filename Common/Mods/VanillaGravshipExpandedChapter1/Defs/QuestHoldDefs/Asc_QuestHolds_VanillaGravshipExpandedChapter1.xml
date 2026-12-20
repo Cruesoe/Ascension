@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <Ascension.Quests.QuestHoldDef>
+    <defName>Asc_QuestHolds_VanillaGravshipExpandedChapter1</defName>
+    <holds>
+      <li>
+        <quest>VGE_OpportunitySite_SolidCoreAsteroid</quest>
+        <era>Spacer</era>
+      </li>
+    </holds>
+  </Ascension.Quests.QuestHoldDef>
+</Defs>

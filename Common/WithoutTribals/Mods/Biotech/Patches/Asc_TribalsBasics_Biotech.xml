@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Plant_Toxipotato"]/plant</xpath>
+    <value>
+      <sowResearchPrerequisites>
+        <li>Asc_Agriculture</li>
+      </sowResearchPrerequisites>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="Crib"]/researchPrerequisites</xpath>
+    <value>
+      <researchPrerequisites>
+        <li>Asc_Furniture</li>
+      </researchPrerequisites>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="Apparel_KidTribal"]/recipeMaker/researchPrerequisite</xpath>
+    <value>
+      <researchPrerequisite>Asc_Tribalwear</researchPrerequisite>
+    </value>
+  </Operation>
+</Patch>

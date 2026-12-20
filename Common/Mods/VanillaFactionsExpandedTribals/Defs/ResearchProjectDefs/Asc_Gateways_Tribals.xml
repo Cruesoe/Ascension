@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ResearchProjectDef>
+    <defName>Asc_Gateway_Neolithic</defName>
+    <label>neolithic ascension</label>
+    <description>Gather what your people have learned into a way of life. Your colony enters the neolithic era, and its research opens. Opens once every animal project is finished.</description>
+    <baseCost>1000</baseCost>
+    <techLevel>Animal</techLevel>
+    <tab>Main</tab>
+    <modExtensions>
+      <li Class="Ascension.Eras.GatewayExtension">
+        <targetLevel>Neolithic</targetLevel>
+      </li>
+    </modExtensions>
+  </ResearchProjectDef>
+</Defs>

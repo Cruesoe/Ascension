@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Ascension_NeedsGateway>Needs {0}, which opens the {1} era.</Ascension_NeedsGateway>
+  <Ascension_NoGateway>Opens when the colony reaches the {0} era.</Ascension_NoGateway>
+  <Ascension_GatewayNeeds>Opens once every {0} project is finished. {1} left:</Ascension_GatewayNeeds>
+  <Ascension_AndMore>and {0} more</Ascension_AndMore>
+  <Ascension_NewEraTitle>The {0} era</Ascension_NewEraTitle>
+  <Ascension_NewEraText>Your colony has entered the {0} era. Its research is open, starting with:</Ascension_NewEraText>
+  <Ascension_StartQuestionTitle>Earlier eras</Ascension_StartQuestionTitle>
+  <Ascension_StartQuestion>This scenario starts in the {0} era. Complete all research from earlier eras?\n\nIf you don't, it stays open to research at any time, and the next era's gateway needs it finished.</Ascension_StartQuestion>
+  <Ascension_ResearchToUnlock>Needs {0} researched.</Ascension_ResearchToUnlock>
+  <Ascension_WorkTypeUnlock>{0} work</Ascension_WorkTypeUnlock>
+  <Ascension_SowNeedsResearch>needs {0} researched</Ascension_SowNeedsResearch>
+  <Ascension_CostsHeading>Research cost by era</Ascension_CostsHeading>
+  <Ascension_CostsHint>Each project's cost is multiplied by its era's multiplier.</Ascension_CostsHint>
+  <Ascension_EraRow>{0}: {1} projects, {2} points</Ascension_EraRow>
+  <Ascension_GatewaysHeading>Gateway costs</Ascension_GatewaysHeading>
+  <Ascension_GatewayCostTip>Default: {0}, twice the dearest project of the era it leaves.</Ascension_GatewayCostTip>
+  <Ascension_RestartNeeded>Cost changes apply when you restart the game.</Ascension_RestartNeeded>
+  <Ascension_QuestsHeading>Quests held until an era</Ascension_QuestsHeading>
+  <Ascension_QuestsHint>A held quest doesn't come until the colony reaches its era. Untick one to let it come at any time.</Ascension_QuestsHint>
+  <Ascension_AddQuest>Hold another quest</Ascension_AddQuest>
+
+</LanguageData>

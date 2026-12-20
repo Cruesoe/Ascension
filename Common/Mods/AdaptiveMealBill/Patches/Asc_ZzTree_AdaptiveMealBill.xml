@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/AdaptiveMealBill.AdaptiveRecipeDef[defName="CookMealFineBulk_Adaptive"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/AdaptiveMealBill.AdaptiveRecipeDef[defName="CookMealFineBulk_Adaptive"]/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/AdaptiveMealBill.AdaptiveRecipeDef[defName="CookMealFineBulk_Adaptive"]/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Asc_FineMeals</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/AdaptiveMealBill.AdaptiveRecipeDef[defName="CookMealFineBulk_Adaptive"]</xpath>
+            <value>
+              <researchPrerequisite>Asc_FineMeals</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/AdaptiveMealBill.AdaptiveRecipeDef[defName="CookMealFine_Adaptive"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/AdaptiveMealBill.AdaptiveRecipeDef[defName="CookMealFine_Adaptive"]/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/AdaptiveMealBill.AdaptiveRecipeDef[defName="CookMealFine_Adaptive"]/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Asc_FineMeals</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/AdaptiveMealBill.AdaptiveRecipeDef[defName="CookMealFine_Adaptive"]</xpath>
+            <value>
+              <researchPrerequisite>Asc_FineMeals</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/AdaptiveMealBill.AdaptiveRecipeDef[defName="CookMealLavishBulk_Adaptive"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/AdaptiveMealBill.AdaptiveRecipeDef[defName="CookMealLavishBulk_Adaptive"]/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/AdaptiveMealBill.AdaptiveRecipeDef[defName="CookMealLavishBulk_Adaptive"]/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Asc_LavishMeals</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/AdaptiveMealBill.AdaptiveRecipeDef[defName="CookMealLavishBulk_Adaptive"]</xpath>
+            <value>
+              <researchPrerequisite>Asc_LavishMeals</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/AdaptiveMealBill.AdaptiveRecipeDef[defName="CookMealLavish_Adaptive"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/AdaptiveMealBill.AdaptiveRecipeDef[defName="CookMealLavish_Adaptive"]/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/AdaptiveMealBill.AdaptiveRecipeDef[defName="CookMealLavish_Adaptive"]/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Asc_LavishMeals</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/AdaptiveMealBill.AdaptiveRecipeDef[defName="CookMealLavish_Adaptive"]</xpath>
+            <value>
+              <researchPrerequisite>Asc_LavishMeals</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

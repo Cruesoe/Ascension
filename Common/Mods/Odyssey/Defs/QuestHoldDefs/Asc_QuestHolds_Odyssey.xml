@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <Ascension.Quests.QuestHoldDef>
+    <defName>Asc_QuestHolds_Odyssey</defName>
+    <holds>
+      <li>
+        <quest>SurveySite</quest>
+        <era>Industrial</era>
+      </li>
+      <li>
+        <quest>GravshipWreckage</quest>
+        <era>Industrial</era>
+      </li>
+      <li>
+        <quest>OrbitalFugitive</quest>
+        <era>Industrial</era>
+      </li>
+      <li>
+        <quest>OpportunitySite_AlphaThrumbo_Giver</quest>
+        <era>Industrial</era>
+      </li>
+      <li>
+        <quest>OpportunitySite_AncientComplex_Giver</quest>
+        <era>Industrial</era>
+      </li>
+      <li>
+        <quest>OpportunitySite_BanditCamp_Giver</quest>
+        <era>Industrial</era>
+      </li>
+      <li>
+        <quest>OpportunitySite_ItemStash_Giver</quest>
+        <era>Industrial</era>
+      </li>
+      <li>
+        <quest>GravEngine</quest>
+        <era>Spacer</era>
+      </li>
+    </holds>
+  </Ascension.Quests.QuestHoldDef>
+</Defs>

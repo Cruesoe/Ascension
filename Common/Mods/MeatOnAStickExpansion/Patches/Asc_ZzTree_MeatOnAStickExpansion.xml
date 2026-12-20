@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/RecipeDef[defName="CookBlendedMeatOnAStick"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="CookBlendedMeatOnAStick"]/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="CookBlendedMeatOnAStick"]/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Asc_Fire</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="CookBlendedMeatOnAStick"]</xpath>
+            <value>
+              <researchPrerequisite>Asc_Fire</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/RecipeDef[defName="CookBlendedMeatOnAStick4"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="CookBlendedMeatOnAStick4"]/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="CookBlendedMeatOnAStick4"]/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Asc_Fire</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="CookBlendedMeatOnAStick4"]</xpath>
+            <value>
+              <researchPrerequisite>Asc_Fire</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/RecipeDef[defName="CookFishOnAStick"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="CookFishOnAStick"]/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="CookFishOnAStick"]/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Asc_Fire</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="CookFishOnAStick"]</xpath>
+            <value>
+              <researchPrerequisite>Asc_Fire</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/RecipeDef[defName="CookFishOnAStick4"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="CookFishOnAStick4"]/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="CookFishOnAStick4"]/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Asc_Fire</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="CookFishOnAStick4"]</xpath>
+            <value>
+              <researchPrerequisite>Asc_Fire</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/RecipeDef[defName="CookFruitOnAStick"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="CookFruitOnAStick"]/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="CookFruitOnAStick"]/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Asc_Fire</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="CookFruitOnAStick"]</xpath>
+            <value>
+              <researchPrerequisite>Asc_Fire</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/RecipeDef[defName="CookFruitOnAStick4"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="CookFruitOnAStick4"]/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="CookFruitOnAStick4"]/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Asc_Fire</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="CookFruitOnAStick4"]</xpath>
+            <value>
+              <researchPrerequisite>Asc_Fire</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/RecipeDef[defName="CookFungusOnAStick"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="CookFungusOnAStick"]/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="CookFungusOnAStick"]/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Asc_Fire</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="CookFungusOnAStick"]</xpath>
+            <value>
+              <researchPrerequisite>Asc_Fire</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/RecipeDef[defName="CookFungusOnAStick4"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="CookFungusOnAStick4"]/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="CookFungusOnAStick4"]/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Asc_Fire</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="CookFungusOnAStick4"]</xpath>
+            <value>
+              <researchPrerequisite>Asc_Fire</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/RecipeDef[defName="CookLittleMeatOnAStick"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="CookLittleMeatOnAStick"]/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="CookLittleMeatOnAStick"]/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Asc_Fire</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="CookLittleMeatOnAStick"]</xpath>
+            <value>
+              <researchPrerequisite>Asc_Fire</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/RecipeDef[defName="CookLittleMeatOnAStick4"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="CookLittleMeatOnAStick4"]/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="CookLittleMeatOnAStick4"]/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Asc_Fire</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="CookLittleMeatOnAStick4"]</xpath>
+            <value>
+              <researchPrerequisite>Asc_Fire</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/RecipeDef[defName="CookVegOnAStick"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="CookVegOnAStick"]/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="CookVegOnAStick"]/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Asc_Fire</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="CookVegOnAStick"]</xpath>
+            <value>
+              <researchPrerequisite>Asc_Fire</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/RecipeDef[defName="CookVegOnAStick4"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="CookVegOnAStick4"]/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="CookVegOnAStick4"]/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Asc_Fire</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="CookVegOnAStick4"]</xpath>
+            <value>
+              <researchPrerequisite>Asc_Fire</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/RecipeDef[defName="chrisb_Craft_moas_sticks"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="chrisb_Craft_moas_sticks"]/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="chrisb_Craft_moas_sticks"]/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Asc_Fire</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="chrisb_Craft_moas_sticks"]</xpath>
+            <value>
+              <researchPrerequisite>Asc_Fire</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

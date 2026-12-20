@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <Ascension.Quests.QuestHoldDef>
+    <defName>Asc_QuestHolds_BetterTradersGuild</defName>
+    <holds>
+      <li>
+        <quest>BTG_SmugglersDen</quest>
+        <era>Industrial</era>
+      </li>
+      <li>
+        <quest>BTG_TradeRequest</quest>
+        <era>Industrial</era>
+      </li>
+    </holds>
+  </Ascension.Quests.QuestHoldDef>
+</Defs>

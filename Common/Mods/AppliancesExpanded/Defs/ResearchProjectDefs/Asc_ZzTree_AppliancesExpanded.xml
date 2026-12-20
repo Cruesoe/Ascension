@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ResearchProjectDef>
+    <defName>Asc_ChemfuelAppliances</defName>
+    <label>Chemfuel appliances</label>
+    <description>Build chemfuel-powered smelters and crematoriums.</description>
+    <baseCost>700</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>4.00</researchViewX>
+    <researchViewY>8.20</researchViewY>
+    <prerequisites>
+      <li>Smithing</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Asc_ChemfuelHeater</defName>
+    <label>Chemfuel heater</label>
+    <description>Build chemfuel heaters for warm rooms without relying on the power grid.</description>
+    <baseCost>400</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>24.00</researchViewX>
+    <researchViewY>6.00</researchViewY>
+    <prerequisites>
+      <li>AirConditioning</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Asc_ChemfuelLights</defName>
+    <label>Chemfuel lights</label>
+    <description>Build chemfuel-powered lamps, floodlights, sun lamps, wall lights and braziers.</description>
+    <baseCost>300</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>3.00</researchViewX>
+    <researchViewY>8.20</researchViewY>
+    <prerequisites>
+      <li>Asc_Furniture</li>
+      <li>Smithing</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Asc_ChemfuelStove</defName>
+    <label>Chemfuel stove</label>
+    <description>Learn to build a chemfuel-powered stove connected to modern chemfuel systems.</description>
+    <baseCost>500</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>12.00</researchViewX>
+    <researchViewY>7.50</researchViewY>
+    <prerequisites>
+      <li>Asc_FueledStove</li>
+      <li>Electricity</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Asc_Turbines</defName>
+    <label>turbines</label>
+    <description>Build turbojet generators. Although cumbersome, they produce a lot of power: wood-fired turbines are refueled by hand, chemfuel turbines through chemfuel pipes, and with helixien gas, gas turbines through the gas pipe network.</description>
+    <baseCost>1000</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>31.65</researchViewX>
+    <researchViewY>0.65</researchViewY>
+    <prerequisites>
+      <li>Fabrication</li>
+      <li MayRequire="vanillaexpanded.vfepower">VFE_IndustrialGenerators</li>
+    </prerequisites>
+  </ResearchProjectDef>
+</Defs>

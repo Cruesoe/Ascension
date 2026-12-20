@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="sbz_Fridge"]/building/maxItemsInCell</xpath>
+    <value>
+      <maxItemsInCell>6</maxItemsInCell>
+    </value>
+  </Operation>
+  <!-- Item graphics for the raised capacity -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/AdaptiveStorage.GraphicsDef[defName="sbz_FridgeASF"]/itemGraphics</xpath>
+    <value>
+      <itemGraphics>
+        <columns>
+          <c0>
+            <rows>
+              <r0>
+                <stackBehaviour>Stack</stackBehaviour>
+                <stackOffset>(0,-0.05,0.12)</stackOffset>
+                <stackOffsetEast>(0,-0.02,0.08)</stackOffsetEast>
+                <stackOffsetWest>(0,-0.02,0.08)</stackOffsetWest>
+                <stackOffsetSouth>(0,0,0)</stackOffsetSouth>
+                <drawOffset>(0,0.6,0.15)</drawOffset>
+                <drawOffsetEast>(-0.1,0.1,0.15)</drawOffsetEast>
+                <drawOffsetWest>(0.1,0.1,0.15)</drawOffsetWest>
+                <drawOffsetSouth>(0,0,1000)</drawOffsetSouth>
+                <drawScale>0.5</drawScale>
+                <rotation>0</rotation>
+              </r0>
+            </rows>
+          </c0>
+        </columns>
+      </itemGraphics>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="sbz_LargeFridge"]/building/maxItemsInCell</xpath>
+    <value>
+      <maxItemsInCell>6</maxItemsInCell>
+    </value>
+  </Operation>
+</Patch>

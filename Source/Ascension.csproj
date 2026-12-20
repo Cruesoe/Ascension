@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net10.0</TargetFrameworks>
+    <RootNamespace>Ascension</RootNamespace>
+    <AssemblyName>Ascension</AssemblyName>
+    <Nullable>disable</Nullable>
+    <UseHarmony>true</UseHarmony>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ResearchProjectDef>
+    <defName>Asc_AdvancedMechRepairStation</defName>
+    <label>Advanced mech repair station</label>
+    <description>Build a powered station that repairs large mechanoids. The mechanoid enters the station to undergo repairs.</description>
+    <baseCost>4000</baseCost>
+    <techLevel>Ultra</techLevel>
+    <researchViewX>19.00</researchViewX>
+    <researchViewY>12.80</researchViewY>
+    <prerequisites>
+      <li MayRequire="mortis.apexmechanoids">ApexMechtech</li>
+      <li MayRequire="mortis.apexmechanoids">Asc_MechFacilities</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Asc_ApexCombatMechs</defName>
+    <label>Apex combat mechs</label>
+    <description>Gestate the haze, lasher and pulse combat mechanoids.</description>
+    <baseCost>2000</baseCost>
+    <techLevel>Ultra</techLevel>
+    <researchViewX>16.00</researchViewX>
+    <researchViewY>11.40</researchViewY>
+    <prerequisites>
+      <li MayRequire="mortis.apexmechanoids">AdvancedMechtech</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Asc_ApexHeavyMechs</defName>
+    <label>Apex heavy mechs</label>
+    <description>Gestate the aegis, dynamo, mantis and maul heavy mechanoids.</description>
+    <baseCost>4000</baseCost>
+    <techLevel>Ultra</techLevel>
+    <researchViewX>18.00</researchViewX>
+    <researchViewY>11.40</researchViewY>
+    <prerequisites>
+      <li MayRequire="mortis.apexmechanoids">ApexMechtech</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Asc_ApexMediumMechs</defName>
+    <label>Apex medium mechs</label>
+    <description>Gestate the javelin and siren mechanoids.</description>
+    <baseCost>4000</baseCost>
+    <techLevel>Ultra</techLevel>
+    <researchViewX>18.00</researchViewX>
+    <researchViewY>12.80</researchViewY>
+    <prerequisites>
+      <li MayRequire="mortis.apexmechanoids">ApexMechtech</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Asc_ApexSupportMechs</defName>
+    <label>Apex support mechs</label>
+    <description>Gestate the frostivus, tinker and vassal support mechanoids.</description>
+    <baseCost>2000</baseCost>
+    <techLevel>Ultra</techLevel>
+    <researchViewX>16.00</researchViewX>
+    <researchViewY>12.10</researchViewY>
+    <prerequisites>
+      <li MayRequire="mortis.apexmechanoids">AdvancedMechtech</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Asc_ApexUltraHeavyMechs</defName>
+    <label>Apex ultra-heavy mechs</label>
+    <description>Gestate the gazer, ravager and ingestor ultra-heavy mechanoids.</description>
+    <baseCost>4000</baseCost>
+    <techLevel>Ultra</techLevel>
+    <researchViewX>18.00</researchViewX>
+    <researchViewY>12.10</researchViewY>
+    <prerequisites>
+      <li MayRequire="mortis.apexmechanoids">ApexMechtech</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Asc_CommanderMechs</defName>
+    <label>Commander mechs</label>
+    <description>Gestate the celerus, dominus and terminus commander mechanoids.</description>
+    <baseCost>4000</baseCost>
+    <techLevel>Ultra</techLevel>
+    <researchViewX>18.00</researchViewX>
+    <researchViewY>10.70</researchViewY>
+    <prerequisites>
+      <li MayRequire="mortis.apexmechanoids">ApexMechtech</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Asc_CommanderWeapons</defName>
+    <label>Commander weapons</label>
+    <description>Craft the skipblade, dominion psy-spear and severing blade from commander mechanoid technology.</description>
+    <baseCost>4000</baseCost>
+    <techLevel>Ultra</techLevel>
+    <researchViewX>19.00</researchViewX>
+    <researchViewY>10.70</researchViewY>
+    <prerequisites>
+      <li MayRequire="mortis.apexmechanoids">Asc_CommanderMechs</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Asc_Conquerors</defName>
+    <label>Conquerors</label>
+    <description>Gestate conqueror infantry mechanoids armed with blasters, carbines or spitters.</description>
+    <baseCost>2000</baseCost>
+    <techLevel>Ultra</techLevel>
+    <researchViewX>16.00</researchViewX>
+    <researchViewY>10.70</researchViewY>
+    <prerequisites>
+      <li MayRequire="mortis.apexmechanoids">AdvancedMechtech</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Asc_GazerEmplacement</defName>
+    <label>Gazer emplacement</label>
+    <description>Build a reinforced fixed laser emplacement around a salvaged gazer ocular emitter. When manually aimed within its frontal firing arc, it releases a devastating sun ray beam at extreme power cost.</description>
+    <baseCost>2000</baseCost>
+    <techLevel>Ultra</techLevel>
+    <researchViewX>17.00</researchViewX>
+    <researchViewY>12.10</researchViewY>
+    <prerequisites>
+      <li MayRequire="mortis.apexmechanoids">AdvancedMechtech</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Asc_MechFacilities</defName>
+    <label>Mech facilities</label>
+    <description>Build mech repair stations, stasis chambers, gestator amplifiers and purifier stations.</description>
+    <baseCost>2000</baseCost>
+    <techLevel>Ultra</techLevel>
+    <researchViewX>17.00</researchViewX>
+    <researchViewY>10.70</researchViewY>
+    <prerequisites>
+      <li MayRequire="mortis.apexmechanoids">AdvancedMechtech</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Asc_MechmancerPack</defName>
+    <label>Mechmancer pack</label>
+    <description>Manufacture a mechmancer pack, an advanced bandwidth-expansion utility pack that can deploy independent satellite mechanoids.</description>
+    <baseCost>4000</baseCost>
+    <techLevel>Ultra</techLevel>
+    <researchViewX>20.00</researchViewX>
+    <researchViewY>11.40</researchViewY>
+    <prerequisites>
+      <li MayRequire="mortis.apexmechanoids">Asc_MechmancerSuit</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Asc_MechmancerSuit</defName>
+    <label>Mechmancer suit</label>
+    <description>Manufacture a mechmancer suit and matching helmet, power-assisted mechanitor armor that greatly expands bandwidth while providing serious protection.</description>
+    <baseCost>4000</baseCost>
+    <techLevel>Ultra</techLevel>
+    <researchViewX>19.00</researchViewX>
+    <researchViewY>11.40</researchViewY>
+    <prerequisites>
+      <li MayRequire="mortis.apexmechanoids">ApexMechtech</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Asc_PlasmaWhip</defName>
+    <label>Plasma whip</label>
+    <description>Manufacture a plasma whip inspired by the Lasher mechanoid's weapon. It can damage and stun multiple targets at once, making it useful for holding back enemies at close range.</description>
+    <baseCost>2000</baseCost>
+    <techLevel>Ultra</techLevel>
+    <researchViewX>17.00</researchViewX>
+    <researchViewY>11.40</researchViewY>
+    <prerequisites>
+      <li MayRequire="mortis.apexmechanoids">Asc_ApexCombatMechs</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Asc_Solus</defName>
+    <label>Solus</label>
+    <description>Manufacture a reinforced gamma-ray emitter that produces a dense, destructive energy ball which discharges into nearby targets and ignites its surroundings.</description>
+    <baseCost>4000</baseCost>
+    <techLevel>Ultra</techLevel>
+    <researchViewX>19.00</researchViewX>
+    <researchViewY>12.10</researchViewY>
+    <prerequisites>
+      <li MayRequire="mortis.apexmechanoids">ApexMechtech</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+  </ResearchProjectDef>
+</Defs>

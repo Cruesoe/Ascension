@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <Ascension.Quests.QuestHoldDef>
+    <defName>Asc_QuestHolds_VanillaQuestsExpandedAncients</defName>
+    <holds>
+      <li>
+        <quest>VQE_AncientLabComplex</quest>
+        <era>Medieval</era>
+        <firstDelayDays>0~30</firstDelayDays>
+      </li>
+    </holds>
+  </Ascension.Quests.QuestHoldDef>
+</Defs>

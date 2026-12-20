@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ResearchProjectDef>
+    <defName>Asc_CombatDrones</defName>
+    <label>Combat drones</label>
+    <description>Assemble battle and turret drones.</description>
+    <baseCost>900</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>7.00</researchViewX>
+    <researchViewY>6.60</researchViewY>
+    <prerequisites>
+      <li MayRequire="ludeon.rimworld.odyssey">HunterDrones</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Asc_WorkDrones</defName>
+    <label>Work drones</label>
+    <description>Assemble hauler, miner and broadcaster drones.</description>
+    <baseCost>900</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>7.00</researchViewX>
+    <researchViewY>5.90</researchViewY>
+    <prerequisites>
+      <li MayRequire="vanillaquestsexpanded.dronefactory">VQE_Dronetech</li>
+    </prerequisites>
+  </ResearchProjectDef>
+</Defs>

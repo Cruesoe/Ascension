@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <Ascension.Quests.QuestHoldDef>
+    <defName>Asc_QuestHolds_VanillaFactionsExpandedDeserters</defName>
+    <holds>
+      <li>
+        <quest>VFED_AerodroneStation</quest>
+        <era>Industrial</era>
+      </li>
+      <li>
+        <quest>VFED_ControlStationRaid</quest>
+        <era>Industrial</era>
+      </li>
+      <li>
+        <quest>VFED_ImperialConvoy</quest>
+        <era>Industrial</era>
+      </li>
+      <li>
+        <quest>VFED_ShuttleStagingPost</quest>
+        <era>Industrial</era>
+      </li>
+      <li>
+        <quest>VFED_SupplyDepotRaid</quest>
+        <era>Industrial</era>
+      </li>
+      <li>
+        <quest>VFED_TechprinterDemolition</quest>
+        <era>Industrial</era>
+      </li>
+      <li>
+        <quest>VFED_ImperialUnderfarmRaid</quest>
+        <era>Industrial</era>
+      </li>
+      <li>
+        <quest>VFED_PlotMission</quest>
+        <era>Industrial</era>
+      </li>
+    </holds>
+  </Ascension.Quests.QuestHoldDef>
+</Defs>

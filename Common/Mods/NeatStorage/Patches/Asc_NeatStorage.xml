@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[@Name="sbzCrateBase"]/building/maxItemsInCell</xpath>
+    <value>
+      <maxItemsInCell>8</maxItemsInCell>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="sbz_TextileRack"]/building/maxItemsInCell</xpath>
+    <value>
+      <maxItemsInCell>15</maxItemsInCell>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="sbz_Safe"]/building/maxItemsInCell</xpath>
+    <value>
+      <maxItemsInCell>18</maxItemsInCell>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="sbz_Safe"]/statBases/MaxHitPoints</xpath>
+    <value>
+      <MaxHitPoints>5000</MaxHitPoints>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <success>Always</success>
+    <xpath>Defs/ThingDef[defName="sbz_Safe"]/stuffCategories</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="sbz_Safe"]/stuffCategories</xpath>
+      <value>
+        <stuffCategories>
+          <li>Metallic</li>
+        </stuffCategories>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="sbz_Safe"]</xpath>
+      <value>
+        <stuffCategories>
+          <li>Metallic</li>
+        </stuffCategories>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <success>Always</success>
+    <xpath>Defs/ThingDef[defName="sbz_Safe"]/costStuffCount</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="sbz_Safe"]/costStuffCount</xpath>
+      <value>
+        <costStuffCount>200</costStuffCount>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="sbz_Safe"]</xpath>
+      <value>
+        <costStuffCount>200</costStuffCount>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <success>Always</success>
+    <xpath>Defs/ThingDef[defName="sbz_Safe"]/costList</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>Defs/ThingDef[defName="sbz_Safe"]/costList</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="sbz_Drum"]/building/maxItemsInCell</xpath>
+    <value>
+      <maxItemsInCell>15</maxItemsInCell>
+    </value>
+  </Operation>
+  <!-- Crates take everything except food, meals, corpses and chunks -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="sbz_MidCrate"]</xpath>
+    <value>
+      <building>
+        <fixedStorageSettings>
+          <filter>
+            <disallowNotEverStorable>true</disallowNotEverStorable>
+            <categories Inherit="False">
+              <li>Root</li>
+            </categories>
+            <disallowedCategories Inherit="False">
+              <li>Foods</li>
+              <li>FoodMeals</li>
+              <li>Corpses</li>
+              <li>Chunks</li>
+            </disallowedCategories>
+          </filter>
+        </fixedStorageSettings>
+      </building>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="sbz_MiniPallet"]</xpath>
+    <value>
+      <building>
+        <maxItemsInCell>6</maxItemsInCell>
+        <fixedStorageSettings>
+          <filter>
+            <disallowNotEverStorable>true</disallowNotEverStorable>
+            <categories Inherit="False">
+              <li>Root</li>
+            </categories>
+          </filter>
+        </fixedStorageSettings>
+      </building>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="sbz_HalfPallet"]</xpath>
+    <value>
+      <building>
+        <maxItemsInCell>6</maxItemsInCell>
+        <fixedStorageSettings>
+          <filter>
+            <disallowNotEverStorable>true</disallowNotEverStorable>
+            <categories Inherit="False">
+              <li>Root</li>
+            </categories>
+          </filter>
+        </fixedStorageSettings>
+      </building>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="sbz_Pallet"]</xpath>
+    <value>
+      <building>
+        <maxItemsInCell>6</maxItemsInCell>
+        <fixedStorageSettings>
+          <filter>
+            <disallowNotEverStorable>true</disallowNotEverStorable>
+            <categories Inherit="False">
+              <li>Root</li>
+            </categories>
+          </filter>
+        </fixedStorageSettings>
+      </building>
+    </value>
+  </Operation>
+  <!-- Drums take raw resources and food only -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="sbz_Drum"]/building/fixedStorageSettings/filter</xpath>
+    <value>
+      <filter>
+        <disallowNotEverStorable>true</disallowNotEverStorable>
+        <categories Inherit="False">
+          <li>ResourcesRaw</li>
+          <li>Foods</li>
+        </categories>
+      </filter>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/AdaptiveStorage.GraphicsDef[defName="sbz_TextileRackASF"]/graphics/li[3]/minimumStackCount</xpath>
+    <value>
+      <minimumStackCount>3</minimumStackCount>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/AdaptiveStorage.GraphicsDef[defName="sbz_TextileRackASF"]/graphics/li[4]/minimumStackCount</xpath>
+    <value>
+      <minimumStackCount>5</minimumStackCount>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/AdaptiveStorage.GraphicsDef[defName="sbz_TextileRackASF"]/graphics/li[5]/minimumStackCount</xpath>
+    <value>
+      <minimumStackCount>7</minimumStackCount>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/AdaptiveStorage.GraphicsDef[defName="sbz_TextileRackASF"]/graphics/li[6]/minimumStackCount</xpath>
+    <value>
+      <minimumStackCount>10</minimumStackCount>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/AdaptiveStorage.GraphicsDef[defName="sbz_TextileRackASF"]/graphics/li[7]/minimumStackCount</xpath>
+    <value>
+      <minimumStackCount>13</minimumStackCount>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/AdaptiveStorage.GraphicsDef[defName="sbz_TextileRackASF"]/itemGraphics</xpath>
+    <value>
+      <itemGraphics>
+        <columns>
+          <c0>
+            <rows>
+              <r0>
+                <stackBehaviour>Stack</stackBehaviour>
+                <stackOffset>(0,0.25,0.07)</stackOffset>
+                <drawOffset>(0,0,-0.2)</drawOffset>
+                <drawScale>0.5</drawScale>
+                <rotation>45</rotation>
+              </r0>
+              <r1>
+                <stackBehaviour>Stack</stackBehaviour>
+                <stackOffset>(0,0.25,0.07)</stackOffset>
+                <drawOffset>(0,0,0.1)</drawOffset>
+                <drawScale>0.5</drawScale>
+                <rotation>45</rotation>
+              </r1>
+              <r2>
+                <stackBehaviour>Stack</stackBehaviour>
+                <stackOffset>(0,0.25,0.07)</stackOffset>
+                <drawOffset>(0,0,0.4)</drawOffset>
+                <drawScale>0.5</drawScale>
+                <rotation>45</rotation>
+              </r2>
+            </rows>
+          </c0>
+        </columns>
+      </itemGraphics>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[@Name="sbzWeaponRackBase"]/costStuffCount</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[@Name="sbzWeaponRackBase"]/costStuffCount</xpath>
+      <value>
+        <costStuffCount>50</costStuffCount>
+      </value>
+    </match>
+  </Operation>
+</Patch>

@@ -1,0 +1,19 @@
+using Ascension.Quests;
+using RimWorld;
+using Verse;
+
+namespace Ascension.Eras;
+
+public static class Ascend
+{
+    public static void To(TechLevel target, bool showWindow)
+    {
+        GameComponent_Ascension game = GameComponent_Ascension.Instance;
+        if (game == null || ColonyEra.Current >= target)
+            return;
+        game.SetLevel(target);
+        QuestHolds.Release();
+        if (showWindow)
+            Find.WindowStack.Add(new Dialog_NewEra(target));
+    }
+}

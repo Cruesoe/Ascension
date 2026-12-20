@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ResearchProjectDef>
+    <defName>Asc_MedievalStorage</defName>
+    <label>medieval storage</label>
+    <description>Build wooden crates, barrels, chests, strongboxes and meat hooks to store resources.</description>
+    <baseCost>400</baseCost>
+    <techLevel>Medieval</techLevel>
+    <researchViewX>1.00</researchViewX>
+    <researchViewY>10.30</researchViewY>
+    <prerequisites>
+      <li>Asc_BasicStorage</li>
+      <li>Asc_Architecture</li>
+    </prerequisites>
+  </ResearchProjectDef>
+</Defs>

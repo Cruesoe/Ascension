@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <Ascension.Quests.QuestHoldDef>
+    <defName>Asc_QuestHolds_VanillaFactionsExpandedMedieval2</defName>
+    <holds>
+      <li>
+        <quest>VFEM2_OpportunitySite_SiegeCamp</quest>
+        <era>Medieval</era>
+      </li>
+      <li>
+        <quest>VFEM2_OpportunitySite_Skirmish</quest>
+        <era>Medieval</era>
+      </li>
+    </holds>
+  </Ascension.Quests.QuestHoldDef>
+</Defs>

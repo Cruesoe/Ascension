@@ -1,0 +1,50 @@
+$ErrorActionPreference = 'Stop'
+$root = Split-Path $PSScriptRoot -Parent
+$failures = New-Object System.Collections.Generic.List[string]
+
+if (-not (Test-Path (Join-Path $root '1.7\Assemblies\Ascension.dll'))) { $failures.Add('1.7\Assemblies\Ascension.dll is missing') }
+[xml]$about = [IO.File]::ReadAllText((Join-Path $root 'About\About.xml'))
+$versions = @($about.ModMetaData.supportedVersions.li)
+if ($versions.Count -ne 1 -or $versions[0] -ne '1.7') { $failures.Add("About.xml supportedVersions should list only 1.7, not $($versions -join ', ')") }
+$incompatible = @($about.ModMetaData.incompatibleWith.li)
+foreach ($id in 'cruesoe.research.unified', 'ferny.noderesearch', 'ferny.pacingmanager', 'ferny.progressioncore') { if ($incompatible -notcontains $id) { $failures.Add("About.xml incompatibleWith does not list $id") } }
+
+# Every def Ascension defines carries its prefix
+$ownTypes = 'ResearchProjectDef', 'ThingDef', 'Ascension.Quests.QuestHoldDef', 'Ascension.Tree.ReplacedProjectsDef'
+$gateways = @{}
+foreach ($file in Get-ChildItem (Join-Path $root 'Common') -Recurse -Filter '*.xml' | Where-Object { $_.FullName -match '\\Defs\\' }) {
+    [xml]$x = [IO.File]::ReadAllText($file.FullName)
+    foreach ($def in $x.Defs.ChildNodes) {
+        if ($def.NodeType -ne 'Element' -or $ownTypes -notcontains $def.get_Name()) { continue }
+        $name = $def.SelectSingleNode('defName').InnerText
+        if (-not $name.StartsWith('Asc_')) { $failures.Add("$($file.Name): $name lacks the Asc_ prefix") }
+        $gateway = $def.SelectSingleNode("modExtensions/li[@Class='Ascension.Eras.GatewayExtension']/targetLevel")
+        if ($gateway) { $gateways[$gateway.InnerText] = $name }
+    }
+    foreach ($hold in $x.SelectNodes('//holds/li')) {
+        if ($hold.era -notin 'Neolithic', 'Medieval', 'Industrial', 'Spacer', 'Ultra', 'Archotech') { $failures.Add("$($file.Name): $($hold.quest) is held until unknown era '$($hold.era)'") }
+    }
+}
+foreach ($era in 'Neolithic', 'Medieval', 'Industrial', 'Spacer', 'Ultra', 'Archotech') {
+    if ($gateways[$era] -ne "Asc_Gateway_$era") { $failures.Add("No gateway into $era") }
+}
+
+# A file at the same path in two load folders replaces the other
+[xml]$loadFolders = [IO.File]::ReadAllText((Join-Path $root 'LoadFolders.xml'))
+$owner = @{}
+foreach ($li in $loadFolders.SelectNodes('/loadFolders/v1.7/li')) {
+    $folder = Join-Path $root ($li.InnerText.Trim().TrimStart('/'))
+    if (-not (Test-Path $folder)) { $failures.Add("LoadFolders.xml lists missing folder $($li.InnerText)"); continue }
+    foreach ($file in Get-ChildItem $folder -Recurse -File -Include '*.xml' | Where-Object { $_.FullName.Substring($folder.Length) -match '^\\(Defs|Patches)\\' }) {
+        $rel = $file.FullName.Substring($folder.Length).ToLowerInvariant()
+        if ($owner.ContainsKey($rel) -and $owner[$rel] -ne $li.InnerText) { $failures.Add("$rel is in both $($owner[$rel]) and $($li.InnerText)") }
+        $owner[$rel] = $li.InnerText
+    }
+}
+
+# Translation keys use the mod's prefix
+[xml]$keys = [IO.File]::ReadAllText((Join-Path $root 'Languages\English\Keyed\Ascension.xml'))
+foreach ($k in $keys.LanguageData.ChildNodes) { if ($k.NodeType -eq 'Element' -and -not $k.get_Name().StartsWith('Ascension_')) { $failures.Add("Translation key $($k.get_Name()) lacks the Ascension_ prefix") } }
+
+if ($failures.Count) { $failures | ForEach-Object { Write-Host "FAIL: $_" }; throw "$($failures.Count) check(s) failed" }
+"Test-All: $($gateways.Count) gateways, all checks passed"
