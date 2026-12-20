@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="VAE_CasualWear"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="VAE_CasualWear"]/tab</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="VAE_CasualWear"]/tab</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="VAE_CasualWear"]</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="VAE_CasualWear"]/researchViewX</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="VAE_CasualWear"]/researchViewX</xpath>
+            <value>
+              <researchViewX>21</researchViewX>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="VAE_CasualWear"]</xpath>
+            <value>
+              <researchViewX>21</researchViewX>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="VAE_CasualWear"]/researchViewY</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="VAE_CasualWear"]/researchViewY</xpath>
+            <value>
+              <researchViewY>2.1</researchViewY>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="VAE_CasualWear"]</xpath>
+            <value>
+              <researchViewY>2.1</researchViewY>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="VAE_FormalWear"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="VAE_FormalWear"]/tab</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="VAE_FormalWear"]/tab</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="VAE_FormalWear"]</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="VAE_FormalWear"]/researchViewX</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="VAE_FormalWear"]/researchViewX</xpath>
+            <value>
+              <researchViewX>28</researchViewX>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="VAE_FormalWear"]</xpath>
+            <value>
+              <researchViewX>28</researchViewX>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="VAE_FormalWear"]/researchViewY</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="VAE_FormalWear"]/researchViewY</xpath>
+            <value>
+              <researchViewY>2.1</researchViewY>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="VAE_FormalWear"]</xpath>
+            <value>
+              <researchViewY>2.1</researchViewY>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="VAE_MilitaryClothing"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="VAE_MilitaryClothing"]/tab</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="VAE_MilitaryClothing"]/tab</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="VAE_MilitaryClothing"]</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="VAE_MilitaryClothing"]/researchViewX</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="VAE_MilitaryClothing"]/researchViewX</xpath>
+            <value>
+              <researchViewX>28</researchViewX>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="VAE_MilitaryClothing"]</xpath>
+            <value>
+              <researchViewX>28</researchViewX>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="VAE_MilitaryClothing"]/researchViewY</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="VAE_MilitaryClothing"]/researchViewY</xpath>
+            <value>
+              <researchViewY>3.5</researchViewY>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="VAE_MilitaryClothing"]</xpath>
+            <value>
+              <researchViewY>3.5</researchViewY>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="VAE_SterileAttire"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="VAE_SterileAttire"]/tab</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="VAE_SterileAttire"]/tab</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="VAE_SterileAttire"]</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="VAE_SterileAttire"]/researchViewX</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="VAE_SterileAttire"]/researchViewX</xpath>
+            <value>
+              <researchViewX>21</researchViewX>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="VAE_SterileAttire"]</xpath>
+            <value>
+              <researchViewX>21</researchViewX>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="VAE_SterileAttire"]/researchViewY</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="VAE_SterileAttire"]/researchViewY</xpath>
+            <value>
+              <researchViewY>2.8</researchViewY>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="VAE_SterileAttire"]</xpath>
+            <value>
+              <researchViewY>2.8</researchViewY>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="VAE_WorkAttire"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="VAE_WorkAttire"]/tab</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="VAE_WorkAttire"]/tab</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="VAE_WorkAttire"]</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="VAE_WorkAttire"]/researchViewX</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="VAE_WorkAttire"]/researchViewX</xpath>
+            <value>
+              <researchViewX>21</researchViewX>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="VAE_WorkAttire"]</xpath>
+            <value>
+              <researchViewX>21</researchViewX>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="VAE_WorkAttire"]/researchViewY</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="VAE_WorkAttire"]/researchViewY</xpath>
+            <value>
+              <researchViewY>3.5</researchViewY>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="VAE_WorkAttire"]</xpath>
+            <value>
+              <researchViewY>3.5</researchViewY>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

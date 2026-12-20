@@ -9,7 +9,6 @@
     <researchViewX>5.00</researchViewX>
     <researchViewY>2.10</researchViewY>
     <prerequisites>
-      <li MayRequire="vanillaexpanded.vwe">VWE_HeavyWeapons</li>
       <li>PrecisionRifling</li>
     </prerequisites>
     <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
@@ -152,7 +151,6 @@
     <researchViewX>7.00</researchViewX>
     <researchViewY>2.80</researchViewY>
     <prerequisites>
-      <li MayRequire="vanillaexpanded.vwe">VWE_HeavyWeapons</li>
       <li>Mortars</li>
     </prerequisites>
     <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>

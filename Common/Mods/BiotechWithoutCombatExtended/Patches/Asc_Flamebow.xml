@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Flamebow"]/recipeMaker/researchPrerequisite</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="Flamebow"]/recipeMaker/researchPrerequisite</xpath>
+      <value>
+        <researchPrerequisite>Asc_Flamebow</researchPrerequisite>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="Flamebow"]/recipeMaker[not(@IsNull)]</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Flamebow"]/recipeMaker</xpath>
+        <value>
+          <researchPrerequisite>Asc_Flamebow</researchPrerequisite>
+        </value>
+      </match>
+      <!-- Biotech makes the flamebow uncraftable (recipeMaker IsNull); give it the short bow's recipe and cost -->
+      <nomatch Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="Flamebow"]/recipeMaker[@IsNull="True"]</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationReplace">
+              <xpath>Defs/ThingDef[defName="Flamebow"]/recipeMaker</xpath>
+              <value>
+                <recipeMaker>
+                  <researchPrerequisite>Asc_Flamebow</researchPrerequisite>
+                  <recipeUsers>
+                    <li>CraftingSpot</li>
+                  </recipeUsers>
+                  <skillRequirements>
+                    <Crafting>2</Crafting>
+                  </skillRequirements>
+                </recipeMaker>
+              </value>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>Defs/ThingDef[defName="Flamebow"]/statBases</xpath>
+              <value>
+                <WorkToMake>2400</WorkToMake>
+              </value>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>Defs/ThingDef[defName="Flamebow"]</xpath>
+              <value>
+                <costList>
+                  <WoodLog>30</WoodLog>
+                </costList>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </nomatch>
+    </nomatch>
+  </Operation>
+</Patch>

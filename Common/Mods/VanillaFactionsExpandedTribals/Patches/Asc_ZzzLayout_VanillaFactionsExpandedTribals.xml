@@ -1,0 +1,731 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Neolithic"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Neolithic"]/tab</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Neolithic"]/tab</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Neolithic"]</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Neolithic"]/researchViewX</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Neolithic"]/researchViewX</xpath>
+            <value>
+              <researchViewX>5</researchViewX>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Neolithic"]</xpath>
+            <value>
+              <researchViewX>5</researchViewX>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Neolithic"]/researchViewY</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Neolithic"]/researchViewY</xpath>
+            <value>
+              <researchViewY>4.2</researchViewY>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Neolithic"]</xpath>
+            <value>
+              <researchViewY>4.2</researchViewY>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Agriculture"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Agriculture"]/tab</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Agriculture"]/tab</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Agriculture"]</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Agriculture"]/researchViewX</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Agriculture"]/researchViewX</xpath>
+            <value>
+              <researchViewX>1</researchViewX>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Agriculture"]</xpath>
+            <value>
+              <researchViewX>1</researchViewX>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Agriculture"]/researchViewY</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Agriculture"]/researchViewY</xpath>
+            <value>
+              <researchViewY>0</researchViewY>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Agriculture"]</xpath>
+            <value>
+              <researchViewY>0</researchViewY>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_AnimalHandling"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_AnimalHandling"]/tab</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_AnimalHandling"]/tab</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_AnimalHandling"]</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_AnimalHandling"]/researchViewX</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_AnimalHandling"]/researchViewX</xpath>
+            <value>
+              <researchViewX>1</researchViewX>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_AnimalHandling"]</xpath>
+            <value>
+              <researchViewX>1</researchViewX>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_AnimalHandling"]/researchViewY</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_AnimalHandling"]/researchViewY</xpath>
+            <value>
+              <researchViewY>0.7</researchViewY>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_AnimalHandling"]</xpath>
+            <value>
+              <researchViewY>0.7</researchViewY>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Bow"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Bow"]/tab</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Bow"]/tab</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Bow"]</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Bow"]/researchViewX</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Bow"]/researchViewX</xpath>
+            <value>
+              <researchViewX>3</researchViewX>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Bow"]</xpath>
+            <value>
+              <researchViewX>3</researchViewX>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Bow"]/researchViewY</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Bow"]/researchViewY</xpath>
+            <value>
+              <researchViewY>0.7</researchViewY>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Bow"]</xpath>
+            <value>
+              <researchViewY>0.7</researchViewY>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Construction"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Construction"]/tab</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Construction"]/tab</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Construction"]</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Construction"]/researchViewX</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Construction"]/researchViewX</xpath>
+            <value>
+              <researchViewX>2</researchViewX>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Construction"]</xpath>
+            <value>
+              <researchViewX>2</researchViewX>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Construction"]/researchViewY</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Construction"]/researchViewY</xpath>
+            <value>
+              <researchViewY>1.4</researchViewY>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Construction"]</xpath>
+            <value>
+              <researchViewY>1.4</researchViewY>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Cultivation"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Cultivation"]/tab</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Cultivation"]/tab</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Cultivation"]</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Cultivation"]/researchViewX</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Cultivation"]/researchViewX</xpath>
+            <value>
+              <researchViewX>2</researchViewX>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Cultivation"]</xpath>
+            <value>
+              <researchViewX>2</researchViewX>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Cultivation"]/researchViewY</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Cultivation"]/researchViewY</xpath>
+            <value>
+              <researchViewY>0</researchViewY>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Cultivation"]</xpath>
+            <value>
+              <researchViewY>0</researchViewY>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Culture"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Culture"]/tab</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Culture"]/tab</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Culture"]</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Culture"]/researchViewX</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Culture"]/researchViewX</xpath>
+            <value>
+              <researchViewX>4</researchViewX>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Culture"]</xpath>
+            <value>
+              <researchViewX>4</researchViewX>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Culture"]/researchViewY</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Culture"]/researchViewY</xpath>
+            <value>
+              <researchViewY>0</researchViewY>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Culture"]</xpath>
+            <value>
+              <researchViewY>0</researchViewY>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Fire"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Fire"]/tab</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Fire"]/tab</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Fire"]</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Fire"]/researchViewX</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Fire"]/researchViewX</xpath>
+            <value>
+              <researchViewX>0</researchViewX>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Fire"]</xpath>
+            <value>
+              <researchViewX>0</researchViewX>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Fire"]/researchViewY</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Fire"]/researchViewY</xpath>
+            <value>
+              <researchViewY>0</researchViewY>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Fire"]</xpath>
+            <value>
+              <researchViewY>0</researchViewY>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Furniture"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Furniture"]/tab</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Furniture"]/tab</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Furniture"]</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Furniture"]/researchViewX</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Furniture"]/researchViewX</xpath>
+            <value>
+              <researchViewX>3</researchViewX>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Furniture"]</xpath>
+            <value>
+              <researchViewX>3</researchViewX>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Furniture"]/researchViewY</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Furniture"]/researchViewY</xpath>
+            <value>
+              <researchViewY>1.4</researchViewY>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Furniture"]</xpath>
+            <value>
+              <researchViewY>1.4</researchViewY>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Hunting"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Hunting"]/tab</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Hunting"]/tab</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Hunting"]</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Hunting"]/researchViewX</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Hunting"]/researchViewX</xpath>
+            <value>
+              <researchViewX>1</researchViewX>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Hunting"]</xpath>
+            <value>
+              <researchViewX>1</researchViewX>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Hunting"]/researchViewY</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Hunting"]/researchViewY</xpath>
+            <value>
+              <researchViewY>1.4</researchViewY>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Hunting"]</xpath>
+            <value>
+              <researchViewY>1.4</researchViewY>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Medicine"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Medicine"]/tab</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Medicine"]/tab</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Medicine"]</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Medicine"]/researchViewX</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Medicine"]/researchViewX</xpath>
+            <value>
+              <researchViewX>3</researchViewX>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Medicine"]</xpath>
+            <value>
+              <researchViewX>3</researchViewX>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Medicine"]/researchViewY</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Medicine"]/researchViewY</xpath>
+            <value>
+              <researchViewY>0</researchViewY>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Medicine"]</xpath>
+            <value>
+              <researchViewY>0</researchViewY>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Mining"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Mining"]/tab</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Mining"]/tab</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Mining"]</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Mining"]/researchViewX</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Mining"]/researchViewX</xpath>
+            <value>
+              <researchViewX>1</researchViewX>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Mining"]</xpath>
+            <value>
+              <researchViewX>1</researchViewX>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Mining"]/researchViewY</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Mining"]/researchViewY</xpath>
+            <value>
+              <researchViewY>2.1</researchViewY>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Mining"]</xpath>
+            <value>
+              <researchViewY>2.1</researchViewY>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Tribalwear"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Tribalwear"]/tab</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Tribalwear"]/tab</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Tribalwear"]</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Tribalwear"]/researchViewX</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Tribalwear"]/researchViewX</xpath>
+            <value>
+              <researchViewX>0</researchViewX>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Tribalwear"]</xpath>
+            <value>
+              <researchViewX>0</researchViewX>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Tribalwear"]/researchViewY</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Tribalwear"]/researchViewY</xpath>
+            <value>
+              <researchViewY>0.7</researchViewY>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Tribalwear"]</xpath>
+            <value>
+              <researchViewY>0.7</researchViewY>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Weapons"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Weapons"]/tab</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Weapons"]/tab</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Weapons"]</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Weapons"]/researchViewX</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Weapons"]/researchViewX</xpath>
+            <value>
+              <researchViewX>2</researchViewX>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Weapons"]</xpath>
+            <value>
+              <researchViewX>2</researchViewX>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Weapons"]/researchViewY</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Weapons"]/researchViewY</xpath>
+            <value>
+              <researchViewY>0.7</researchViewY>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Weapons"]</xpath>
+            <value>
+              <researchViewY>0.7</researchViewY>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

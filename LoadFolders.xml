@@ -14,6 +14,7 @@
     <li IfModActive="scpchemfuel.appliances">Common/Mods/AppliancesExpanded</li>
     <li IfModActive="shunter.bettertradersguild">Common/Mods/BetterTradersGuild</li>
     <li IfModActive="Ludeon.RimWorld.Biotech">Common/Mods/Biotech</li>
+    <li IfModActive="Ludeon.RimWorld.Biotech" IfModNotActive="CETeam.CombatExtended">Common/Mods/BiotechWithoutCombatExtended</li>
     <li IfModActive="sbz.Bookcase">Common/Mods/Bookcase</li>
     <li IfModActive="WhoUp.TweakingThey.BalanceRn">Common/Mods/BuffsNNerfsForTheGenericAmmoExperience</li>
     <li IfModActive="ferny.CaptureExpansion">Common/Mods/CaptureExpansion</li>
@@ -85,9 +86,18 @@
     <li IfModActive="OskarPotocki.VanillaVehiclesExpanded">Common/Mods/VanillaVehiclesExpanded</li>
     <li IfModActive="OskarPotocki.VanillaVehiclesExpandedTier3">Common/Mods/VanillaVehiclesExpandedTier3</li>
     <li IfModActive="VanillaExpanded.VWE">Common/Mods/VanillaWeaponsExpanded</li>
+    <li IfModActive="VanillaExpanded.VWE" IfModNotActive="CETeam.CombatExtended">Common/Mods/VanillaWeaponsExpandedWithoutCombatExtended</li>
     <li IfModActive="VanillaExpanded.VWETB">Common/Mods/VanillaWeaponsExpandedTribal</li>
     <li IfModActive="Argon.VCEmp">Common/Mods/VCECarnivoreVegetarianMealsPatch</li>
     <li IfModActive="Shavius.Oreno.VFE.DubsBadHygiene">Common/Mods/VFEProductionFarmingDubsBadHygienePatches</li>
+    <li IfModActive="CETeam.CombatExtendedMelee">Common/Mods/CombatExtendedMelee</li>
+    <li IfModActive="LoveyDovey.FeralMating.WithFoxgirlWife">Common/Mods/ExoticToysForCombatExtended</li>
+    <li IfModActive="ReGrowth.BOTR.Core">Common/Mods/ReGrowth2</li>
+    <li IfModActive="Rosalina.Mating.Press">Common/Mods/TheGenericAmmoExperienceForCombatExtended</li>
+    <li IfModActive="VanillaExpanded.VARME">Common/Mods/VanillaArmorExpanded</li>
+    <li IfModActive="VanillaExpanded.VBrewECandT">Common/Mods/VanillaBrewingExpandedCoffeesAndTeas</li>
+    <li IfModActive="VanillaExpanded.VPlantsEMore">Common/Mods/VanillaPlantsExpandedMorePlants</li>
+    <li IfModActive="VanillaExpanded.Recycling">Common/Mods/VanillaRecyclingExpanded</li>
     <li IfModNotActive="OskarPotocki.VFE.Tribals">Common/WithoutTribals</li>
     <li IfModActive="Ludeon.RimWorld.Biotech" IfModNotActive="OskarPotocki.VFE.Tribals">Common/WithoutTribals/Mods/Biotech</li>
     <li IfModActive="Ludeon.RimWorld.Ideology" IfModNotActive="OskarPotocki.VFE.Tribals">Common/WithoutTribals/Mods/Ideology</li>
