@@ -24,8 +24,5 @@ Research opens one era at a time, and each era ends in a gateway that takes the 
 Not compatible with the Progression or ProgressionLESS mods, Node Research, Pacing Manager, Research: Inflation or Research: Unified, which all change the same research.
 Start a new save.
 
-[h2]Credits[/h2]
-Thanks to [b]ferny[/b] for the Progression mods, Node Research and Pacing Manager, which inspired it.
-
 [h2]Discord[/h2]
 Questions, bug reports and suggestions are welcome on [url=https://discord.gg/3Sfwq5C7np]Discord[/url].
