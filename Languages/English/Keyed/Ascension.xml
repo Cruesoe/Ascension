@@ -8,18 +8,18 @@
   <Ascension_NewEraTitle>The {0} era</Ascension_NewEraTitle>
   <Ascension_NewEraText>Your colony has entered the {0} era. Its research is open, starting with:</Ascension_NewEraText>
   <Ascension_StartQuestionTitle>Earlier eras</Ascension_StartQuestionTitle>
-  <Ascension_StartQuestion>This scenario starts in the {0} era. Complete all research from earlier eras?\n\nIf you don't, it stays open to research at any time, and the next era's gateway needs it finished.</Ascension_StartQuestion>
+  <Ascension_StartQuestion>This scenario starts in the {0} era. Complete all research from earlier eras?\n\nIf you don't, it stays open to research at any time, and the next era's mastery needs it finished.</Ascension_StartQuestion>
   <Ascension_ResearchToUnlock>Needs {0} researched.</Ascension_ResearchToUnlock>
   <Ascension_WorkTypeUnlock>{0} work</Ascension_WorkTypeUnlock>
   <Ascension_SowNeedsResearch>needs {0} researched</Ascension_SowNeedsResearch>
   <Ascension_CostsHeading>Research cost by era</Ascension_CostsHeading>
   <Ascension_CostsHint>Each project's cost is multiplied by its era's multiplier.</Ascension_CostsHint>
   <Ascension_EraRow>{0}: {1} projects, {2} points</Ascension_EraRow>
-  <Ascension_GatewaysHeading>Gateway costs</Ascension_GatewaysHeading>
+  <Ascension_GatewaysHeading>Mastery costs</Ascension_GatewaysHeading>
   <Ascension_GatewayCostTip>Default: {0}, twice the dearest project of the era it leaves.</Ascension_GatewayCostTip>
   <Ascension_RestartNeeded>Cost changes apply when you restart the game.</Ascension_RestartNeeded>
   <Ascension_InflationHeading>Research inflation</Ascension_InflationHeading>
-  <Ascension_InflationHint>Each finished project raises the cost of every unfinished one by this much, compounding. Points already earned are kept. Gateways, and projects outside the eras, neither count nor cost more. Changes apply at once.</Ascension_InflationHint>
+  <Ascension_InflationHint>Each finished project raises the cost of every unfinished one by this much, compounding. Points already earned are kept. Masteries, and projects outside the eras, neither count nor cost more. Changes apply at once.</Ascension_InflationHint>
   <Ascension_InflationOff>Off</Ascension_InflationOff>
   <Ascension_InflationRate>{0}% per finished project</Ascension_InflationRate>
   <Ascension_QuestsHeading>Quests held until an era</Ascension_QuestsHeading>
