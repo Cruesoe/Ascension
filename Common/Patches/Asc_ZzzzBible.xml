@@ -183,6 +183,248 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_Lights"] and ResearchProjectDef[defName="ColoredLights"] and ThingDef[defName="FloodLight"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="FloodLight"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="FloodLight"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_Lights</li>
+                <li>ColoredLights</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="FloodLight"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_Lights</li>
+                <li>ColoredLights</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_Lights"] and ThingDef[defName="LightBall"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="LightBall"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="LightBall"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_Lights</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="LightBall"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_Lights</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_Lights"] and ResearchProjectDef[defName="ColoredLights"] and ThingDef[defName="Light_Streetlamp"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="Light_Streetlamp"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="Light_Streetlamp"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_Lights</li>
+                <li>ColoredLights</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="Light_Streetlamp"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_Lights</li>
+                <li>ColoredLights</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_Lights"] and ThingDef[defName="StandingLamp"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="StandingLamp"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="StandingLamp"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_Lights</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="StandingLamp"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_Lights</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_Lights"] and ThingDef[defName="SunLamp"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="SunLamp"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="SunLamp"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_Lights</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="SunLamp"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_Lights</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_Lights"] and ThingDef[defName="VFE_DeskLamp"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFE_DeskLamp"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFE_DeskLamp"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_Lights</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFE_DeskLamp"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_Lights</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_Lights"] and ResearchProjectDef[defName="FlatscreenTelevision"] and ThingDef[defName="VFE_FloorLamp"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFE_FloorLamp"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFE_FloorLamp"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_Lights</li>
+                <li>FlatscreenTelevision</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFE_FloorLamp"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_Lights</li>
+                <li>FlatscreenTelevision</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_Lights"] and ResearchProjectDef[defName="MF_RoyalFurniture"] and ThingDef[defName="VFE_RoyalLamp"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFE_RoyalLamp"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFE_RoyalLamp"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_Lights</li>
+                <li>MF_RoyalFurniture</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFE_RoyalLamp"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_Lights</li>
+                <li>MF_RoyalFurniture</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_Lights"] and ThingDef[defName="WallLamp"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="WallLamp"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="WallLamp"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_Lights</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="WallLamp"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_Lights</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
     <xpath>/Defs[ResearchProjectDef[defName="AdvancedFabrication"] and ResearchTabDef[defName="Main"]]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
@@ -7088,7 +7330,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="ArtificialMetabolism"] and ResearchProjectDef[defName="Asc_SpacerMastery"] and ResearchProjectDef[defName="Prosthetics"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="ArtificialMetabolism"] and ResearchProjectDef[defName="Asc_SpacerMastery"]]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -7115,17 +7357,13 @@
           <match Class="PatchOperationReplace">
             <xpath>/Defs/ResearchProjectDef[defName="ArtificialMetabolism"]/hiddenPrerequisites</xpath>
             <value>
-              <hiddenPrerequisites Inherit="False">
-                <li>Prosthetics</li>
-              </hiddenPrerequisites>
+              <hiddenPrerequisites Inherit="False" />
             </value>
           </match>
           <nomatch Class="PatchOperationAdd">
             <xpath>/Defs/ResearchProjectDef[defName="ArtificialMetabolism"]</xpath>
             <value>
-              <hiddenPrerequisites Inherit="False">
-                <li>Prosthetics</li>
-              </hiddenPrerequisites>
+              <hiddenPrerequisites Inherit="False" />
             </value>
           </nomatch>
         </li>
@@ -7416,6 +7654,47 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_Lights"] and ResearchProjectDef[defName="ColoredLights"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="ColoredLights"]/prerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="ColoredLights"]/prerequisites</xpath>
+            <value>
+              <prerequisites Inherit="False">
+                <li>Asc_Lights</li>
+              </prerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="ColoredLights"]</xpath>
+            <value>
+              <prerequisites Inherit="False">
+                <li>Asc_Lights</li>
+              </prerequisites>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="ColoredLights"]/hiddenPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="ColoredLights"]/hiddenPrerequisites</xpath>
+            <value>
+              <hiddenPrerequisites Inherit="False" />
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="ColoredLights"]</xpath>
+            <value>
+              <hiddenPrerequisites Inherit="False" />
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
     <xpath>/Defs[ResearchProjectDef[defName="Asc_IndustrialMastery"] and ResearchProjectDef[defName="CompactWeaponry"]]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
@@ -7539,6 +7818,47 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_SpacerMastery"] and ResearchProjectDef[defName="FleshShaping"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="FleshShaping"]/prerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="FleshShaping"]/prerequisites</xpath>
+            <value>
+              <prerequisites Inherit="False">
+                <li>Asc_SpacerMastery</li>
+              </prerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="FleshShaping"]</xpath>
+            <value>
+              <prerequisites Inherit="False">
+                <li>Asc_SpacerMastery</li>
+              </prerequisites>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="FleshShaping"]/hiddenPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="FleshShaping"]/hiddenPrerequisites</xpath>
+            <value>
+              <hiddenPrerequisites Inherit="False" />
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="FleshShaping"]</xpath>
+            <value>
+              <hiddenPrerequisites Inherit="False" />
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
     <xpath>/Defs[ResearchProjectDef[defName="Greatbow"] and ResearchProjectDef[defName="RecurveBow"]]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
@@ -7612,6 +7932,92 @@
           </match>
           <nomatch Class="PatchOperationAdd">
             <xpath>/Defs/ResearchProjectDef[defName="GrowthVats"]</xpath>
+            <value>
+              <hiddenPrerequisites Inherit="False" />
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Gunsmithing"] and ResearchProjectDef[defName="Machining"] and ResearchProjectDef[defName="VFEM2_Matchlocks"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="Gunsmithing"]/prerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="Gunsmithing"]/prerequisites</xpath>
+            <value>
+              <prerequisites Inherit="False">
+                <li>Machining</li>
+              </prerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="Gunsmithing"]</xpath>
+            <value>
+              <prerequisites Inherit="False">
+                <li>Machining</li>
+              </prerequisites>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="Gunsmithing"]/hiddenPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="Gunsmithing"]/hiddenPrerequisites</xpath>
+            <value>
+              <hiddenPrerequisites Inherit="False">
+                <li>VFEM2_Matchlocks</li>
+              </hiddenPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="Gunsmithing"]</xpath>
+            <value>
+              <hiddenPrerequisites Inherit="False">
+                <li>VFEM2_Matchlocks</li>
+              </hiddenPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_SpacerMastery"] and ResearchProjectDef[defName="HealingFactors"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="HealingFactors"]/prerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="HealingFactors"]/prerequisites</xpath>
+            <value>
+              <prerequisites Inherit="False">
+                <li>Asc_SpacerMastery</li>
+              </prerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="HealingFactors"]</xpath>
+            <value>
+              <prerequisites Inherit="False">
+                <li>Asc_SpacerMastery</li>
+              </prerequisites>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="HealingFactors"]/hiddenPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="HealingFactors"]/hiddenPrerequisites</xpath>
+            <value>
+              <hiddenPrerequisites Inherit="False" />
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="HealingFactors"]</xpath>
             <value>
               <hiddenPrerequisites Inherit="False" />
             </value>
@@ -7707,6 +8113,92 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Electricity"] and ResearchProjectDef[defName="Machining"] and ResearchProjectDef[defName="Smithing"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="Machining"]/prerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="Machining"]/prerequisites</xpath>
+            <value>
+              <prerequisites Inherit="False">
+                <li>Electricity</li>
+              </prerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="Machining"]</xpath>
+            <value>
+              <prerequisites Inherit="False">
+                <li>Electricity</li>
+              </prerequisites>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="Machining"]/hiddenPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="Machining"]/hiddenPrerequisites</xpath>
+            <value>
+              <hiddenPrerequisites Inherit="False">
+                <li>Smithing</li>
+              </hiddenPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="Machining"]</xpath>
+            <value>
+              <hiddenPrerequisites Inherit="False">
+                <li>Smithing</li>
+              </hiddenPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_SpacerMastery"] and ResearchProjectDef[defName="MolecularAnalysis"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="MolecularAnalysis"]/prerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="MolecularAnalysis"]/prerequisites</xpath>
+            <value>
+              <prerequisites Inherit="False">
+                <li>Asc_SpacerMastery</li>
+              </prerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="MolecularAnalysis"]</xpath>
+            <value>
+              <prerequisites Inherit="False">
+                <li>Asc_SpacerMastery</li>
+              </prerequisites>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="MolecularAnalysis"]/hiddenPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="MolecularAnalysis"]/hiddenPrerequisites</xpath>
+            <value>
+              <hiddenPrerequisites Inherit="False" />
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="MolecularAnalysis"]</xpath>
+            <value>
+              <hiddenPrerequisites Inherit="False" />
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
     <xpath>/Defs[ResearchProjectDef[defName="Asc_SpacerMastery"] and ResearchProjectDef[defName="NeuralComputation"]]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
@@ -7741,47 +8233,6 @@
             <xpath>/Defs/ResearchProjectDef[defName="NeuralComputation"]</xpath>
             <value>
               <hiddenPrerequisites Inherit="False" />
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="Harpsichord"] and ResearchProjectDef[defName="Piano"]]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ResearchProjectDef[defName="Piano"]/prerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ResearchProjectDef[defName="Piano"]/prerequisites</xpath>
-            <value>
-              <prerequisites Inherit="False" />
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ResearchProjectDef[defName="Piano"]</xpath>
-            <value>
-              <prerequisites Inherit="False" />
-            </value>
-          </nomatch>
-        </li>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ResearchProjectDef[defName="Piano"]/hiddenPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ResearchProjectDef[defName="Piano"]/hiddenPrerequisites</xpath>
-            <value>
-              <hiddenPrerequisites Inherit="False">
-                <li>Harpsichord</li>
-              </hiddenPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ResearchProjectDef[defName="Piano"]</xpath>
-            <value>
-              <hiddenPrerequisites Inherit="False">
-                <li>Harpsichord</li>
-              </hiddenPrerequisites>
             </value>
           </nomatch>
         </li>
@@ -7953,47 +8404,6 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="Asc_IndustrialMastery"] and ResearchProjectDef[defName="ShipComputerCore"]]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ResearchProjectDef[defName="ShipComputerCore"]/prerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ResearchProjectDef[defName="ShipComputerCore"]/prerequisites</xpath>
-            <value>
-              <prerequisites Inherit="False">
-                <li>Asc_IndustrialMastery</li>
-              </prerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ResearchProjectDef[defName="ShipComputerCore"]</xpath>
-            <value>
-              <prerequisites Inherit="False">
-                <li>Asc_IndustrialMastery</li>
-              </prerequisites>
-            </value>
-          </nomatch>
-        </li>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ResearchProjectDef[defName="ShipComputerCore"]/hiddenPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ResearchProjectDef[defName="ShipComputerCore"]/hiddenPrerequisites</xpath>
-            <value>
-              <hiddenPrerequisites Inherit="False" />
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ResearchProjectDef[defName="ShipComputerCore"]</xpath>
-            <value>
-              <hiddenPrerequisites Inherit="False" />
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
     <xpath>/Defs[ResearchProjectDef[defName="Asc_IndustrialMastery"] and ResearchProjectDef[defName="ShipCryptosleep"]]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
@@ -8035,89 +8445,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="Asc_IndustrialMastery"] and ResearchProjectDef[defName="ShipEngine"]]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ResearchProjectDef[defName="ShipEngine"]/prerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ResearchProjectDef[defName="ShipEngine"]/prerequisites</xpath>
-            <value>
-              <prerequisites Inherit="False">
-                <li>Asc_IndustrialMastery</li>
-              </prerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ResearchProjectDef[defName="ShipEngine"]</xpath>
-            <value>
-              <prerequisites Inherit="False">
-                <li>Asc_IndustrialMastery</li>
-              </prerequisites>
-            </value>
-          </nomatch>
-        </li>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ResearchProjectDef[defName="ShipEngine"]/hiddenPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ResearchProjectDef[defName="ShipEngine"]/hiddenPrerequisites</xpath>
-            <value>
-              <hiddenPrerequisites Inherit="False" />
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ResearchProjectDef[defName="ShipEngine"]</xpath>
-            <value>
-              <hiddenPrerequisites Inherit="False" />
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="Asc_IndustrialMastery"] and ResearchProjectDef[defName="ShipReactor"]]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ResearchProjectDef[defName="ShipReactor"]/prerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ResearchProjectDef[defName="ShipReactor"]/prerequisites</xpath>
-            <value>
-              <prerequisites Inherit="False">
-                <li>Asc_IndustrialMastery</li>
-              </prerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ResearchProjectDef[defName="ShipReactor"]</xpath>
-            <value>
-              <prerequisites Inherit="False">
-                <li>Asc_IndustrialMastery</li>
-              </prerequisites>
-            </value>
-          </nomatch>
-        </li>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ResearchProjectDef[defName="ShipReactor"]/hiddenPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ResearchProjectDef[defName="ShipReactor"]/hiddenPrerequisites</xpath>
-            <value>
-              <hiddenPrerequisites Inherit="False" />
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ResearchProjectDef[defName="ShipReactor"]</xpath>
-            <value>
-              <hiddenPrerequisites Inherit="False" />
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="Asc_IndustrialMastery"] and ResearchProjectDef[defName="ShipSensorCluster"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="ShipBasics"] and ResearchProjectDef[defName="ShipSensorCluster"]]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -8126,7 +8454,7 @@
             <xpath>/Defs/ResearchProjectDef[defName="ShipSensorCluster"]/prerequisites</xpath>
             <value>
               <prerequisites Inherit="False">
-                <li>Asc_IndustrialMastery</li>
+                <li>ShipBasics</li>
               </prerequisites>
             </value>
           </match>
@@ -8134,7 +8462,7 @@
             <xpath>/Defs/ResearchProjectDef[defName="ShipSensorCluster"]</xpath>
             <value>
               <prerequisites Inherit="False">
-                <li>Asc_IndustrialMastery</li>
+                <li>ShipBasics</li>
               </prerequisites>
             </value>
           </nomatch>
@@ -8190,6 +8518,47 @@
           </match>
           <nomatch Class="PatchOperationAdd">
             <xpath>/Defs/ResearchProjectDef[defName="Shuttles"]</xpath>
+            <value>
+              <hiddenPrerequisites Inherit="False" />
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_SpacerMastery"] and ResearchProjectDef[defName="SkinHardening"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="SkinHardening"]/prerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="SkinHardening"]/prerequisites</xpath>
+            <value>
+              <prerequisites Inherit="False">
+                <li>Asc_SpacerMastery</li>
+              </prerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="SkinHardening"]</xpath>
+            <value>
+              <prerequisites Inherit="False">
+                <li>Asc_SpacerMastery</li>
+              </prerequisites>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="SkinHardening"]/hiddenPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="SkinHardening"]/hiddenPrerequisites</xpath>
+            <value>
+              <hiddenPrerequisites Inherit="False" />
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="SkinHardening"]</xpath>
             <value>
               <hiddenPrerequisites Inherit="False" />
             </value>
@@ -8363,7 +8732,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="Asc_SpacerMastery"] and ResearchProjectDef[defName="HighMechtech"] and ResearchProjectDef[defName="UltraMechtech"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_SpacerMastery"] and ResearchProjectDef[defName="UltraMechtech"]]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -8390,17 +8759,13 @@
           <match Class="PatchOperationReplace">
             <xpath>/Defs/ResearchProjectDef[defName="UltraMechtech"]/hiddenPrerequisites</xpath>
             <value>
-              <hiddenPrerequisites Inherit="False">
-                <li>HighMechtech</li>
-              </hiddenPrerequisites>
+              <hiddenPrerequisites Inherit="False" />
             </value>
           </match>
           <nomatch Class="PatchOperationAdd">
             <xpath>/Defs/ResearchProjectDef[defName="UltraMechtech"]</xpath>
             <value>
-              <hiddenPrerequisites Inherit="False">
-                <li>HighMechtech</li>
-              </hiddenPrerequisites>
+              <hiddenPrerequisites Inherit="False" />
             </value>
           </nomatch>
         </li>
