@@ -1,22 +1,24 @@
 [b]Ascension splits research into eras and makes your colony earn each new one.[/b]
 
-Research opens one era at a time, and each era ends in a gateway that takes the whole colony forward.
+Research opens one era at a time, and each era ends in a mastery that takes the whole colony forward.
 
 [h2]Features[/h2]
 [list]
-[*]Every era ends in a gateway: a research project that opens once every project of its era is finished (apart from research that needs techprints), and moves your colony into the next era when done, marked with a full-screen moment, and every colonist gets a +10 mood boost for 5 days.
-[*]Research from later eras stays locked until its gateway is done, shown with a padlock and a tooltip naming the gateway.
-[*]A gateway's card shows how much of its era is finished, and its tooltip lists what's left.
+[*]Every era ends in a mastery, such as Neolithic Mastery or Medieval Mastery: a research project that opens once every project of its era is finished, apart from research that needs techprints.
+[*]Finishing a mastery moves your colony into the next era, marked with a full-screen moment.
+[*]Every colonist gets a +10 mood boost for 5 days when an era is mastered.
+[*]Research from later eras stays locked until its mastery is done, shown with a padlock and a tooltip naming the mastery.
+[*]A mastery's card shows how much of its era is finished, and its tooltip lists what's left.
 [*]Some quests wait for the right era: ancient complexes, quest chains and court events don't arrive before your colony is ready for them.
 [*]A scenario that starts above the first era asks whether the research of earlier eras comes finished or stays open.
-[*]With Vanilla Factions Expanded - Tribals, gateways replace its era advancement rituals, and each new era still brings its cornerstone points.
+[*]With Vanilla Factions Expanded - Tribals, masteries replace its era advancement rituals, and each new era still brings its cornerstone points.
 [/list]
 
 [h2]Settings[/h2]
 [list]
 [*][b]Research cost by era[/b]: a multiplier for each era's research costs. By default each era after Neolithic adds another 50%: 1.5 for Medieval, 2 for Industrial, up to 3.5 for Archotech.
 [*][b]Research inflation[/b]: each finished project raises the cost of every unfinished one by 1 to 5%, compounding. Off by default.
-[*][b]Gateway costs[/b]: each gateway's cost. Twice the dearest project of the era it leaves by default.
+[*][b]Mastery costs[/b]: each mastery's cost. Twice the dearest project of the era it leaves by default.
 [*][b]Quests held until an era[/b]: switch each held quest off or move it to another era, or hold any other quest.
 [/list]
 
