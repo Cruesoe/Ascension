@@ -14,7 +14,7 @@ Research opens one era at a time, and each era ends in a gateway that takes the 
 
 [h2]Settings[/h2]
 [list]
-[*][b]Research cost by era[/b]: a multiplier for each era's research costs. 1 by default.
+[*][b]Research cost by era[/b]: a multiplier for each era's research costs. By default each era after Neolithic adds another 50%: 1.5 for Medieval, 2 for Industrial, up to 3.5 for Archotech.
 [*][b]Research inflation[/b]: each finished project raises the cost of every unfinished one by 1 to 5%, compounding. Off by default.
 [*][b]Gateway costs[/b]: each gateway's cost. Twice the dearest project of the era it leaves by default.
 [*][b]Quests held until an era[/b]: switch each held quest off or move it to another era, or hold any other quest.
