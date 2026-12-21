@@ -1,6 +1,188 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
   <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Stonecutting"] and TerrainDef[defName="FlagstoneGranite"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/TerrainDef[defName="FlagstoneGranite"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/TerrainDef[defName="FlagstoneGranite"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Stonecutting</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/TerrainDef[defName="FlagstoneGranite"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Stonecutting</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Stonecutting"] and TerrainDef[defName="FlagstoneLimestone"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/TerrainDef[defName="FlagstoneLimestone"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/TerrainDef[defName="FlagstoneLimestone"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Stonecutting</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/TerrainDef[defName="FlagstoneLimestone"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Stonecutting</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Stonecutting"] and TerrainDef[defName="FlagstoneMarble"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/TerrainDef[defName="FlagstoneMarble"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/TerrainDef[defName="FlagstoneMarble"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Stonecutting</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/TerrainDef[defName="FlagstoneMarble"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Stonecutting</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Stonecutting"] and TerrainDef[defName="FlagstoneSandstone"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/TerrainDef[defName="FlagstoneSandstone"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/TerrainDef[defName="FlagstoneSandstone"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Stonecutting</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/TerrainDef[defName="FlagstoneSandstone"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Stonecutting</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Stonecutting"] and TerrainDef[defName="FlagstoneSlate"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/TerrainDef[defName="FlagstoneSlate"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/TerrainDef[defName="FlagstoneSlate"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Stonecutting</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/TerrainDef[defName="FlagstoneSlate"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Stonecutting</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Stonecutting"] and TerrainDef[defName="FlagstoneVacstone"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/TerrainDef[defName="FlagstoneVacstone"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/TerrainDef[defName="FlagstoneVacstone"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Stonecutting</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/TerrainDef[defName="FlagstoneVacstone"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Stonecutting</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Stonecutting"] and TerrainDef[defName="JfF_FlagstoneJade"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/TerrainDef[defName="JfF_FlagstoneJade"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/TerrainDef[defName="JfF_FlagstoneJade"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Stonecutting</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/TerrainDef[defName="JfF_FlagstoneJade"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Stonecutting</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
     <xpath>/Defs[ResearchProjectDef[defName="AdvancedFabrication"] and ResearchTabDef[defName="Main"]]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
