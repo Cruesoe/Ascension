@@ -59,7 +59,7 @@ public static class EraLock
     {
         int sum = 0;
         for (int i = (int)From(gateway); i <= (int)gateway.techLevel; i++)
-            sum += EraTree.MembersOf((TechLevel)i).Count;
+            sum += EraTree.RequiredFor((TechLevel)i).Count;
         return sum;
     }
 
@@ -71,7 +71,7 @@ public static class EraLock
         for (int i = 0; i < EraTree.LevelCount; i++)
         {
             int n = 0;
-            foreach (ResearchProjectDef project in EraTree.MembersOf((TechLevel)i))
+            foreach (ResearchProjectDef project in EraTree.RequiredFor((TechLevel)i))
             {
                 if (!project.IsFinished)
                     n++;
@@ -124,7 +124,7 @@ public static class EraLock
         int listed = 0;
         for (int i = (int)From(gateway); i <= (int)gateway.techLevel; i++)
         {
-            foreach (ResearchProjectDef project in EraTree.MembersOf((TechLevel)i))
+            foreach (ResearchProjectDef project in EraTree.RequiredFor((TechLevel)i))
             {
                 if (project.IsFinished)
                     continue;

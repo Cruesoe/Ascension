@@ -12,6 +12,7 @@ public static class EraTree
     private static readonly HashSet<string> OutsideTabs = new HashSet<string> { "Anomaly", "VGE_Gravtech" };
 
     private static readonly List<ResearchProjectDef>[] Members = new List<ResearchProjectDef>[LevelCount];
+    private static readonly List<ResearchProjectDef>[] Required = new List<ResearchProjectDef>[LevelCount];
     private static readonly HashSet<ResearchProjectDef> Counted = new HashSet<ResearchProjectDef>();
     private static readonly Dictionary<ResearchProjectDef, TechLevel> GatewayTargets = new Dictionary<ResearchProjectDef, TechLevel>();
     private static readonly ResearchProjectDef[] GatewaysInto = new ResearchProjectDef[LevelCount];
@@ -36,6 +37,7 @@ public static class EraTree
         for (int i = 0; i < LevelCount; i++)
         {
             Members[i] = new List<ResearchProjectDef>();
+            Required[i] = new List<ResearchProjectDef>();
             GatewaysInto[i] = null;
             Totals[i] = 0f;
         }
@@ -52,6 +54,8 @@ public static class EraTree
                 continue;
             int era = (int)EraOf(project);
             Members[era].Add(project);
+            if (project.TechprintCount <= 0)
+                Required[era].Add(project);
             Totals[era] += project.baseCost;
             Counted.Add(project);
         }
@@ -66,6 +70,9 @@ public static class EraTree
     public static ResearchProjectDef GatewayInto(TechLevel level) => level < TechLevel.Undefined || (int)level >= LevelCount ? null : GatewaysInto[(int)level];
 
     public static List<ResearchProjectDef> MembersOf(TechLevel level) => Members[(int)level];
+
+    // The era's projects its gateway waits for: research that needs techprints isn't one.
+    public static List<ResearchProjectDef> RequiredFor(TechLevel level) => Required[(int)level];
 
     public static float TotalCost(TechLevel level) => Totals[(int)level];
 

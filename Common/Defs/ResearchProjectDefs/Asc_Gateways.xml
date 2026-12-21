@@ -33,7 +33,7 @@
   <ResearchProjectDef>
     <defName>Asc_IndustrialMastery</defName>
     <label>industrial mastery</label>
-    <description>Reach for the stars. Your colony enters the spacer era, and its research opens. Opens once every industrial project is finished.</description>
+    <description>Reach for the stars. Your colony enters the spacer era, and its research opens. Opens once every industrial project is finished, apart from research that needs techprints.</description>
     <baseCost>1000</baseCost>
     <techLevel>Industrial</techLevel>
     <tab>Main</tab>
@@ -48,7 +48,7 @@
   <ResearchProjectDef>
     <defName>Asc_SpacerMastery</defName>
     <label>spacer mastery</label>
-    <description>Master the technologies at the edge of human understanding. Your colony enters the ultra era, and its research opens. Opens once every spacer project is finished.</description>
+    <description>Master the technologies at the edge of human understanding. Your colony enters the ultra era, and its research opens. Opens once every spacer project is finished, apart from research that needs techprints.</description>
     <baseCost>1000</baseCost>
     <techLevel>Spacer</techLevel>
     <tab>Main</tab>
@@ -63,7 +63,7 @@
   <ResearchProjectDef>
     <defName>Asc_UltraMastery</defName>
     <label>ultra mastery</label>
-    <description>Begin to grasp the minds beyond humanity. Your colony enters the archotech era, and its research opens. Opens once every ultra project is finished.</description>
+    <description>Begin to grasp the minds beyond humanity. Your colony enters the archotech era, and its research opens. Opens once every ultra project is finished, apart from research that needs techprints.</description>
     <baseCost>1000</baseCost>
     <techLevel>Ultra</techLevel>
     <tab>Main</tab>

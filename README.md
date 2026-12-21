@@ -2,7 +2,7 @@
 
 Climb through the ages. Ascension splits RimWorld's research into eras and makes your colony earn each new one.
 
-- Every era ends in a gateway, a research project that opens once the whole era is finished and moves the colony into the next era, marked with a full-screen moment, and every colonist gets a +10 mood boost for 5 days. Later research stays locked until then.
+- Every era ends in a gateway, a research project that opens once the whole era is finished (apart from research that needs techprints) and moves the colony into the next era, marked with a full-screen moment, and every colonist gets a +10 mood boost for 5 days. Later research stays locked until then.
 - Each era's research costs more than the last. Costs can be scaled for each era, and each gateway's cost set, in the mod settings.
 - Optional research inflation: each finished project raises the cost of the rest by 1 to 5%. Off by default.
 - Some quests wait for the right era, and any quest can be held until one.

@@ -3,7 +3,7 @@
 
   <Ascension_NeedsGateway>Needs {0}, which opens the {1} era.</Ascension_NeedsGateway>
   <Ascension_NoGateway>Opens when the colony reaches the {0} era.</Ascension_NoGateway>
-  <Ascension_GatewayNeeds>Opens once every {0} project is finished. {1} left:</Ascension_GatewayNeeds>
+  <Ascension_GatewayNeeds>Opens once every {0} project is finished, apart from research that needs techprints. {1} left:</Ascension_GatewayNeeds>
   <Ascension_AndMore>and {0} more</Ascension_AndMore>
   <Ascension_NewEraTitle>The {0} era</Ascension_NewEraTitle>
   <Ascension_NewEraText>Your colony has entered the {0} era. Its research is open, starting with:</Ascension_NewEraText>
