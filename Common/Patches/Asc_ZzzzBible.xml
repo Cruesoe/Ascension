@@ -8600,4 +8600,26 @@
       </operations>
     </match>
   </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Smithing"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="Smithing"]/baseCost</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="Smithing"]/baseCost</xpath>
+            <value>
+              <baseCost>670</baseCost>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="Smithing"]</xpath>
+            <value>
+              <baseCost>670</baseCost>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
 </Patch>
