@@ -17,7 +17,7 @@ Some quests wait for the right era: ancient complexes, quest chains and court ev
 
 When a scenario starts above the first era, you choose whether the research of earlier eras comes finished or stays open to research.
 
-With Vanilla Factions Expanded - Tribals, gateways replace its era advancement rituals, and each new era still brings its cornerstone points. Without it, Ascension adds the basic tribal research itself: fire, agriculture and the rest.
+With Vanilla Factions Expanded - Tribals, gateways replace its era advancement rituals, and each new era still brings its cornerstone points.
 
 Not compatible with the Progression or ProgressionLESS mods, Node Research, Pacing Manager or Research: Unified, which all change the same research.</description>
   <modDependencies>
@@ -82,96 +82,23 @@ Not compatible with the Progression or ProgressionLESS mods, Node Research, Paci
     <li>cruesoe.progressionlesswater</li>
   </incompatibleWith>
   <loadAfter>
-    <li>Adaptive.PrimitiveStorage</li>
-    <li>Argon.VCEmp</li>
-    <li>asunib.TheseAreOurPeople</li>
-    <li>badoaks.MeatOnAStick</li>
-    <li>badoaks.MeatOnAStick.expansion</li>
-    <li>Bart.EM</li>
-    <li>CETeam.CombatExtended</li>
-    <li>CETeam.CombatExtendedMelee</li>
-    <li>cyanobot.toddlers</li>
-    <li>det.boglegs</li>
-    <li>det.halffoot</li>
-    <li>Dubwise.DubsBadHygiene</li>
-    <li>Farxmai2.DBH.Expanded</li>
-    <li>ferny.CaptureExpansion</li>
-    <li>forti.rimmarket</li>
-    <li>Harkon.VEAddOn.VanillaExpandedExtraEmbrasures</li>
-    <li>Kharshuf.JusticeForFlagstone</li>
-    <li>KidApparelExpanded.Goblins4Lyfe</li>
-    <li>kylemhb.leanto</li>
-    <li>local.moredoorvariants</li>
-    <li>LoveyDovey.FeralMating.WithFoxgirlWife</li>
-    <li>Mortis.ApexMechanoids</li>
-    <li>Nishe.SICoffeesandTeas</li>
-    <li>NuanKi.GarageDoorsExpanded</li>
-    <li>Orion.CashRegister</li>
+    <li>cruesoe.ascension</li>
     <li>OskarPotocki.VanillaFactionsExpanded.Core</li>
     <li>OskarPotocki.VanillaFactionsExpanded.SettlersModule</li>
-    <li>OskarPotocki.VanillaVehiclesExpanded</li>
-    <li>OskarPotocki.VanillaVehiclesExpandedTier3</li>
     <li>OskarPotocki.VFE.Deserters</li>
     <li>OskarPotocki.VFE.Empire</li>
     <li>OskarPotocki.VFE.Medieval2</li>
-    <li>OskarPotocki.VFE.Pirates</li>
     <li>OskarPotocki.VFE.Tribals</li>
-    <li>Pal5k.LogisticsMechanoid</li>
-    <li>rabiosus.AdaptiveMealBill</li>
-    <li>rabiosus.ExtinguisherDrone</li>
-    <li>ReBuild.COTR.DoorsAndCorners</li>
-    <li>RedMattis.Dryads</li>
-    <li>ReGrowth.BOTR.Core</li>
-    <li>Rosalina.Mating.Press</li>
     <li>sarg.alphabooks</li>
     <li>sarg.alphacrafts</li>
-    <li>sarg.alphamechs</li>
-    <li>sbz.Bookcase</li>
-    <li>sbz.GravshipStorage</li>
-    <li>sbz.NeatStorage</li>
-    <li>sbz.NeatStorageFridge</li>
-    <li>scpchemfuel.appliances</li>
-    <li>sd.leafskirt</li>
-    <li>Shavius.Oreno.VFE.DubsBadHygiene</li>
     <li>shunter.bettertradersguild</li>
-    <li>sov.det.surrogatemech</li>
-    <li>Turkler.Advanced.Armaments</li>
     <li>vanillaexpanded.gravship</li>
     <li>vanillaexpanded.gravship2</li>
-    <li>VanillaExpanded.HelixienGas</li>
-    <li>VanillaExpanded.Recycling</li>
-    <li>VanillaExpanded.Temperature</li>
-    <li>VanillaExpanded.VAPPE</li>
-    <li>VanillaExpanded.VARME</li>
-    <li>VanillaExpanded.VBrewE</li>
-    <li>VanillaExpanded.VBrewECandT</li>
-    <li>VanillaExpanded.VCookE</li>
-    <li>VanillaExpanded.VCookEHaute</li>
-    <li>VanillaExpanded.VCookEStews</li>
-    <li>VanillaExpanded.VFEArchitect</li>
-    <li>VanillaExpanded.VFEArt</li>
     <li>VanillaExpanded.VFECore</li>
-    <li>VanillaExpanded.VFEFactory</li>
-    <li>VanillaExpanded.VFEFarming</li>
-    <li>VanillaExpanded.VFEMedical</li>
-    <li>VanillaExpanded.VFEPower</li>
-    <li>VanillaExpanded.VFEProduction</li>
-    <li>VanillaExpanded.VFESecurity</li>
-    <li>VanillaExpanded.VFESpacer</li>
-    <li>VanillaExpanded.VHE</li>
-    <li>VanillaExpanded.VIEHAR</li>
-    <li>VanillaExpanded.VMemesE</li>
-    <li>VanillaExpanded.VPlantsE</li>
-    <li>VanillaExpanded.VPlantsEMore</li>
-    <li>VanillaExpanded.VWE</li>
-    <li>VanillaExpanded.VWETB</li>
     <li>vanillaquestsexpanded.ancients</li>
     <li>vanillaquestsexpanded.cryptoforge</li>
     <li>vanillaquestsexpanded.deadlife</li>
     <li>vanillaquestsexpanded.dronefactory</li>
     <li>vanillaquestsexpanded.generator</li>
-    <li>vanillaracesexpanded.genie</li>
-    <li>vanillaracesexpanded.waster</li>
-    <li>WhoUp.TweakingThey.BalanceRn</li>
   </loadAfter>
 </ModMetaData>

@@ -10,7 +10,6 @@ public static class Patch_DefGenerator_GenerateImpliedDefs_PostResolve
 {
     public static void Postfix()
     {
-        ProjectRedirects.Apply();
         Pacing.Apply();
         EraTree.Build();
     }

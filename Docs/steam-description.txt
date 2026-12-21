@@ -9,7 +9,7 @@ Research opens one era at a time, and each era ends in a gateway that takes the 
 [*]A gateway's card shows how much of its era is finished, and its tooltip lists what's left.
 [*]Some quests wait for the right era: ancient complexes, quest chains and court events don't arrive before your colony is ready for them.
 [*]A scenario that starts above the first era asks whether the research of earlier eras comes finished or stays open.
-[*]With Vanilla Factions Expanded - Tribals, gateways replace its era advancement rituals, and each new era still brings its cornerstone points. Without it, Ascension adds the basic tribal research itself.
+[*]With Vanilla Factions Expanded - Tribals, gateways replace its era advancement rituals, and each new era still brings its cornerstone points.
 [/list]
 
 [h2]Settings[/h2]

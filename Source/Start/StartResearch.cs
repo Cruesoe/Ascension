@@ -1,5 +1,5 @@
+using System.Collections.Generic;
 using System.Linq;
-using Ascension.Basics;
 using Ascension.Eras;
 using HarmonyLib;
 using RimWorld;
@@ -13,6 +13,9 @@ public static class StartResearch
     private static readonly AccessTools.FieldRef<ScenPart_PlayerFaction, FactionDef> FactionOf =
         AccessTools.FieldRefAccess<ScenPart_PlayerFaction, FactionDef>("factionDef");
 
+    private static readonly AccessTools.FieldRef<ResearchManager, Dictionary<ResearchProjectDef, float>> Progress =
+        AccessTools.FieldRefAccess<ResearchManager, Dictionary<ResearchProjectDef, float>>("progress");
+
     public static TechLevel ScenarioLevel(Scenario scenario)
     {
         ScenPart_PlayerFaction part = scenario?.AllParts.OfType<ScenPart_PlayerFaction>().FirstOrDefault();
@@ -23,12 +26,8 @@ public static class StartResearch
     {
         if (!EraTree.Ready)
             return;
-        var progress = ResearchProgress.Get();
-        if (progress == null)
-        {
-            Log.Error("[Ascension] Couldn't read research progress; the starting era's research wasn't set up.");
-            return;
-        }
+        // set directly, as FinishProject would run other mods' completion hooks for every project
+        Dictionary<ResearchProjectDef, float> progress = Progress(Find.ResearchManager);
         TechLevel start = game.level;
         foreach (ResearchProjectDef gateway in EraTree.Gateways)
         {
@@ -52,7 +51,5 @@ public static class StartResearch
         }
         Find.ResearchManager.ReapplyAllMods();
         EraLock.Invalidate();
-        if (BasicUnlocksState.Ready)
-            BasicUnlocks.RefreshPawns();
     }
 }

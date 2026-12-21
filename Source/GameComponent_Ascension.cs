@@ -1,5 +1,4 @@
 using System.Collections.Generic;
-using Ascension.Basics;
 using Ascension.Eras;
 using Ascension.Quests;
 using Ascension.Start;
@@ -46,7 +45,6 @@ public class GameComponent_Ascension : GameComponent
             level = def.techLevel;
         else
             def.techLevel = level;
-        BasicResearch.FinishBelowStart(level);
         EraLock.Invalidate();
     }
 

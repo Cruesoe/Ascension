@@ -10,7 +10,7 @@ $incompatible = @($about.ModMetaData.incompatibleWith.li)
 foreach ($id in 'cruesoe.research.unified', 'ferny.noderesearch', 'ferny.pacingmanager', 'ferny.progressioncore') { if ($incompatible -notcontains $id) { $failures.Add("About.xml incompatibleWith does not list $id") } }
 
 # Every def Ascension defines carries its prefix
-$ownTypes = 'ResearchProjectDef', 'ThingDef', 'Ascension.Quests.QuestHoldDef', 'Ascension.Tree.ReplacedProjectsDef'
+$ownTypes = 'ResearchProjectDef', 'ThingDef', 'Ascension.Quests.QuestHoldDef'
 $gateways = @{}
 foreach ($file in Get-ChildItem (Join-Path $root 'Common') -Recurse -Filter '*.xml' | Where-Object { $_.FullName -match '\\Defs\\' }) {
     [xml]$x = [IO.File]::ReadAllText($file.FullName)
