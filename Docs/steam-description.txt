@@ -1,4 +1,4 @@
-[b]Ascension rebuilds the research tree era by era and makes your colony earn each new one.[/b]
+[b]Ascension splits research into eras and makes your colony earn each new one.[/b]
 
 Research opens one era at a time, and each era ends in a gateway that takes the whole colony forward.
 

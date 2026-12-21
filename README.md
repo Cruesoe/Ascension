@@ -1,6 +1,6 @@
 # Ascension
 
-Climb through the ages. Ascension rebuilds RimWorld's research tree era by era and makes your colony earn each new one.
+Climb through the ages. Ascension splits RimWorld's research into eras and makes your colony earn each new one.
 
 - Every era ends in a gateway, a research project that opens once the whole era is finished and moves the colony into the next era. Later research stays locked until then.
 - Research costs can be scaled for each era, and each gateway's cost set, in the mod settings.

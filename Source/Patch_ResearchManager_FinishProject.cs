@@ -15,7 +15,5 @@ public static class Patch_ResearchManager_FinishProject
         if (EraTree.IsGateway(proj, out TechLevel target))
             Ascend.To(target, showWindow: true);
         QuestHolds.ResearchFinished(proj);
-        if (doCompletionLetter)
-            QuestOnResearch.Finished(proj, researcher);
     }
 }
