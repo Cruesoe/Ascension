@@ -4,6 +4,7 @@ Climb through the ages. Ascension splits RimWorld's research into eras and makes
 
 - Every era ends in a gateway, a research project that opens once the whole era is finished and moves the colony into the next era. Later research stays locked until then.
 - Research costs can be scaled for each era, and each gateway's cost set, in the mod settings.
+- Optional research inflation: each finished project raises the cost of the rest by 1 to 5%. Off by default.
 - Some quests wait for the right era, and any quest can be held until one.
 - A scenario that starts in a later era asks whether earlier eras' research comes finished or stays open.
 - With Vanilla Factions Expanded - Tribals, gateways replace its era advancement rituals.

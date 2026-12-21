@@ -32,7 +32,7 @@ public static class StartResearch
         foreach (ResearchProjectDef gateway in EraTree.Gateways)
         {
             if (EraTree.GatewayTarget(gateway) <= start)
-                progress[gateway] = gateway.Cost;
+                Finish(progress, gateway);
         }
         if (EraTree.AnyBetweenAnimalAnd(start))
         {
@@ -41,7 +41,7 @@ public static class StartResearch
                 for (TechLevel era = TechLevel.Neolithic; era < start; era++)
                 {
                     foreach (ResearchProjectDef project in EraTree.MembersOf(era))
-                        progress[project] = project.Cost;
+                        Finish(progress, project);
                 }
             }
             else
@@ -51,5 +51,11 @@ public static class StartResearch
         }
         Find.ResearchManager.ReapplyAllMods();
         EraLock.Invalidate();
+    }
+
+    private static void Finish(Dictionary<ResearchProjectDef, float> progress, ResearchProjectDef project)
+    {
+        Inflation.Inflation.Add(project);
+        progress[project] = project.baseCost;
     }
 }

@@ -40,6 +40,7 @@ public static class SettingsPage
     private static List<EraRow> eras;
     private static List<GatewayRow> gateways;
     private static List<QuestRow> quests;
+    private static string[] rateLabels;
     private static readonly Listing_Standard Listing = new Listing_Standard();
     private static Vector2 scroll;
     private static float viewHeight = 1200f;
@@ -77,6 +78,13 @@ public static class SettingsPage
                     buffer = settings.gatewayCosts.TryGetValue(gateway.defName, out int chosen) && chosen > 0 ? chosen.ToString() : standard.ToString(),
                 });
             }
+        }
+        if (rateLabels == null)
+        {
+            rateLabels = new string[AscensionSettings.MaxInflationRate + 1];
+            rateLabels[0] = Strings.Get("InflationOff");
+            for (int i = 1; i < rateLabels.Length; i++)
+                rateLabels[i] = "Ascension_InflationRate".Translate(i).Resolve();
         }
         if (quests == null)
         {
@@ -141,6 +149,13 @@ public static class SettingsPage
         GUI.color = ColorLibrary.Yellow;
         listing.Label(Strings.Get("RestartNeeded"));
         GUI.color = Color.white;
+
+        listing.GapLine();
+        listing.Label(Strings.Get("InflationHeading"));
+        listing.Label(Strings.Get("InflationHint"));
+        Rect rateLine = listing.GetRect(RowHeight);
+        Widgets.Label(rateLine.LeftPart(0.3f), rateLabels[Mathf.Clamp(settings.inflationRate, 0, AscensionSettings.MaxInflationRate)]);
+        settings.inflationRate = Mathf.RoundToInt(Widgets.HorizontalSlider(rateLine.RightPart(0.65f), settings.inflationRate, 0f, AscensionSettings.MaxInflationRate, middleAlignment: true, roundTo: 1f));
 
         listing.GapLine();
         listing.Label(Strings.Get("QuestsHeading"));

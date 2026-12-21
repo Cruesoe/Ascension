@@ -18,6 +18,10 @@
   <Ascension_GatewaysHeading>Gateway costs</Ascension_GatewaysHeading>
   <Ascension_GatewayCostTip>Default: {0}, twice the dearest project of the era it leaves.</Ascension_GatewayCostTip>
   <Ascension_RestartNeeded>Cost changes apply when you restart the game.</Ascension_RestartNeeded>
+  <Ascension_InflationHeading>Research inflation</Ascension_InflationHeading>
+  <Ascension_InflationHint>Each finished project raises the cost of every unfinished one by this much, compounding. Points already earned are kept. Gateways, and projects outside the eras, neither count nor cost more. Changes apply at once.</Ascension_InflationHint>
+  <Ascension_InflationOff>Off</Ascension_InflationOff>
+  <Ascension_InflationRate>{0}% per finished project</Ascension_InflationRate>
   <Ascension_QuestsHeading>Quests held until an era</Ascension_QuestsHeading>
   <Ascension_QuestsHint>A held quest doesn't come until the colony reaches its era. Untick one to let it come at any time.</Ascension_QuestsHint>
   <Ascension_AddQuest>Hold another quest</Ascension_AddQuest>

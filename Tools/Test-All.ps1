@@ -7,7 +7,7 @@ if (-not (Test-Path (Join-Path $root '1.7\Assemblies\Ascension.dll'))) { $failur
 $versions = @($about.ModMetaData.supportedVersions.li)
 if ($versions.Count -ne 1 -or $versions[0] -ne '1.7') { $failures.Add("About.xml supportedVersions should list only 1.7, not $($versions -join ', ')") }
 $incompatible = @($about.ModMetaData.incompatibleWith.li)
-foreach ($id in 'cruesoe.research.unified', 'ferny.noderesearch', 'ferny.pacingmanager', 'ferny.progressioncore') { if ($incompatible -notcontains $id) { $failures.Add("About.xml incompatibleWith does not list $id") } }
+foreach ($id in 'cruesoe.research.inflation', 'cruesoe.research.unified', 'ferny.noderesearch', 'ferny.pacingmanager', 'ferny.progressioncore') { if ($incompatible -notcontains $id) { $failures.Add("About.xml incompatibleWith does not list $id") } }
 
 # Every def Ascension defines carries its prefix
 $ownTypes = 'ResearchProjectDef', 'ThingDef', 'Ascension.Quests.QuestHoldDef'

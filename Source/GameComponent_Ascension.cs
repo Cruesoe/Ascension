@@ -22,9 +22,15 @@ public class GameComponent_Ascension : GameComponent
     // The start question's answer; null when it wasn't asked.
     public bool? finishEarlierEras;
 
+    // Saves made before the finished list was kept fill it from progress on load.
+    public bool inflationTracked;
+
+    private List<ResearchProjectDef> finishedResearch;
+
     public GameComponent_Ascension(Game game)
     {
         Instance = this;
+        Inflation.Inflation.Reset();
         ColonyEra.Reset();
         EraLock.Invalidate();
     }
@@ -34,8 +40,19 @@ public class GameComponent_Ascension : GameComponent
         Scribe_Values.Look(ref level, "level");
         Scribe_Values.Look(ref openStart, "openStart");
         Scribe_Collections.Look(ref delayedChainQuests, "delayedChainQuests", LookMode.Value);
+        if (Scribe.mode == LoadSaveMode.Saving)
+            finishedResearch = Inflation.Inflation.Save();
+        Scribe_Collections.Look(ref finishedResearch, "finishedResearch", LookMode.Def);
+        Scribe_Values.Look(ref inflationTracked, "inflationTracked");
+        if (Scribe.mode == LoadSaveMode.Saving)
+            finishedResearch = null;
         if (Scribe.mode == LoadSaveMode.PostLoadInit)
+        {
             delayedChainQuests ??= new HashSet<string>();
+            if (finishedResearch != null)
+                Inflation.Inflation.Load(finishedResearch);
+            finishedResearch = null;
+        }
     }
 
     public override void FinalizeInit()
@@ -45,6 +62,11 @@ public class GameComponent_Ascension : GameComponent
             level = def.techLevel;
         else
             def.techLevel = level;
+        if (!inflationTracked)
+        {
+            Inflation.Inflation.AddReached();
+            inflationTracked = true;
+        }
         EraLock.Invalidate();
     }
 
