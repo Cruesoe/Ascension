@@ -9,7 +9,7 @@
   <packageId>cruesoe.ascension</packageId>
   <description>Climb through the ages. Ascension splits research into eras and makes your colony earn each new one.
 
-Every era ends in a gateway: a research project that opens only once every project of its era is finished. Finishing it moves your colony into the next era. Research from later eras stays locked until then, shown with a padlock and a tooltip naming the gateway it needs.
+Every era ends in a gateway: a research project that opens only once every project of its era is finished. Finishing it moves your colony into the next era, marked with a full-screen moment. Research from later eras stays locked until then, shown with a padlock and a tooltip naming the gateway it needs.
 
 Each era's research costs more than the last, and costs can be scaled for each era in the mod settings, along with each gateway's cost. Research inflation, off by default, makes each finished project raise the cost of the rest by 1 to 5%.
 

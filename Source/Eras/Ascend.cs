@@ -14,6 +14,6 @@ public static class Ascend
         game.SetLevel(target);
         QuestHolds.Release();
         if (showWindow)
-            Find.WindowStack.Add(new Dialog_NewEra(target));
+            Find.WindowStack.Add(new Window_EraMoment(target, openWindow: true));
     }
 }
