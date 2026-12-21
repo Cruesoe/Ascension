@@ -25,8 +25,10 @@ foreach ($file in Get-ChildItem (Join-Path $root 'Common') -Recurse -Filter '*.x
         if ($hold.era -notin 'Neolithic', 'Medieval', 'Industrial', 'Spacer', 'Ultra', 'Archotech') { $failures.Add("$($file.Name): $($hold.quest) is held until unknown era '$($hold.era)'") }
     }
 }
-foreach ($era in 'Neolithic', 'Medieval', 'Industrial', 'Spacer', 'Ultra', 'Archotech') {
-    if ($gateways[$era] -ne "Asc_Gateway_$era") { $failures.Add("No gateway into $era") }
+# Each gateway is named after the era it completes
+$completes = @{ Neolithic = 'Animal'; Medieval = 'Neolithic'; Industrial = 'Medieval'; Spacer = 'Industrial'; Ultra = 'Spacer'; Archotech = 'Ultra' }
+foreach ($era in $completes.Keys) {
+    if ($gateways[$era] -ne "Asc_$($completes[$era])Mastery") { $failures.Add("No gateway into $era named Asc_$($completes[$era])Mastery") }
 }
 
 # A file at the same path in two load folders replaces the other

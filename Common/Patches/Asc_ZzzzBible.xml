@@ -261,205 +261,49 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="Asc_Gateway_Archotech"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_IndustrialMastery"] and ResearchTabDef[defName="Main"]]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
-          <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Archotech"]/researchViewX</xpath>
+          <xpath>/Defs/ResearchProjectDef[defName="Asc_IndustrialMastery"]/researchViewX</xpath>
           <match Class="PatchOperationReplace">
-            <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Archotech"]/researchViewX</xpath>
-            <value>
-              <researchViewX>43</researchViewX>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Archotech"]</xpath>
-            <value>
-              <researchViewX>43</researchViewX>
-            </value>
-          </nomatch>
-        </li>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Archotech"]/researchViewY</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Archotech"]/researchViewY</xpath>
-            <value>
-              <researchViewY>2.8</researchViewY>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Archotech"]</xpath>
-            <value>
-              <researchViewY>2.8</researchViewY>
-            </value>
-          </nomatch>
-        </li>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Archotech"]/tab</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Archotech"]/tab</xpath>
-            <value>
-              <tab>Main</tab>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Archotech"]</xpath>
-            <value>
-              <tab>Main</tab>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="Asc_Gateway_Industrial"] and ResearchTabDef[defName="Main"]]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Industrial"]/researchViewX</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Industrial"]/researchViewX</xpath>
-            <value>
-              <researchViewX>9</researchViewX>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Industrial"]</xpath>
-            <value>
-              <researchViewX>9</researchViewX>
-            </value>
-          </nomatch>
-        </li>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Industrial"]/researchViewY</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Industrial"]/researchViewY</xpath>
-            <value>
-              <researchViewY>2.8</researchViewY>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Industrial"]</xpath>
-            <value>
-              <researchViewY>2.8</researchViewY>
-            </value>
-          </nomatch>
-        </li>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Industrial"]/tab</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Industrial"]/tab</xpath>
-            <value>
-              <tab>Main</tab>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Industrial"]</xpath>
-            <value>
-              <tab>Main</tab>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="Asc_Gateway_Medieval"] and ResearchTabDef[defName="Main"]]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Medieval"]/researchViewX</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Medieval"]/researchViewX</xpath>
-            <value>
-              <researchViewX>3</researchViewX>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Medieval"]</xpath>
-            <value>
-              <researchViewX>3</researchViewX>
-            </value>
-          </nomatch>
-        </li>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Medieval"]/researchViewY</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Medieval"]/researchViewY</xpath>
-            <value>
-              <researchViewY>2.8</researchViewY>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Medieval"]</xpath>
-            <value>
-              <researchViewY>2.8</researchViewY>
-            </value>
-          </nomatch>
-        </li>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Medieval"]/tab</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Medieval"]/tab</xpath>
-            <value>
-              <tab>Main</tab>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Medieval"]</xpath>
-            <value>
-              <tab>Main</tab>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="Asc_Gateway_Spacer"] and ResearchTabDef[defName="Main"]]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Spacer"]/researchViewX</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Spacer"]/researchViewX</xpath>
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_IndustrialMastery"]/researchViewX</xpath>
             <value>
               <researchViewX>29</researchViewX>
             </value>
           </match>
           <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Spacer"]</xpath>
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_IndustrialMastery"]</xpath>
             <value>
               <researchViewX>29</researchViewX>
             </value>
           </nomatch>
         </li>
         <li Class="PatchOperationConditional">
-          <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Spacer"]/researchViewY</xpath>
+          <xpath>/Defs/ResearchProjectDef[defName="Asc_IndustrialMastery"]/researchViewY</xpath>
           <match Class="PatchOperationReplace">
-            <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Spacer"]/researchViewY</xpath>
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_IndustrialMastery"]/researchViewY</xpath>
             <value>
               <researchViewY>2.8</researchViewY>
             </value>
           </match>
           <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Spacer"]</xpath>
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_IndustrialMastery"]</xpath>
             <value>
               <researchViewY>2.8</researchViewY>
             </value>
           </nomatch>
         </li>
         <li Class="PatchOperationConditional">
-          <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Spacer"]/tab</xpath>
+          <xpath>/Defs/ResearchProjectDef[defName="Asc_IndustrialMastery"]/tab</xpath>
           <match Class="PatchOperationReplace">
-            <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Spacer"]/tab</xpath>
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_IndustrialMastery"]/tab</xpath>
             <value>
               <tab>Main</tab>
             </value>
           </match>
           <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Spacer"]</xpath>
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_IndustrialMastery"]</xpath>
             <value>
               <tab>Main</tab>
             </value>
@@ -469,49 +313,205 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="Asc_Gateway_Ultra"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_MedievalMastery"] and ResearchTabDef[defName="Main"]]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
-          <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Ultra"]/researchViewX</xpath>
+          <xpath>/Defs/ResearchProjectDef[defName="Asc_MedievalMastery"]/researchViewX</xpath>
           <match Class="PatchOperationReplace">
-            <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Ultra"]/researchViewX</xpath>
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_MedievalMastery"]/researchViewX</xpath>
             <value>
-              <researchViewX>39</researchViewX>
+              <researchViewX>9</researchViewX>
             </value>
           </match>
           <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Ultra"]</xpath>
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_MedievalMastery"]</xpath>
             <value>
-              <researchViewX>39</researchViewX>
+              <researchViewX>9</researchViewX>
             </value>
           </nomatch>
         </li>
         <li Class="PatchOperationConditional">
-          <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Ultra"]/researchViewY</xpath>
+          <xpath>/Defs/ResearchProjectDef[defName="Asc_MedievalMastery"]/researchViewY</xpath>
           <match Class="PatchOperationReplace">
-            <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Ultra"]/researchViewY</xpath>
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_MedievalMastery"]/researchViewY</xpath>
             <value>
               <researchViewY>2.8</researchViewY>
             </value>
           </match>
           <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Ultra"]</xpath>
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_MedievalMastery"]</xpath>
             <value>
               <researchViewY>2.8</researchViewY>
             </value>
           </nomatch>
         </li>
         <li Class="PatchOperationConditional">
-          <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Ultra"]/tab</xpath>
+          <xpath>/Defs/ResearchProjectDef[defName="Asc_MedievalMastery"]/tab</xpath>
           <match Class="PatchOperationReplace">
-            <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Ultra"]/tab</xpath>
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_MedievalMastery"]/tab</xpath>
             <value>
               <tab>Main</tab>
             </value>
           </match>
           <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ResearchProjectDef[defName="Asc_Gateway_Ultra"]</xpath>
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_MedievalMastery"]</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_NeolithicMastery"] and ResearchTabDef[defName="Main"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="Asc_NeolithicMastery"]/researchViewX</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_NeolithicMastery"]/researchViewX</xpath>
+            <value>
+              <researchViewX>3</researchViewX>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_NeolithicMastery"]</xpath>
+            <value>
+              <researchViewX>3</researchViewX>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="Asc_NeolithicMastery"]/researchViewY</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_NeolithicMastery"]/researchViewY</xpath>
+            <value>
+              <researchViewY>2.8</researchViewY>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_NeolithicMastery"]</xpath>
+            <value>
+              <researchViewY>2.8</researchViewY>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="Asc_NeolithicMastery"]/tab</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_NeolithicMastery"]/tab</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_NeolithicMastery"]</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_SpacerMastery"] and ResearchTabDef[defName="Main"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="Asc_SpacerMastery"]/researchViewX</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_SpacerMastery"]/researchViewX</xpath>
+            <value>
+              <researchViewX>39</researchViewX>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_SpacerMastery"]</xpath>
+            <value>
+              <researchViewX>39</researchViewX>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="Asc_SpacerMastery"]/researchViewY</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_SpacerMastery"]/researchViewY</xpath>
+            <value>
+              <researchViewY>2.8</researchViewY>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_SpacerMastery"]</xpath>
+            <value>
+              <researchViewY>2.8</researchViewY>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="Asc_SpacerMastery"]/tab</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_SpacerMastery"]/tab</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_SpacerMastery"]</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_UltraMastery"] and ResearchTabDef[defName="Main"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="Asc_UltraMastery"]/researchViewX</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_UltraMastery"]/researchViewX</xpath>
+            <value>
+              <researchViewX>43</researchViewX>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_UltraMastery"]</xpath>
+            <value>
+              <researchViewX>43</researchViewX>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="Asc_UltraMastery"]/researchViewY</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_UltraMastery"]/researchViewY</xpath>
+            <value>
+              <researchViewY>2.8</researchViewY>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_UltraMastery"]</xpath>
+            <value>
+              <researchViewY>2.8</researchViewY>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="Asc_UltraMastery"]/tab</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_UltraMastery"]/tab</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_UltraMastery"]</xpath>
             <value>
               <tab>Main</tab>
             </value>
