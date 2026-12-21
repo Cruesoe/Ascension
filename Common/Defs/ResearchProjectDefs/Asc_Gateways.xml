@@ -2,7 +2,7 @@
 <Defs>
   <ResearchProjectDef>
     <defName>Asc_Gateway_Medieval</defName>
-    <label>medieval ascension</label>
+    <label>neolithic mastery</label>
     <description>Bring your people's crafts together into a settled, medieval way of life. Your colony enters the medieval era, and its research opens. Opens once every neolithic project is finished.</description>
     <baseCost>1000</baseCost>
     <techLevel>Neolithic</techLevel>
@@ -17,7 +17,7 @@
   </ResearchProjectDef>
   <ResearchProjectDef>
     <defName>Asc_Gateway_Industrial</defName>
-    <label>industrial ascension</label>
+    <label>medieval mastery</label>
     <description>Put machines and power to work. Your colony enters the industrial era, and its research opens. Opens once every medieval project is finished.</description>
     <baseCost>1000</baseCost>
     <techLevel>Medieval</techLevel>
@@ -32,7 +32,7 @@
   </ResearchProjectDef>
   <ResearchProjectDef>
     <defName>Asc_Gateway_Spacer</defName>
-    <label>spacer ascension</label>
+    <label>industrial mastery</label>
     <description>Reach for the stars. Your colony enters the spacer era, and its research opens. Opens once every industrial project is finished.</description>
     <baseCost>1000</baseCost>
     <techLevel>Industrial</techLevel>
@@ -47,7 +47,7 @@
   </ResearchProjectDef>
   <ResearchProjectDef>
     <defName>Asc_Gateway_Ultra</defName>
-    <label>ultra ascension</label>
+    <label>spacer mastery</label>
     <description>Master the technologies at the edge of human understanding. Your colony enters the ultra era, and its research opens. Opens once every spacer project is finished.</description>
     <baseCost>1000</baseCost>
     <techLevel>Spacer</techLevel>
@@ -62,7 +62,7 @@
   </ResearchProjectDef>
   <ResearchProjectDef>
     <defName>Asc_Gateway_Archotech</defName>
-    <label>archotech ascension</label>
+    <label>ultra mastery</label>
     <description>Begin to grasp the minds beyond humanity. Your colony enters the archotech era, and its research opens. Opens once every ultra project is finished.</description>
     <baseCost>1000</baseCost>
     <techLevel>Ultra</techLevel>
