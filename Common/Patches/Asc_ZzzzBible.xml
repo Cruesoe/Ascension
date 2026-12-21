@@ -3397,13 +3397,13 @@
           <match Class="PatchOperationReplace">
             <xpath>/Defs/ResearchProjectDef[defName="HospitalBed"]/researchViewX</xpath>
             <value>
-              <researchViewX>19</researchViewX>
+              <researchViewX>18</researchViewX>
             </value>
           </match>
           <nomatch Class="PatchOperationAdd">
             <xpath>/Defs/ResearchProjectDef[defName="HospitalBed"]</xpath>
             <value>
-              <researchViewX>19</researchViewX>
+              <researchViewX>18</researchViewX>
             </value>
           </nomatch>
         </li>
@@ -3412,13 +3412,13 @@
           <match Class="PatchOperationReplace">
             <xpath>/Defs/ResearchProjectDef[defName="HospitalBed"]/researchViewY</xpath>
             <value>
-              <researchViewY>2.1</researchViewY>
+              <researchViewY>0</researchViewY>
             </value>
           </match>
           <nomatch Class="PatchOperationAdd">
             <xpath>/Defs/ResearchProjectDef[defName="HospitalBed"]</xpath>
             <value>
-              <researchViewY>2.1</researchViewY>
+              <researchViewY>0</researchViewY>
             </value>
           </nomatch>
         </li>
@@ -4593,13 +4593,13 @@
           <match Class="PatchOperationReplace">
             <xpath>/Defs/ResearchProjectDef[defName="OrbitalTech"]/researchViewX</xpath>
             <value>
-              <researchViewX>20</researchViewX>
+              <researchViewX>19</researchViewX>
             </value>
           </match>
           <nomatch Class="PatchOperationAdd">
             <xpath>/Defs/ResearchProjectDef[defName="OrbitalTech"]</xpath>
             <value>
-              <researchViewX>20</researchViewX>
+              <researchViewX>19</researchViewX>
             </value>
           </nomatch>
         </li>
@@ -6413,13 +6413,13 @@
           <match Class="PatchOperationReplace">
             <xpath>/Defs/ResearchProjectDef[defName="TransportPod"]/researchViewX</xpath>
             <value>
-              <researchViewX>19</researchViewX>
+              <researchViewX>18</researchViewX>
             </value>
           </match>
           <nomatch Class="PatchOperationAdd">
             <xpath>/Defs/ResearchProjectDef[defName="TransportPod"]</xpath>
             <value>
-              <researchViewX>19</researchViewX>
+              <researchViewX>18</researchViewX>
             </value>
           </nomatch>
         </li>
@@ -6428,13 +6428,13 @@
           <match Class="PatchOperationReplace">
             <xpath>/Defs/ResearchProjectDef[defName="TransportPod"]/researchViewY</xpath>
             <value>
-              <researchViewY>1.4</researchViewY>
+              <researchViewY>2.1</researchViewY>
             </value>
           </match>
           <nomatch Class="PatchOperationAdd">
             <xpath>/Defs/ResearchProjectDef[defName="TransportPod"]</xpath>
             <value>
-              <researchViewY>1.4</researchViewY>
+              <researchViewY>2.1</researchViewY>
             </value>
           </nomatch>
         </li>
@@ -7052,13 +7052,13 @@
           <match Class="PatchOperationReplace">
             <xpath>/Defs/ResearchProjectDef[defName="VitalsMonitor"]/researchViewY</xpath>
             <value>
-              <researchViewY>2.1</researchViewY>
+              <researchViewY>0</researchViewY>
             </value>
           </match>
           <nomatch Class="PatchOperationAdd">
             <xpath>/Defs/ResearchProjectDef[defName="VitalsMonitor"]</xpath>
             <value>
-              <researchViewY>2.1</researchViewY>
+              <researchViewY>0</researchViewY>
             </value>
           </nomatch>
         </li>
@@ -8068,6 +8068,47 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="HospitalBed"] and ResearchProjectDef[defName="MedicineProduction"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="HospitalBed"]/prerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="HospitalBed"]/prerequisites</xpath>
+            <value>
+              <prerequisites Inherit="False">
+                <li>MedicineProduction</li>
+              </prerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="HospitalBed"]</xpath>
+            <value>
+              <prerequisites Inherit="False">
+                <li>MedicineProduction</li>
+              </prerequisites>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="HospitalBed"]/hiddenPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="HospitalBed"]/hiddenPrerequisites</xpath>
+            <value>
+              <hiddenPrerequisites Inherit="False" />
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="HospitalBed"]</xpath>
+            <value>
+              <hiddenPrerequisites Inherit="False" />
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
     <xpath>/Defs[ResearchProjectDef[defName="Asc_MedievalMastery"] and ResearchProjectDef[defName="ComplexFurniture"] and ResearchProjectDef[defName="MF_ModernFurniture"]]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
@@ -8231,6 +8272,47 @@
           </match>
           <nomatch Class="PatchOperationAdd">
             <xpath>/Defs/ResearchProjectDef[defName="NeuralComputation"]</xpath>
+            <value>
+              <hiddenPrerequisites Inherit="False" />
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="OrbitalTech"] and ResearchProjectDef[defName="TransportPod"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="OrbitalTech"]/prerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="OrbitalTech"]/prerequisites</xpath>
+            <value>
+              <prerequisites Inherit="False">
+                <li>TransportPod</li>
+              </prerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="OrbitalTech"]</xpath>
+            <value>
+              <prerequisites Inherit="False">
+                <li>TransportPod</li>
+              </prerequisites>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="OrbitalTech"]/hiddenPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="OrbitalTech"]/hiddenPrerequisites</xpath>
+            <value>
+              <hiddenPrerequisites Inherit="False" />
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="OrbitalTech"]</xpath>
             <value>
               <hiddenPrerequisites Inherit="False" />
             </value>
