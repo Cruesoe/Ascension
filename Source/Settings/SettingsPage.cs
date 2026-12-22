@@ -104,20 +104,13 @@ public static class SettingsPage
         {
             quests = new List<QuestRow>();
             foreach (QuestHold hold in QuestHolds.ShippedHolds)
-                quests.Add(new QuestRow { quest = hold.quest, label = QuestLabel(hold.quest), shippedEra = hold.era });
+                quests.Add(new QuestRow { quest = hold.quest, label = QuestNames.Label(hold.quest), shippedEra = hold.era });
             foreach (QuestHoldSetting setting in settings.questHolds)
             {
                 if (setting.added && DefDatabase<QuestScriptDef>.GetNamedSilentFail(setting.quest) != null)
-                    quests.Add(new QuestRow { quest = setting.quest, label = QuestLabel(setting.quest), added = true });
+                    quests.Add(new QuestRow { quest = setting.quest, label = QuestNames.Label(setting.quest), added = true });
             }
         }
-    }
-
-    public static string QuestLabel(string defName)
-    {
-        QuestScriptDef def = DefDatabase<QuestScriptDef>.GetNamedSilentFail(defName);
-        string mod = def?.modContentPack?.Name;
-        return mod == null ? defName : defName + " (" + mod + ")";
     }
 
     public static void Draw(Rect inRect)
@@ -185,7 +178,9 @@ public static class SettingsPage
             bool was = enabled;
             Widgets.Checkbox(check.position, ref enabled);
             Rect eraButton = new Rect(line.xMax - 150f - (row.added ? 34f : 0f), line.y, 150f, line.height);
-            Widgets.Label(new Rect(line.x + 30f, line.y, eraButton.x - line.x - 34f, line.height), row.label);
+            Rect label = new Rect(line.x + 30f, line.y, eraButton.x - line.x - 34f, line.height);
+            Widgets.Label(label, row.label);
+            TooltipHandler.TipRegion(label, row.quest);
             if (Widgets.ButtonText(eraButton, eraNames[(int)era]))
                 Find.WindowStack.Add(new FloatMenu(EraOptions(row)));
             if (row.added && Widgets.ButtonImage(new Rect(line.xMax - 28f, line.y + 3f, 24f, 24f), TexButton.Delete))

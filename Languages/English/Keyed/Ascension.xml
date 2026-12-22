@@ -29,5 +29,21 @@
   <Ascension_QuestsHeading>Quests held until an era</Ascension_QuestsHeading>
   <Ascension_QuestsHint>A held quest doesn't come until the colony reaches its era. Untick one to let it come at any time.</Ascension_QuestsHint>
   <Ascension_AddQuest>Hold another quest</Ascension_AddQuest>
+  <Ascension_Quest_VFEM2_OpportunitySite_SiegeCamp>Siege camp</Ascension_Quest_VFEM2_OpportunitySite_SiegeCamp>
+  <Ascension_Quest_VFEM2_OpportunitySite_Skirmish>Skirmish</Ascension_Quest_VFEM2_OpportunitySite_Skirmish>
+  <Ascension_Quest_BuildMonument_Basic>Build a monument</Ascension_Quest_BuildMonument_Basic>
+  <Ascension_Quest_BuildMonument_TimeProtect>Build and protect a monument</Ascension_Quest_BuildMonument_TimeProtect>
+  <Ascension_Quest_Hospitality_Refugee>Shelter refugees</Ascension_Quest_Hospitality_Refugee>
+  <Ascension_Quest_Hospitality_Joiners>Host guests</Ascension_Quest_Hospitality_Joiners>
+  <Ascension_Quest_Hospitality_Prisoners>Guard prisoners</Ascension_Quest_Hospitality_Prisoners>
+  <Ascension_Quest_SurveySite>Protect a survey site</Ascension_Quest_SurveySite>
+  <Ascension_Quest_GravshipWreckage>Gravship wreckage</Ascension_Quest_GravshipWreckage>
+  <Ascension_Quest_OrbitalFugitive>Orbital fugitive</Ascension_Quest_OrbitalFugitive>
+  <Ascension_Quest_OpportunitySite_AlphaThrumbo_Giver>Alpha thrumbo sighting</Ascension_Quest_OpportunitySite_AlphaThrumbo_Giver>
+  <Ascension_Quest_OpportunitySite_AncientComplex_Giver>Ancient complex</Ascension_Quest_OpportunitySite_AncientComplex_Giver>
+  <Ascension_Quest_OpportunitySite_BanditCamp_Giver>Bandit camp</Ascension_Quest_OpportunitySite_BanditCamp_Giver>
+  <Ascension_Quest_OpportunitySite_ItemStash_Giver>Item stash</Ascension_Quest_OpportunitySite_ItemStash_Giver>
+  <Ascension_Quest_OpportunitySite_AncientComplex>Ancient complex</Ascension_Quest_OpportunitySite_AncientComplex>
+  <Ascension_Quest_OpportunitySite_AncientComplex_Mechanitor>Mechanitor complex</Ascension_Quest_OpportunitySite_AncientComplex_Mechanitor>
 
 </LanguageData>

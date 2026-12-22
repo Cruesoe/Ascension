@@ -51,8 +51,19 @@ foreach ($k in $keys.LanguageData.ChildNodes) { if ($k.NodeType -eq 'Element' -a
 $code = (Get-ChildItem (Join-Path $root 'Source') -Recurse -Filter '*.cs' | Where-Object { $_.FullName -notmatch '\\obj\\' } | ForEach-Object { [IO.File]::ReadAllText($_.FullName) }) -join "`n"
 foreach ($k in $keys.LanguageData.ChildNodes) {
     if ($k.NodeType -ne 'Element') { continue }
-    $short = $k.get_Name() -replace '^Ascension_', '' -replace '^(EraLine_).+$', '$1'
+    $short = $k.get_Name() -replace '^Ascension_', '' -replace '^(EraLine_|Quest_).+$', '$1'
     if (-not $code.Contains("""Ascension_$short""") -and -not $code.Contains("Get(""$short""")) { $failures.Add("Translation key $($k.get_Name()) is not used") }
+}
+
+# Every held quest in a loaded folder has a name
+foreach ($li in $loadFolders.SelectNodes('/loadFolders/v1.7/li')) {
+    $defs = Join-Path $root "$($li.InnerText.Trim('/', ' '))\Defs\QuestHoldDefs"
+    if (-not (Test-Path $defs)) { continue }
+    foreach ($file in Get-ChildItem $defs -Recurse -Filter '*.xml') {
+        foreach ($quest in ([xml][IO.File]::ReadAllText($file.FullName)).SelectNodes('//holds/li/quest')) {
+            if (-not $keys.LanguageData.SelectSingleNode("Ascension_Quest_$($quest.InnerText)")) { $failures.Add("$($file.Name): $($quest.InnerText) has no Ascension_Quest_ name") }
+        }
+    }
 }
 
 # Masteries can't wait for research that needs a techprint, a grav engine or content the difficulty hides
