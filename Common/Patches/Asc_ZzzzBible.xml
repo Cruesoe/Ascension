@@ -317,6 +317,598 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_ForagedDraughts"] and ThingDef[defName="VFEM2_AmnesiaDraught"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_AmnesiaDraught"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="VFEM2_AmnesiaDraught"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="VFEM2_AmnesiaDraught"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite>Asc_ForagedDraughts</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="VFEM2_AmnesiaDraught"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite>Asc_ForagedDraughts</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_AmnesiaDraught"]</xpath>
+            <value>
+              <recipeMaker>
+                <researchPrerequisite>Asc_ForagedDraughts</researchPrerequisite>
+              </recipeMaker>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_HerbalDraughts"] and ThingDef[defName="VFEM2_AntitoxDraught"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_AntitoxDraught"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="VFEM2_AntitoxDraught"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="VFEM2_AntitoxDraught"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite>Asc_HerbalDraughts</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="VFEM2_AntitoxDraught"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite>Asc_HerbalDraughts</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_AntitoxDraught"]</xpath>
+            <value>
+              <recipeMaker>
+                <researchPrerequisite>Asc_HerbalDraughts</researchPrerequisite>
+              </recipeMaker>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_HerbalDraughts"] and ThingDef[defName="VFEM2_ClarityDraught"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_ClarityDraught"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="VFEM2_ClarityDraught"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="VFEM2_ClarityDraught"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite>Asc_HerbalDraughts</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="VFEM2_ClarityDraught"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite>Asc_HerbalDraughts</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_ClarityDraught"]</xpath>
+            <value>
+              <recipeMaker>
+                <researchPrerequisite>Asc_HerbalDraughts</researchPrerequisite>
+              </recipeMaker>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_FungalDraughts"] and ThingDef[defName="VFEM2_ComaDraught"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_ComaDraught"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="VFEM2_ComaDraught"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="VFEM2_ComaDraught"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite>Asc_FungalDraughts</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="VFEM2_ComaDraught"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite>Asc_FungalDraughts</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_ComaDraught"]</xpath>
+            <value>
+              <recipeMaker>
+                <researchPrerequisite>Asc_FungalDraughts</researchPrerequisite>
+              </recipeMaker>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_ForagedDraughts"] and ThingDef[defName="VFEM2_EfficiencyDraught"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_EfficiencyDraught"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="VFEM2_EfficiencyDraught"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="VFEM2_EfficiencyDraught"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite>Asc_ForagedDraughts</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="VFEM2_EfficiencyDraught"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite>Asc_ForagedDraughts</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_EfficiencyDraught"]</xpath>
+            <value>
+              <recipeMaker>
+                <researchPrerequisite>Asc_ForagedDraughts</researchPrerequisite>
+              </recipeMaker>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_ForagedDraughts"] and ThingDef[defName="VFEM2_FertilityDraught"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_FertilityDraught"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="VFEM2_FertilityDraught"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="VFEM2_FertilityDraught"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite>Asc_ForagedDraughts</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="VFEM2_FertilityDraught"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite>Asc_ForagedDraughts</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_FertilityDraught"]</xpath>
+            <value>
+              <recipeMaker>
+                <researchPrerequisite>Asc_ForagedDraughts</researchPrerequisite>
+              </recipeMaker>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_ForagedDraughts"] and ThingDef[defName="VFEM2_FocusDraught"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_FocusDraught"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="VFEM2_FocusDraught"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="VFEM2_FocusDraught"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite>Asc_ForagedDraughts</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="VFEM2_FocusDraught"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite>Asc_ForagedDraughts</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_FocusDraught"]</xpath>
+            <value>
+              <recipeMaker>
+                <researchPrerequisite>Asc_ForagedDraughts</researchPrerequisite>
+              </recipeMaker>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_FungalDraughts"] and ThingDef[defName="VFEM2_HealingDraught"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_HealingDraught"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="VFEM2_HealingDraught"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="VFEM2_HealingDraught"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite>Asc_FungalDraughts</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="VFEM2_HealingDraught"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite>Asc_FungalDraughts</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_HealingDraught"]</xpath>
+            <value>
+              <recipeMaker>
+                <researchPrerequisite>Asc_FungalDraughts</researchPrerequisite>
+              </recipeMaker>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_FungalDraughts"] and ThingDef[defName="VFEM2_HemogenDraught"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_HemogenDraught"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="VFEM2_HemogenDraught"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="VFEM2_HemogenDraught"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite>Asc_FungalDraughts</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="VFEM2_HemogenDraught"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite>Asc_FungalDraughts</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_HemogenDraught"]</xpath>
+            <value>
+              <recipeMaker>
+                <researchPrerequisite>Asc_FungalDraughts</researchPrerequisite>
+              </recipeMaker>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_HerbalDraughts"] and ThingDef[defName="VFEM2_ImmunizationDraught"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_ImmunizationDraught"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="VFEM2_ImmunizationDraught"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="VFEM2_ImmunizationDraught"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite>Asc_HerbalDraughts</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="VFEM2_ImmunizationDraught"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite>Asc_HerbalDraughts</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_ImmunizationDraught"]</xpath>
+            <value>
+              <recipeMaker>
+                <researchPrerequisite>Asc_HerbalDraughts</researchPrerequisite>
+              </recipeMaker>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_FungalDraughts"] and ThingDef[defName="VFEM2_InspirationDraught"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_InspirationDraught"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="VFEM2_InspirationDraught"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="VFEM2_InspirationDraught"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite>Asc_FungalDraughts</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="VFEM2_InspirationDraught"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite>Asc_FungalDraughts</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_InspirationDraught"]</xpath>
+            <value>
+              <recipeMaker>
+                <researchPrerequisite>Asc_FungalDraughts</researchPrerequisite>
+              </recipeMaker>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_FungalDraughts"] and ThingDef[defName="VFEM2_PainkillerDraught"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_PainkillerDraught"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="VFEM2_PainkillerDraught"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="VFEM2_PainkillerDraught"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite>Asc_FungalDraughts</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="VFEM2_PainkillerDraught"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite>Asc_FungalDraughts</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_PainkillerDraught"]</xpath>
+            <value>
+              <recipeMaker>
+                <researchPrerequisite>Asc_FungalDraughts</researchPrerequisite>
+              </recipeMaker>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_ForagedDraughts"] and ThingDef[defName="VFEM2_PoisonDraught"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_PoisonDraught"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="VFEM2_PoisonDraught"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="VFEM2_PoisonDraught"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite>Asc_ForagedDraughts</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="VFEM2_PoisonDraught"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite>Asc_ForagedDraughts</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_PoisonDraught"]</xpath>
+            <value>
+              <recipeMaker>
+                <researchPrerequisite>Asc_ForagedDraughts</researchPrerequisite>
+              </recipeMaker>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_FungalDraughts"] and ThingDef[defName="VFEM2_StoneskinDraught"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_StoneskinDraught"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="VFEM2_StoneskinDraught"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="VFEM2_StoneskinDraught"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite>Asc_FungalDraughts</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="VFEM2_StoneskinDraught"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite>Asc_FungalDraughts</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_StoneskinDraught"]</xpath>
+            <value>
+              <recipeMaker>
+                <researchPrerequisite>Asc_FungalDraughts</researchPrerequisite>
+              </recipeMaker>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_HerbalDraughts"] and ThingDef[defName="VFEM2_StrengthDraught"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_StrengthDraught"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="VFEM2_StrengthDraught"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="VFEM2_StrengthDraught"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite>Asc_HerbalDraughts</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="VFEM2_StrengthDraught"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite>Asc_HerbalDraughts</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_StrengthDraught"]</xpath>
+            <value>
+              <recipeMaker>
+                <researchPrerequisite>Asc_HerbalDraughts</researchPrerequisite>
+              </recipeMaker>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_HerbalDraughts"] and ThingDef[defName="VFEM2_TorturerDraught"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_TorturerDraught"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="VFEM2_TorturerDraught"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="VFEM2_TorturerDraught"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite>Asc_HerbalDraughts</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="VFEM2_TorturerDraught"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite>Asc_HerbalDraughts</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_TorturerDraught"]</xpath>
+            <value>
+              <recipeMaker>
+                <researchPrerequisite>Asc_HerbalDraughts</researchPrerequisite>
+              </recipeMaker>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
     <xpath>/Defs[ResearchProjectDef[defName="Asc_Lights"] and ThingDef[defName="VFE_DeskLamp"]]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
@@ -9104,6 +9696,28 @@
             <xpath>/Defs/ResearchProjectDef[defName="Smithing"]</xpath>
             <value>
               <baseCost>670</baseCost>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="VFEM2_Alchemy"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="VFEM2_Alchemy"]/baseCost</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="VFEM2_Alchemy"]/baseCost</xpath>
+            <value>
+              <baseCost>600</baseCost>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="VFEM2_Alchemy"]</xpath>
+            <value>
+              <baseCost>600</baseCost>
             </value>
           </nomatch>
         </li>

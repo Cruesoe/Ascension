@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ResearchProjectDef>
+    <defName>Asc_HerbalDraughts</defName>
+    <label>herbal draughts</label>
+    <description>Brew draughts from garden-grown herbs and flowers at a draught lab.</description>
+    <baseCost>250</baseCost>
+    <techLevel>Medieval</techLevel>
+    <prerequisites>
+      <li>VFEM2_Alchemy</li>
+    </prerequisites>
+    <tab>Main</tab>
+    <researchViewX>4</researchViewX>
+    <researchViewY>4.2</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>Asc_ForagedDraughts</defName>
+    <label>foraged draughts</label>
+    <description>Brew draughts from ingredients gathered beyond the garden, such as honey, agave and insect jelly, at a draught lab.</description>
+    <baseCost>300</baseCost>
+    <techLevel>Medieval</techLevel>
+    <prerequisites>
+      <li>VFEM2_Alchemy</li>
+    </prerequisites>
+    <tab>Main</tab>
+    <researchViewX>4</researchViewX>
+    <researchViewY>4.9</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>Asc_FungalDraughts</defName>
+    <label>fungal draughts</label>
+    <description>Brew potent draughts from glowstool, a slow-growing mushroom that dies in the light, at a draught lab.</description>
+    <baseCost>350</baseCost>
+    <techLevel>Medieval</techLevel>
+    <prerequisites>
+      <li>Asc_HerbalDraughts</li>
+    </prerequisites>
+    <tab>Main</tab>
+    <researchViewX>6</researchViewX>
+    <researchViewY>4.9</researchViewY>
+  </ResearchProjectDef>
+
+</Defs>
