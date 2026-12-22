@@ -26,6 +26,7 @@ Ascension is new and still a work in progress. Limited mod support at present. F
 
 [h2]Compatibility[/h2]
 [list]
+[*]The mods whose research Ascension sorts into its eras are listed in [url=https://steamcommunity.com/workshop/filedetails/discussion/3861020663/743820933934954768/]Supported mods[/url].
 [*]Not compatible with the mods in [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3521297585]The Progression Modpack[/url] named Progression, [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3809921502]ProgressionLESS[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3729878405]Node Research[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3613142246]Pacing Manager[/url] or [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3705261001]Research: Inflation[/url], which all change the same research.
 [*]With both [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3416243474]Neat Storage[/url] and [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3237638097]Reel's Expanded Storage[/url] loaded, the weaker of each pair of matching storage buildings is left out of the build menu. Ones already built keep working.
 [*]Can be added to an existing save. Finished research is kept, but your colony begins at its starting era, so later research locks until you finish the masteries before it. A new colony is the best way to play it.
