@@ -11,5 +11,5 @@ public static class Patch_GameComponent_Tribals_TryRegisterAdvancementObligation
 
     public static MethodBase TargetMethod() => AccessTools.Method("VFETribals.GameComponent_Tribals:TryRegisterAdvancementObligation");
 
-    public static bool Prefix() => false;
+    public static bool Prefix() => !TribalsState.GatewaysReplaceRituals;
 }

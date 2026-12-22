@@ -5,7 +5,6 @@ using Verse;
 
 namespace Ascension.Settings;
 
-// Every quest the loaded mods define, to give one an era hold.
 public class Dialog_PickQuest : Window
 {
     private const float RowHeight = 28f;

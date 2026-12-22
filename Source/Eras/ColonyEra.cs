@@ -7,13 +7,12 @@ namespace Ascension.Eras;
 // A faction def's tech level isn't saved, so each game puts the player factions back to their startup levels first.
 public static class ColonyEra
 {
-    // Lifetime: session.
+    // Lifetime: until defs reload.
     private static readonly Dictionary<FactionDef, TechLevel> Startup = new Dictionary<FactionDef, TechLevel>();
 
     public static void Snapshot()
     {
-        if (Startup.Count > 0)
-            return;
+        Startup.Clear();
         foreach (FactionDef def in DefDatabase<FactionDef>.AllDefsListForReading)
         {
             if (def.isPlayer)

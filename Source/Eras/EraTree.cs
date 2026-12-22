@@ -4,7 +4,7 @@ using Verse;
 
 namespace Ascension.Eras;
 
-// Which projects make up each era, and the gateways between them. Lifetime: session, built once defs are final.
+// Which projects make up each era, and the gateways between them. Lifetime: until defs reload.
 public static class EraTree
 {
     public const int LevelCount = (int)TechLevel.Archotech + 1;
@@ -54,12 +54,11 @@ public static class EraTree
                 continue;
             int era = (int)EraOf(project);
             Members[era].Add(project);
-            if (project.TechprintCount <= 0)
+            if (!NeedsFind(project, new HashSet<ResearchProjectDef>()))
                 Required[era].Add(project);
             Totals[era] += project.baseCost;
             Counted.Add(project);
         }
-        ColonyEra.Snapshot();
         Ready = true;
     }
 
@@ -71,13 +70,33 @@ public static class EraTree
 
     public static List<ResearchProjectDef> MembersOf(TechLevel level) => Members[(int)level];
 
-    // The era's projects that need nothing else from the era.
+    // Research that waits on a techprint or an inspected grav engine, itself or through a prerequisite.
+    private static bool NeedsFind(ResearchProjectDef project, HashSet<ResearchProjectDef> seen)
+    {
+        if (!seen.Add(project))
+            return false;
+        return project.TechprintCount > 0 || project.requireGravEngineInspected || AnyNeedsFind(project.prerequisites, seen) || AnyNeedsFind(project.hiddenPrerequisites, seen);
+    }
+
+    private static bool AnyNeedsFind(List<ResearchProjectDef> list, HashSet<ResearchProjectDef> seen)
+    {
+        if (list == null)
+            return false;
+        foreach (ResearchProjectDef project in list)
+        {
+            if (NeedsFind(project, seen))
+                return true;
+        }
+        return false;
+    }
+
+    // The era's unfinished projects that need nothing else from the era, nor a techprint still to be found.
     public static List<ResearchProjectDef> EntryProjects(TechLevel level)
     {
         var result = new List<ResearchProjectDef>();
         foreach (ResearchProjectDef project in MembersOf(level))
         {
-            if (!AnyInEra(project.prerequisites, level) && !AnyInEra(project.hiddenPrerequisites, level))
+            if (!project.IsFinished && project.TechprintRequirementMet && !EraLock.HiddenByDifficulty(project) && !AnyInEra(project.prerequisites, level) && !AnyInEra(project.hiddenPrerequisites, level))
                 result.Add(project);
         }
         result.SortBy(p => p.ResearchViewY);
@@ -96,7 +115,7 @@ public static class EraTree
         return false;
     }
 
-    // The era's projects its gateway waits for: research that needs techprints isn't one.
+    // The era's projects its gateway waits for, before any the difficulty hides are left out.
     public static List<ResearchProjectDef> RequiredFor(TechLevel level) => Required[(int)level];
 
     public static float TotalCost(TechLevel level) => Totals[(int)level];

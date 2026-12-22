@@ -1,3 +1,4 @@
+using RimWorld;
 using Verse;
 
 namespace Ascension.Eras.Tribals;
@@ -6,4 +7,7 @@ namespace Ascension.Eras.Tribals;
 public static class TribalsState
 {
     public static readonly bool Active = ModsConfig.IsActive("OskarPotocki.VFE.Tribals");
+
+    // Without a gateway out of the Animal era, the rituals are the only way on.
+    public static bool GatewaysReplaceRituals => EraTree.GatewayInto(TechLevel.Neolithic) != null;
 }

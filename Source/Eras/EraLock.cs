@@ -12,13 +12,61 @@ public static class EraLock
 
     private static int version;
     private static int countedVersion = -1;
+    private static (TechLevel, bool, bool, bool, bool, bool) seenState;
     private static readonly int[] Unfinished = new int[EraTree.LevelCount];
+    private static readonly List<ResearchProjectDef>[] Required = new List<ResearchProjectDef>[EraTree.LevelCount];
 
-    // Lifetime: until research or the colony's era changes (version).
+    // Lifetime: until research, the colony's era or the difficulty changes (version).
     private static readonly Dictionary<ResearchProjectDef, (int version, string text)> Tips = new Dictionary<ResearchProjectDef, (int, string)>();
     private static readonly Dictionary<ResearchProjectDef, (int version, string text)> Progress = new Dictionary<ResearchProjectDef, (int, string)>();
 
     public static void Invalidate() => version++;
+
+    public static void Clear()
+    {
+        Tips.Clear();
+        Progress.Clear();
+        Invalidate();
+    }
+
+    // Other mods and the difficulty settings change these without notice.
+    private static void CheckState()
+    {
+        Difficulty d = Find.Storyteller?.difficulty;
+        var state = d == null
+            ? (ColonyEra.Current, true, true, true, true, true)
+            : (ColonyEra.Current, d.allowBigThreats, d.allowTraps, d.allowTurrets, d.allowMortars, d.allowExtremeWeatherIncidents);
+        if (state == seenState)
+            return;
+        seenState = state;
+        Invalidate();
+    }
+
+    // The game leaves these out of the research window, so nobody can choose them or what needs them.
+    public static bool HiddenByDifficulty(ResearchProjectDef project)
+    {
+        Difficulty difficulty = Find.Storyteller?.difficulty;
+        return difficulty != null && Hidden(project, difficulty, new HashSet<ResearchProjectDef>());
+    }
+
+    private static bool Hidden(ResearchProjectDef project, Difficulty difficulty, HashSet<ResearchProjectDef> seen)
+    {
+        if (project.IsFinished || !seen.Add(project))
+            return false;
+        return !difficulty.AllowedBy(project.hideWhen) || AnyHidden(project.prerequisites, difficulty, seen) || AnyHidden(project.hiddenPrerequisites, difficulty, seen);
+    }
+
+    private static bool AnyHidden(List<ResearchProjectDef> list, Difficulty difficulty, HashSet<ResearchProjectDef> seen)
+    {
+        if (list == null)
+            return false;
+        foreach (ResearchProjectDef project in list)
+        {
+            if (Hidden(project, difficulty, seen))
+                return true;
+        }
+        return false;
+    }
 
     public static bool Blocks(ResearchProjectDef project)
     {
@@ -26,7 +74,7 @@ public static class EraLock
             return false;
         if (EraTree.IsGateway(project, out _))
             return !GatewayOpen(project);
-        return EraTree.Counts(project) && EraTree.EraOf(project) > ColonyEra.Current;
+        return LockedByEra(project);
     }
 
     public static bool LockedByEra(ResearchProjectDef project) =>
@@ -57,21 +105,24 @@ public static class EraLock
 
     public static int TotalFor(ResearchProjectDef gateway)
     {
+        Count();
         int sum = 0;
         for (int i = (int)From(gateway); i <= (int)gateway.techLevel; i++)
-            sum += EraTree.RequiredFor((TechLevel)i).Count;
+            sum += Required[i].Count;
         return sum;
     }
 
     private static void Count()
     {
+        CheckState();
         if (countedVersion == version)
             return;
         countedVersion = version;
         for (int i = 0; i < EraTree.LevelCount; i++)
         {
             int n = 0;
-            foreach (ResearchProjectDef project in EraTree.RequiredFor((TechLevel)i))
+            Required[i] = EraTree.RequiredFor((TechLevel)i).FindAll(p => !HiddenByDifficulty(p));
+            foreach (ResearchProjectDef project in Required[i])
             {
                 if (!project.IsFinished)
                     n++;
@@ -80,9 +131,9 @@ public static class EraLock
         }
     }
 
-    // "done/total" on a gateway's card.
     public static string ProgressText(ResearchProjectDef gateway)
     {
+        CheckState();
         if (Progress.TryGetValue(gateway, out var cached) && cached.version == version)
             return cached.text;
         int total = TotalFor(gateway);
@@ -93,6 +144,7 @@ public static class EraLock
 
     public static string Tip(ResearchProjectDef project)
     {
+        CheckState();
         if (Tips.TryGetValue(project, out var cached) && cached.version == version)
             return cached.text;
         string text = null;
@@ -124,7 +176,7 @@ public static class EraLock
         int listed = 0;
         for (int i = (int)From(gateway); i <= (int)gateway.techLevel; i++)
         {
-            foreach (ResearchProjectDef project in EraTree.RequiredFor((TechLevel)i))
+            foreach (ResearchProjectDef project in Required[i])
             {
                 if (project.IsFinished)
                     continue;

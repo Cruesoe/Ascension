@@ -5,7 +5,6 @@ using Verse;
 
 namespace Ascension.Start;
 
-// Right after a scenario is chosen, asks whether to finish the research of the eras before it.
 [HarmonyPatch(typeof(Page_SelectScenario), "CanDoNext")]
 public static class Patch_Page_SelectScenario_CanDoNext
 {

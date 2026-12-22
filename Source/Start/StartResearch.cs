@@ -7,7 +7,6 @@ using Verse;
 
 namespace Ascension.Start;
 
-// The starting era's gateways come finished; earlier eras are finished too when the player said so.
 public static class StartResearch
 {
     private static readonly AccessTools.FieldRef<ScenPart_PlayerFaction, FactionDef> FactionOf =
@@ -29,11 +28,7 @@ public static class StartResearch
         // set directly, as FinishProject would run other mods' completion hooks for every project
         Dictionary<ResearchProjectDef, float> progress = Progress(Find.ResearchManager);
         TechLevel start = game.level;
-        foreach (ResearchProjectDef gateway in EraTree.Gateways)
-        {
-            if (EraTree.GatewayTarget(gateway) <= start)
-                Finish(progress, gateway);
-        }
+        FinishPassedGateways(Find.ResearchManager, start);
         if (EraTree.AnyBetweenAnimalAnd(start))
         {
             if (game.finishEarlierEras == true)
@@ -51,6 +46,16 @@ public static class StartResearch
         }
         Find.ResearchManager.ReapplyAllMods();
         EraLock.Invalidate();
+    }
+
+    public static void FinishPassedGateways(ResearchManager manager, TechLevel level)
+    {
+        Dictionary<ResearchProjectDef, float> progress = Progress(manager);
+        foreach (ResearchProjectDef gateway in EraTree.Gateways)
+        {
+            if (EraTree.GatewayTarget(gateway) <= level)
+                Finish(progress, gateway);
+        }
     }
 
     private static void Finish(Dictionary<ResearchProjectDef, float> progress, ResearchProjectDef project)

@@ -31,10 +31,6 @@
         <quest>OpportunitySite_ItemStash_Giver</quest>
         <era>Industrial</era>
       </li>
-      <li>
-        <quest>GravEngine</quest>
-        <era>Spacer</era>
-      </li>
     </holds>
   </Ascension.Quests.QuestHoldDef>
 </Defs>

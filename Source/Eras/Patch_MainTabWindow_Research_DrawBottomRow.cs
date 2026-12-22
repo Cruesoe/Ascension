@@ -5,7 +5,6 @@ using Verse;
 
 namespace Ascension.Eras;
 
-// A padlock on cards above the colony's era, and the era's progress on a gateway's card.
 [HarmonyPatch(typeof(MainTabWindow_Research), "DrawBottomRow")]
 [StaticConstructorOnStartup]
 public static class Patch_MainTabWindow_Research_DrawBottomRow

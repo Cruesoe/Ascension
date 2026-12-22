@@ -36,16 +36,24 @@ public static class SettingsPage
         public bool added;
     }
 
-    // Lifetime: session; rebuilt when holds are added or removed.
+    // Lifetime: until defs reload; quests also when holds are added or removed.
     private static List<EraRow> eras;
     private static List<GatewayRow> gateways;
     private static List<QuestRow> quests;
     private static string[] rateLabels;
+    private static string[] eraNames;
     private static readonly Listing_Standard Listing = new Listing_Standard();
     private static Vector2 scroll;
     private static float viewHeight = 1200f;
 
-    public static void Changed() => quests = null;
+    public static void Clear()
+    {
+        eras = null;
+        gateways = null;
+        quests = null;
+        rateLabels = null;
+        eraNames = null;
+    }
 
     private static void Build()
     {
@@ -78,6 +86,12 @@ public static class SettingsPage
                     buffer = settings.gatewayCosts.TryGetValue(gateway.defName, out int chosen) && chosen > 0 ? chosen.ToString() : standard.ToString(),
                 });
             }
+        }
+        if (eraNames == null)
+        {
+            eraNames = new string[EraTree.LevelCount];
+            for (TechLevel era = TechLevel.Undefined; era <= TechLevel.Archotech; era++)
+                eraNames[(int)era] = era.ToStringHuman().CapitalizeFirst();
         }
         if (rateLabels == null)
         {
@@ -172,7 +186,7 @@ public static class SettingsPage
             Widgets.Checkbox(check.position, ref enabled);
             Rect eraButton = new Rect(line.xMax - 150f - (row.added ? 34f : 0f), line.y, 150f, line.height);
             Widgets.Label(new Rect(line.x + 30f, line.y, eraButton.x - line.x - 34f, line.height), row.label);
-            if (Widgets.ButtonText(eraButton, era.ToStringHuman().CapitalizeFirst()))
+            if (Widgets.ButtonText(eraButton, eraNames[(int)era]))
                 Find.WindowStack.Add(new FloatMenu(EraOptions(row)));
             if (row.added && Widgets.ButtonImage(new Rect(line.xMax - 28f, line.y + 3f, 24f, 24f), TexButton.Delete))
                 removed = row;
@@ -216,7 +230,7 @@ public static class SettingsPage
         for (TechLevel era = TechLevel.Neolithic; era <= TechLevel.Archotech; era++)
         {
             TechLevel chosen = era;
-            options.Add(new FloatMenuOption(era.ToStringHuman().CapitalizeFirst(), () =>
+            options.Add(new FloatMenuOption(eraNames[(int)era], () =>
             {
                 Ensure(row).era = chosen;
                 QuestHolds.Rebuild();

@@ -8,7 +8,6 @@ using Verse.Sound;
 namespace Ascension.Eras;
 
 // The full-screen moment as the colony enters a new era. A click or key skips to the last screen, which only Continue closes.
-[StaticConstructorOnStartup]
 public class Window_EraMoment : Window
 {
     // Seconds from the start.
@@ -36,11 +35,12 @@ public class Window_EraMoment : Window
     private static readonly Color Dim = new Color(0.644f, 0.678f, 0.729f);
     private static readonly Color ButtonFill = new Color(0.227f, 0.259f, 0.306f);
 
-    // Indexed by TechLevel, Animal to Archotech.
-    private static readonly Texture2D[] Icons = LoadIcons();
-    private static readonly Texture2D Glow = ContentFinder<Texture2D>.Get("Ascension/Moment/Glow");
-    private static readonly Texture2D Ring = ContentFinder<Texture2D>.Get("Ascension/Moment/Ring");
-    private static readonly Texture2D Rule = ContentFinder<Texture2D>.Get("Ascension/Moment/Line");
+    // Loaded per window, as a language change destroys loaded textures. Icons are indexed by TechLevel, Animal to Archotech.
+    private readonly Texture2D[] icons = LoadIcons();
+    private readonly Texture2D glow = ContentFinder<Texture2D>.Get("Ascension/Moment/Glow");
+    private readonly Texture2D ring = ContentFinder<Texture2D>.Get("Ascension/Moment/Ring");
+    private readonly Texture2D rule = ContentFinder<Texture2D>.Get("Ascension/Moment/Line");
+    private readonly Texture2D letters = ContentFinder<Texture2D>.Get("Ascension/Moment/Letters");
 
     private readonly TechLevel era;
     private readonly string mastered;
@@ -63,7 +63,8 @@ public class Window_EraMoment : Window
     private GUIStyle masteredStyle;
     private GUIStyle smallStyle;
 
-    public Window_EraMoment(TechLevel era)
+    // A preview may come before the prerequisites of the era it shows, so it lists projects without them.
+    public Window_EraMoment(TechLevel era, bool preview = false)
     {
         this.era = era;
         layer = WindowLayer.Super;
@@ -81,6 +82,8 @@ public class Window_EraMoment : Window
         continueLabel = Strings.Get("Continue");
 
         List<ResearchProjectDef> entries = EraTree.EntryProjects(era);
+        if (!preview)
+            entries.RemoveAll(project => !project.PrerequisitesCompleted);
         int listed = entries.Count > MaxCells ? MaxCells - 1 : entries.Count;
         for (int i = 0; i < listed; i++)
             labels.Add(entries[i].LabelCap.Resolve());
@@ -158,9 +161,9 @@ public class Window_EraMoment : Window
         {
             float spread = EaseOut(Mathf.Clamp01(since / 1.1f));
             SetColor(Gold, 0.8f * (1f - spread));
-            GUI.DrawTexture(Square(center, 2f * (80f + 300f * spread)), Ring);
+            GUI.DrawTexture(Square(center, 2f * (80f + 300f * spread)), ring);
             SetColor(Gold, 0.12f + 0.4f * flare);
-            GUI.DrawTexture(Square(center, 520f), Glow);
+            GUI.DrawTexture(Square(center, 520f), glow);
         }
 
         float position = (int)era - 1 + Roll(Span(t, RollStart, RollTime));
@@ -193,7 +196,7 @@ public class Window_EraMoment : Window
             if (opacity <= 0f)
                 continue;
             SetColor(color, opacity);
-            GUI.DrawTexture(Square(new Vector2(center.x + offset * IconGap * scale, center.y), size), Icons[i]);
+            GUI.DrawTexture(Square(new Vector2(center.x + offset * IconGap * scale, center.y), size), icons[i]);
         }
     }
 
@@ -208,11 +211,11 @@ public class Window_EraMoment : Window
         float shown = EaseOut(Span(t, Words, 0.9f));
         SetColor(Gold, shown);
         if (nameFromSheet)
-            EraLetters.Draw(name, new Vector2(center.x, center.y + 220f * scale), 80f * scale, (8f + 46f * (1f - shown)) * scale);
+            EraLetters.Draw(letters, name, new Vector2(center.x, center.y + 220f * scale), 80f * scale, (8f + 46f * (1f - shown)) * scale);
         else
             Label(center, 220f, name, nameStyle);
         float half = 230f * shown * scale;
-        GUI.DrawTexture(new Rect(center.x - half, center.y + 272f * scale, half * 2f, 2f * scale), Rule);
+        GUI.DrawTexture(new Rect(center.x - half, center.y + 272f * scale, half * 2f, 2f * scale), rule);
 
         SetColor(Light, EaseOut(Span(t, Line, 0.6f)));
         Label(center, 301f, line, lineStyle);

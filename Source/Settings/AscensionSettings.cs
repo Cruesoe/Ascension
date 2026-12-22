@@ -21,7 +21,6 @@ public class AscensionSettings : ModSettings
 
     public float Multiplier(TechLevel level) => multipliers.TryGetValue(level, out float m) ? m : DefaultMultiplier(level);
 
-    // Each era after Neolithic adds half of Neolithic's cost.
     public static float DefaultMultiplier(TechLevel level) => level <= TechLevel.Neolithic ? 1f : 1f + 0.5f * (level - TechLevel.Neolithic);
 
     public QuestHoldSetting HoldFor(string quest)

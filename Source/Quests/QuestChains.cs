@@ -29,7 +29,6 @@ public static class QuestChains
             TryScheduleAll.Invoke(component, null);
     }
 
-    // True when the chain has never given, scheduled or started this quest.
     public static bool NeverGiven(object component, QuestScriptDef quest)
     {
         if (Listed(GivenField?.GetValue(component) as IList, GivenQuestDef, quest) || Listed(FutureField?.GetValue(component) as IList, FutureQuestDef, quest))

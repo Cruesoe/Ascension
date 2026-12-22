@@ -4,8 +4,6 @@ using Verse;
 
 namespace Ascension.Eras;
 
-// Draws an era's name from the letter sheet, whose spacing can change every frame.
-[StaticConstructorOnStartup]
 public static class EraLetters
 {
     private const int Columns = 7;
@@ -13,8 +11,6 @@ public static class EraLetters
 
     // A sheet cell's side as a share of the font size.
     private const float Cell = 192f / 144f;
-
-    private static readonly Texture2D Sheet = ContentFinder<Texture2D>.Get("Ascension/Moment/Letters");
 
     // A to Z, as a share of the font size.
     private static readonly float[] Widths =
@@ -35,7 +31,7 @@ public static class EraLetters
         return true;
     }
 
-    public static void Draw(string text, Vector2 center, float size, float spacing)
+    public static void Draw(Texture2D sheet, string text, Vector2 center, float size, float spacing)
     {
         float width = spacing * Math.Max(0, text.Length - 1);
         foreach (char c in text)
@@ -47,7 +43,7 @@ public static class EraLetters
             int index = c - 'A';
             float advance = Widths[index] * size;
             var cell = new Rect(index % Columns / (float)Columns, 1f - (index / Columns + 1) / (float)Rows, 1f / Columns, 1f / Rows);
-            GUI.DrawTextureWithTexCoords(new Rect(x + advance / 2f - side / 2f, center.y - side / 2f, side, side), Sheet, cell);
+            GUI.DrawTextureWithTexCoords(new Rect(x + advance / 2f - side / 2f, center.y - side / 2f, side, side), sheet, cell);
             x += advance + spacing;
         }
     }

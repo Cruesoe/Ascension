@@ -4,14 +4,13 @@ Research opens one era at a time, and each era ends in a mastery that takes the 
 
 [h2]Features[/h2]
 [list]
-[*]Every era ends in a mastery, such as Neolithic Mastery or Medieval Mastery: a research project that opens once every project of its era is finished, apart from research that needs techprints.
+[*]Every era ends in a mastery, such as Neolithic Mastery or Medieval Mastery: a research project that opens once every project of its era is finished, apart from gravtech and research that needs techprints.
 [*]Finishing a mastery moves your colony into the next era, marked with a full-screen moment.
 [*]Every colonist gets a +10 mood boost for 5 days when an era is mastered.
 [*]Research from later eras stays locked until its mastery is done, shown with a padlock and a tooltip naming the mastery.
 [*]A mastery's card shows how much of its era is finished, and its tooltip lists what's left.
-[*]Some quests wait for the right era: ancient complexes, quest chains and court events don't arrive before your colony is ready for them.
+[*]Some quests wait for the right era: ancient complexes, monuments, guests and Odyssey's sites don't arrive before your colony is ready for them.
 [*]A scenario that starts above the first era asks whether the research of earlier eras comes finished or stays open.
-[*]With Vanilla Factions Expanded - Tribals, masteries replace its era advancement rituals, and each new era still brings its cornerstone points.
 [/list]
 
 [h2]Settings[/h2]

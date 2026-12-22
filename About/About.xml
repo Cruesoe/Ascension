@@ -9,15 +9,13 @@
   <packageId>cruesoe.ascension</packageId>
   <description>Climb through the ages. Ascension splits research into eras and makes your colony earn each new one.
 
-Every era ends in a mastery, such as Neolithic Mastery or Medieval Mastery: a research project that opens only once every project of its era is finished, apart from research that needs techprints. Finishing it moves your colony into the next era, marked with a full-screen moment, and every colonist gets a +10 mood boost for 5 days. Research from later eras stays locked until then, shown with a padlock and a tooltip naming the mastery it needs.
+Every era ends in a mastery, such as Neolithic Mastery or Medieval Mastery: a research project that opens only once every project of its era is finished, apart from gravtech and research that needs techprints. Finishing it moves your colony into the next era, marked with a full-screen moment, and every colonist gets a +10 mood boost for 5 days. Research from later eras stays locked until then, shown with a padlock and a tooltip naming the mastery it needs.
 
 Each era's research costs more than the last, and costs can be scaled for each era in the mod settings, along with each mastery's cost. Research inflation, off by default, makes each finished project raise the cost of the rest by 1 to 5%.
 
-Some quests wait for the right era: ancient complexes, quest chains and court events don't arrive before your colony is ready for them. Each held quest can be switched off or moved to another era in the settings, and any other quest can be held too.
+Some quests wait for the right era: ancient complexes, monuments, guests and Odyssey's sites don't arrive before your colony is ready for them. Each held quest can be switched off or moved to another era in the settings, and any other quest can be held too.
 
 When a scenario starts above the first era, you choose whether the research of earlier eras comes finished or stays open to research.
-
-With Vanilla Factions Expanded - Tribals, masteries replace its era advancement rituals, and each new era still brings its cornerstone points.
 
 Not compatible with the Progression or ProgressionLESS mods, Node Research, Pacing Manager, Research: Inflation or Research: Unified, which all change the same research.</description>
   <modDependencies>

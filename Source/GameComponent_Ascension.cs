@@ -37,6 +37,9 @@ public class GameComponent_Ascension : GameComponent
 
     public override void ExposeData()
     {
+        // Another mod may have raised the era.
+        if (Scribe.mode == LoadSaveMode.Saving && ColonyEra.Current > level)
+            level = ColonyEra.Current;
         Scribe_Values.Look(ref level, "level");
         Scribe_Values.Look(ref openStart, "openStart");
         Scribe_Collections.Look(ref delayedChainQuests, "delayedChainQuests", LookMode.Value);

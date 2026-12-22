@@ -7,7 +7,6 @@ namespace Ascension.Eras;
 
 public static class DebugActions_Eras
 {
-    // Plays the moment without changing the colony's era.
     [DebugAction("Ascension", "Play era moment", actionType = DebugActionType.Action, allowedGameStates = AllowedGameStates.Playing)]
     private static List<DebugActionNode> PlayEraMoment()
     {
@@ -15,7 +14,7 @@ public static class DebugActions_Eras
         for (TechLevel era = TechLevel.Neolithic; era <= TechLevel.Archotech; era++)
         {
             TechLevel local = era;
-            list.Add(new DebugActionNode(local.ToStringHuman().CapitalizeFirst(), DebugActionType.Action, () => Find.WindowStack.Add(new Window_EraMoment(local))));
+            list.Add(new DebugActionNode(local.ToStringHuman().CapitalizeFirst(), DebugActionType.Action, () => Find.WindowStack.Add(new Window_EraMoment(local, preview: true))));
         }
         return list;
     }

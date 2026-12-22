@@ -48,5 +48,28 @@ foreach ($li in $loadFolders.SelectNodes('/loadFolders/v1.7/li')) {
 [xml]$keys = [IO.File]::ReadAllText((Join-Path $root 'Languages\English\Keyed\Ascension.xml'))
 foreach ($k in $keys.LanguageData.ChildNodes) { if ($k.NodeType -eq 'Element' -and -not $k.get_Name().StartsWith('Ascension_')) { $failures.Add("Translation key $($k.get_Name()) lacks the Ascension_ prefix") } }
 
+$code = (Get-ChildItem (Join-Path $root 'Source') -Recurse -Filter '*.cs' | Where-Object { $_.FullName -notmatch '\\obj\\' } | ForEach-Object { [IO.File]::ReadAllText($_.FullName) }) -join "`n"
+foreach ($k in $keys.LanguageData.ChildNodes) {
+    if ($k.NodeType -ne 'Element') { continue }
+    $short = $k.get_Name() -replace '^Ascension_', '' -replace '^(EraLine_).+$', '$1'
+    if (-not $code.Contains("""Ascension_$short""") -and -not $code.Contains("Get(""$short""")) { $failures.Add("Translation key $($k.get_Name()) is not used") }
+}
+
+# Masteries can't wait for research that needs a techprint, a grav engine or content the difficulty hides
+foreach ($member in 'TechprintCount', 'requireGravEngineInspected', 'hideWhen') { if (-not $code.Contains("project.$member")) { $failures.Add("The masteries' required projects no longer check $member") } }
+
+# Tribals' rituals stay on while its gateway isn't loaded, and the descriptions don't promise it
+foreach ($file in Get-ChildItem (Join-Path $root 'Source\Eras\Tribals') -Filter 'Patch_*.cs') {
+    if (-not [IO.File]::ReadAllText($file.FullName).Contains('GatewaysReplaceRituals')) { $failures.Add("$($file.Name) doesn't check that the Animal gateway is loaded") }
+}
+if (-not $loadFolders.SelectSingleNode("//li[@IfModActive='OskarPotocki.VFE.Tribals']")) {
+    foreach ($file in 'About\About.xml', 'README.md', 'Docs\steam-description.txt') {
+        if ([IO.File]::ReadAllText((Join-Path $root $file)) -match 'Expanded - Tribals') { $failures.Add("$file mentions Tribals, whose folder isn't loaded") }
+    }
+}
+
+# The game gives this quest once, on inspecting the engine
+if ((Get-ChildItem (Join-Path $root 'Common') -Recurse -Filter '*QuestHolds*.xml' | Select-String -SimpleMatch '<quest>GravEngine</quest>')) { $failures.Add('The GravEngine quest is held') }
+
 if ($failures.Count) { $failures | ForEach-Object { Write-Host "FAIL: $_" }; throw "$($failures.Count) check(s) failed" }
 "Test-All: $($gateways.Count) gateways, all checks passed"
