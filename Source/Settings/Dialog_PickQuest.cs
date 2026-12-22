@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using Ascension.Quests;
 using RimWorld;
 using UnityEngine;
 using Verse;
@@ -24,8 +25,8 @@ public class Dialog_PickQuest : Window
         absorbInputAroundWindow = true;
         foreach (QuestScriptDef def in DefDatabase<QuestScriptDef>.AllDefsListForReading)
         {
-            if (AscensionMod.Settings.HoldFor(def.defName) == null)
-                all.Add((def, SettingsPage.QuestLabel(def.defName)));
+            if (AscensionMod.Settings.HoldFor(def.defName) == null && !QuestHolds.IsShipped(def.defName))
+                all.Add((def, QuestNames.Label(def.defName)));
         }
         all.SortBy(q => q.label);
     }
@@ -39,7 +40,7 @@ public class Dialog_PickQuest : Window
             shown.Clear();
             foreach (var q in all)
             {
-                if (search.filter.Matches(q.label))
+                if (search.filter.Matches(q.label) || search.filter.Matches(q.def.defName))
                     shown.Add(q);
             }
         }
@@ -51,6 +52,7 @@ public class Dialog_PickQuest : Window
         for (int i = first; i < last; i++)
         {
             Rect row = new Rect(0f, i * RowHeight, view.width, RowHeight);
+            TooltipHandler.TipRegion(row, shown[i].def.defName);
             if (Widgets.ButtonText(row, shown[i].label, drawBackground: false))
             {
                 SettingsPage.Add(shown[i].def);
