@@ -71,6 +71,31 @@ public static class EraTree
 
     public static List<ResearchProjectDef> MembersOf(TechLevel level) => Members[(int)level];
 
+    // The era's projects that need nothing else from the era.
+    public static List<ResearchProjectDef> EntryProjects(TechLevel level)
+    {
+        var result = new List<ResearchProjectDef>();
+        foreach (ResearchProjectDef project in MembersOf(level))
+        {
+            if (!AnyInEra(project.prerequisites, level) && !AnyInEra(project.hiddenPrerequisites, level))
+                result.Add(project);
+        }
+        result.SortBy(p => p.ResearchViewY);
+        return result;
+    }
+
+    private static bool AnyInEra(List<ResearchProjectDef> list, TechLevel level)
+    {
+        if (list == null)
+            return false;
+        foreach (ResearchProjectDef project in list)
+        {
+            if (Counts(project) && EraOf(project) == level)
+                return true;
+        }
+        return false;
+    }
+
     // The era's projects its gateway waits for: research that needs techprints isn't one.
     public static List<ResearchProjectDef> RequiredFor(TechLevel level) => Required[(int)level];
 

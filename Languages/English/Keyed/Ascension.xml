@@ -5,8 +5,15 @@
   <Ascension_NoGateway>Opens when the colony reaches the {0} era.</Ascension_NoGateway>
   <Ascension_GatewayNeeds>Opens once every {0} project is finished, apart from research that needs techprints. {1} left:</Ascension_GatewayNeeds>
   <Ascension_AndMore>and {0} more</Ascension_AndMore>
-  <Ascension_NewEraTitle>The {0} era</Ascension_NewEraTitle>
-  <Ascension_NewEraText>Your colony has entered the {0} era. Its research is open, starting with:</Ascension_NewEraText>
+  <Ascension_EraMastered>{0} mastered</Ascension_EraMastered>
+  <Ascension_EraLine_Neolithic>The first seeds are sown.</Ascension_EraLine_Neolithic>
+  <Ascension_EraLine_Medieval>Stone rises, and steel is drawn.</Ascension_EraLine_Medieval>
+  <Ascension_EraLine_Industrial>The engines wake.</Ascension_EraLine_Industrial>
+  <Ascension_EraLine_Spacer>The stars come within reach.</Ascension_EraLine_Spacer>
+  <Ascension_EraLine_Ultra>Little remains impossible.</Ascension_EraLine_Ultra>
+  <Ascension_EraLine_Archotech>Something vast looks back.</Ascension_EraLine_Archotech>
+  <Ascension_OpenNow>Open to research now</Ascension_OpenNow>
+  <Ascension_Continue>Continue</Ascension_Continue>
   <Ascension_StartQuestionTitle>Earlier eras</Ascension_StartQuestionTitle>
   <Ascension_StartQuestion>This scenario starts in the {0} era. Complete all research from earlier eras?\n\nIf you don't, it stays open to research at any time, and the next era's mastery needs it finished.</Ascension_StartQuestion>
   <Ascension_ResearchToUnlock>Needs {0} researched.</Ascension_ResearchToUnlock>

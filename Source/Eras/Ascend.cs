@@ -16,6 +16,6 @@ public static class Ascend
         if (celebrate)
             EraMood.Give();
         if (showWindow)
-            Find.WindowStack.Add(new Window_EraMoment(target, openWindow: true));
+            Find.WindowStack.Add(new Window_EraMoment(target));
     }
 }
