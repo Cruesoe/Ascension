@@ -1,0 +1,30 @@
+Supported mods
+
+Ascension is built for Our Little Colony for now; support for Genesis and Exodus will follow in future updates. These are the mods whose research Ascension sorts into its eras. Other mods load as usual, but their research stays where they put it.
+
+[h2]Base game[/h2]
+[list]
+[*]RimWorld and all five DLCs: Royalty, Ideology, Biotech, Anomaly and Odyssey. Anomaly's research keeps its own tab.
+[/list]
+
+[h2]Storage[/h2]
+[list]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3237638097]Reel's Expanded Storage[/url]: its storage unlocks with Ascension's neolithic, medieval, industrial and spacer storage, and its fridge with fridges.
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3416243474][sbz] Neat Storage[/url]: its storage unlocks with medieval and industrial storage.
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3486264784][sbz] Fridge[/url]: its fridges unlock with fridges.
+[*]With both Neat Storage and Reel's Expanded Storage loaded, the weaker of each pair of matching storage buildings is left out of the build menu. Ones already built keep working.
+[/list]
+
+[h2]Furniture and building[/h2]
+[list]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=1718190143]Vanilla Furniture Expanded[/url]: its furniture research sits in its eras, and its lamps unlock with lights.
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3262718980]ReBuild: Doors and Corners[/url]: its floor lamp unlocks with lights, and its fine wood floor with complex furniture.
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3237084161]Justice For Flagstone[/url]: jade flagstone unlocks with stonecutting, along with the other flagstones.
+[/list]
+
+[h2]Factions[/h2]
+[list]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3444347874]Vanilla Factions Expanded - Medieval 2[/url]: its research sits in the medieval era, and its draughts are split across herbal, foraged and fungal draughts.
+[/list]
+
+Want a mod supported? Ask in the comments or on Discord.
