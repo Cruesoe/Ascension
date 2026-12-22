@@ -17,6 +17,8 @@ Some quests wait for the right era: ancient complexes, monuments, guests and Ody
 
 When a scenario starts above the first era, you choose whether the research of earlier eras comes finished or stays open to research.
 
+Storage has research of its own: neolithic, medieval, industrial and spacer storage, and fridges. With both Neat Storage and Reel's Expanded Storage loaded, the weaker of each pair of matching storage buildings is left out of the build menu.
+
 Not compatible with the Progression or ProgressionLESS mods, Node Research, Pacing Manager, Research: Inflation or Research: Unified, which all change the same research.</description>
   <modDependencies>
     <li>
