@@ -13,6 +13,7 @@ Ascension is new and still a work in progress. Limited mod support at present. F
 [*]A mastery's card shows how much of its era is finished, and its tooltip lists what's left.
 [*]Some quests wait for the right era: ancient complexes, monuments, guests and Odyssey's sites don't arrive before your colony is ready for them.
 [*]A scenario that starts above the first era asks whether the research of earlier eras comes finished or stays open.
+[*]Storage has research of its own: neolithic, medieval, industrial and spacer storage, and fridges.
 [/list]
 
 [h2]Settings[/h2]
@@ -26,6 +27,7 @@ Ascension is new and still a work in progress. Limited mod support at present. F
 [h2]Compatibility[/h2]
 [list]
 [*]Not compatible with the mods in [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3521297585]The Progression Modpack[/url] named Progression, [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3809921502]ProgressionLESS[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3729878405]Node Research[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3613142246]Pacing Manager[/url] or [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3705261001]Research: Inflation[/url], which all change the same research.
+[*]With both [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3416243474]Neat Storage[/url] and [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3237638097]Reel's Expanded Storage[/url] loaded, the weaker of each pair of matching storage buildings is left out of the build menu. Ones already built keep working.
 [*]Can be added to an existing save. Finished research is kept, but your colony begins at its starting era, so later research locks until you finish the masteries before it. A new colony is the best way to play it.
 [/list]
 

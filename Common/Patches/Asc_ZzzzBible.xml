@@ -183,6 +183,32 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="ComplexFurniture"] and TerrainDef[defName="RB_FinePlankWood"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/TerrainDef[defName="RB_FinePlankWood"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/TerrainDef[defName="RB_FinePlankWood"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>ComplexFurniture</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/TerrainDef[defName="RB_FinePlankWood"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>ComplexFurniture</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
     <xpath>/Defs[ResearchProjectDef[defName="Asc_Lights"] and ResearchProjectDef[defName="ColoredLights"] and ThingDef[defName="FloodLight"]]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
@@ -257,6 +283,746 @@
               <researchPrerequisites Inherit="False">
                 <li>Asc_Lights</li>
                 <li>ColoredLights</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_Lights"] and ThingDef[defName="RB_FloorLamp"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="RB_FloorLamp"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="RB_FloorLamp"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_Lights</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="RB_FloorLamp"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_Lights</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_MedievalStorage"] and ThingDef[defName="ReelStorageAnimalFeeder"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="ReelStorageAnimalFeeder"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="ReelStorageAnimalFeeder"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="ReelStorageAnimalFeeder"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_IndustrialStorage"] and ResearchProjectDef[defName="BiofuelRefining"] and ThingDef[defName="ReelStorageBarrelPallet"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="ReelStorageBarrelPallet"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="ReelStorageBarrelPallet"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_IndustrialStorage</li>
+                <li>BiofuelRefining</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="ReelStorageBarrelPallet"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_IndustrialStorage</li>
+                <li>BiofuelRefining</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_MedievalStorage"] and ThingDef[defName="ReelStorageBookshelf"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="ReelStorageBookshelf"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="ReelStorageBookshelf"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="ReelStorageBookshelf"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_IndustrialStorage"] and ThingDef[defName="ReelStorageCargoContainer"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="ReelStorageCargoContainer"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="ReelStorageCargoContainer"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_IndustrialStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="ReelStorageCargoContainer"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_IndustrialStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_NeolithicStorage"] and ThingDef[defName="ReelStorageHayBale"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="ReelStorageHayBale"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="ReelStorageHayBale"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_NeolithicStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="ReelStorageHayBale"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_NeolithicStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_IndustrialStorage"] and ThingDef[defName="ReelStorageHorizontalWeaponRack"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="ReelStorageHorizontalWeaponRack"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="ReelStorageHorizontalWeaponRack"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_IndustrialStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="ReelStorageHorizontalWeaponRack"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_IndustrialStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_IndustrialStorage"] and ThingDef[defName="ReelStorageLargeMetalCrate"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="ReelStorageLargeMetalCrate"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="ReelStorageLargeMetalCrate"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_IndustrialStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="ReelStorageLargeMetalCrate"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_IndustrialStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_SpacerStorage"] and ThingDef[defName="ReelStorageLargeSpacerContainer"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="ReelStorageLargeSpacerContainer"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="ReelStorageLargeSpacerContainer"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_SpacerStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="ReelStorageLargeSpacerContainer"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_SpacerStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_MedievalStorage"] and ResearchProjectDef[defName="Stonecutting"] and ThingDef[defName="ReelStorageLargeStonePile"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="ReelStorageLargeStonePile"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="ReelStorageLargeStonePile"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+                <li>Stonecutting</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="ReelStorageLargeStonePile"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+                <li>Stonecutting</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_NeolithicStorage"] and ThingDef[defName="ReelStorageLargeWoodChest"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="ReelStorageLargeWoodChest"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="ReelStorageLargeWoodChest"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_NeolithicStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="ReelStorageLargeWoodChest"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_NeolithicStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_MedievalStorage"] and ThingDef[defName="ReelStorageLargeWoodPile"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="ReelStorageLargeWoodPile"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="ReelStorageLargeWoodPile"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="ReelStorageLargeWoodPile"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_MedievalStorage"] and ThingDef[defName="ReelStorageMeatHook"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="ReelStorageMeatHook"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="ReelStorageMeatHook"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="ReelStorageMeatHook"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_IndustrialStorage"] and ThingDef[defName="ReelStorageMetalCrate"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="ReelStorageMetalCrate"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="ReelStorageMetalCrate"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_IndustrialStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="ReelStorageMetalCrate"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_IndustrialStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_MedievalStorage"] and ThingDef[defName="ReelStorageNewBarrel"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="ReelStorageNewBarrel"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="ReelStorageNewBarrel"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="ReelStorageNewBarrel"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_IndustrialStorage"] and ThingDef[defName="ReelStorageNewLargeLocker"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="ReelStorageNewLargeLocker"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="ReelStorageNewLargeLocker"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_IndustrialStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="ReelStorageNewLargeLocker"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_IndustrialStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_IndustrialStorage"] and ResearchProjectDef[defName="MedicineProduction"] and ThingDef[defName="ReelStorageNewMedicineCabinet"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="ReelStorageNewMedicineCabinet"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="ReelStorageNewMedicineCabinet"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_IndustrialStorage</li>
+                <li>MedicineProduction</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="ReelStorageNewMedicineCabinet"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_IndustrialStorage</li>
+                <li>MedicineProduction</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_IndustrialStorage"] and ResearchProjectDef[defName="Smithing"] and ThingDef[defName="ReelStorageSkip"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="ReelStorageSkip"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="ReelStorageSkip"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_IndustrialStorage</li>
+                <li>Smithing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="ReelStorageSkip"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_IndustrialStorage</li>
+                <li>Smithing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_SpacerStorage"] and ThingDef[defName="ReelStorageSpacerContainer"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="ReelStorageSpacerContainer"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="ReelStorageSpacerContainer"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_SpacerStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="ReelStorageSpacerContainer"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_SpacerStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_SpacerStorage"] and ThingDef[defName="ReelStorageSpacerContainerStack"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="ReelStorageSpacerContainerStack"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="ReelStorageSpacerContainerStack"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_SpacerStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="ReelStorageSpacerContainerStack"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_SpacerStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_SpacerStorage"] and ThingDef[defName="ReelStorageSpacerLocker"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="ReelStorageSpacerLocker"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="ReelStorageSpacerLocker"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_SpacerStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="ReelStorageSpacerLocker"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_SpacerStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_NeolithicStorage"] and ResearchProjectDef[defName="Stonecutting"] and ThingDef[defName="ReelStorageStonePile"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="ReelStorageStonePile"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="ReelStorageStonePile"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_NeolithicStorage</li>
+                <li>Stonecutting</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="ReelStorageStonePile"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_NeolithicStorage</li>
+                <li>Stonecutting</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_NeolithicStorage"] and ThingDef[defName="ReelStorageTanningRack"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="ReelStorageTanningRack"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="ReelStorageTanningRack"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_NeolithicStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="ReelStorageTanningRack"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_NeolithicStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_IndustrialStorage"] and ThingDef[defName="ReelStorageVerticalWeaponRack"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="ReelStorageVerticalWeaponRack"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="ReelStorageVerticalWeaponRack"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_IndustrialStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="ReelStorageVerticalWeaponRack"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_IndustrialStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_NeolithicStorage"] and ThingDef[defName="ReelStorageWeaponRack"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="ReelStorageWeaponRack"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="ReelStorageWeaponRack"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_NeolithicStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="ReelStorageWeaponRack"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_NeolithicStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_MedievalStorage"] and ResearchProjectDef[defName="Brewing"] and ThingDef[defName="ReelStorageWineRack"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="ReelStorageWineRack"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="ReelStorageWineRack"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+                <li>Brewing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="ReelStorageWineRack"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+                <li>Brewing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_NeolithicStorage"] and ThingDef[defName="ReelStorageWoodChest"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="ReelStorageWoodChest"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="ReelStorageWoodChest"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_NeolithicStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="ReelStorageWoodChest"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_NeolithicStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_NeolithicStorage"] and ThingDef[defName="ReelStorageWoodPile"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="ReelStorageWoodPile"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="ReelStorageWoodPile"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_NeolithicStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="ReelStorageWoodPile"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_NeolithicStorage</li>
               </researchPrerequisites>
             </value>
           </nomatch>
@@ -1017,7 +1783,865 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="AdvancedFabrication"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_Fridges"] and ThingDef[defName="sbz_CorpseFridge"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="sbz_CorpseFridge"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="sbz_CorpseFridge"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_Fridges</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="sbz_CorpseFridge"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_Fridges</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_MedievalStorage"] and ThingDef[defName="sbz_Crate"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="sbz_Crate"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="sbz_Crate"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="sbz_Crate"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_MedievalStorage"] and ThingDef[defName="sbz_DisplayCabinet"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="sbz_DisplayCabinet"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="sbz_DisplayCabinet"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="sbz_DisplayCabinet"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_MedievalStorage"] and ThingDef[defName="sbz_DisplayShelf"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="sbz_DisplayShelf"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="sbz_DisplayShelf"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="sbz_DisplayShelf"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_MedievalStorage"] and ThingDef[defName="sbz_DisplayTable"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="sbz_DisplayTable"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="sbz_DisplayTable"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="sbz_DisplayTable"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_Fridges"] and ThingDef[defName="sbz_DoubleChestFridge"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="sbz_DoubleChestFridge"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="sbz_DoubleChestFridge"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_Fridges</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="sbz_DoubleChestFridge"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_Fridges</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_Fridges"] and ThingDef[defName="sbz_DoubleWallFridge"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="sbz_DoubleWallFridge"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="sbz_DoubleWallFridge"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_Fridges</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="sbz_DoubleWallFridge"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_Fridges</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_IndustrialStorage"] and ThingDef[defName="sbz_Drum"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="sbz_Drum"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="sbz_Drum"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_IndustrialStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="sbz_Drum"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_IndustrialStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_Fridges"] and ThingDef[defName="sbz_Fridge"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="sbz_Fridge"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="sbz_Fridge"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_Fridges</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="sbz_Fridge"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_Fridges</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_MedievalStorage"] and ThingDef[defName="sbz_HalfPallet"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="sbz_HalfPallet"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="sbz_HalfPallet"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="sbz_HalfPallet"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_MedievalStorage"] and ThingDef[defName="sbz_HangerShelf"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="sbz_HangerShelf"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="sbz_HangerShelf"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="sbz_HangerShelf"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_IndustrialStorage"] and ThingDef[defName="sbz_HorizontalWeaponRack"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="sbz_HorizontalWeaponRack"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="sbz_HorizontalWeaponRack"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_IndustrialStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="sbz_HorizontalWeaponRack"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_IndustrialStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_Fridges"] and ThingDef[defName="sbz_LargeFridge"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="sbz_LargeFridge"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="sbz_LargeFridge"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_Fridges</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="sbz_LargeFridge"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_Fridges</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_MedievalStorage"] and ThingDef[defName="sbz_MeatHook"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="sbz_MeatHook"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="sbz_MeatHook"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="sbz_MeatHook"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_MedievalStorage"] and ThingDef[defName="sbz_MidCrate"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="sbz_MidCrate"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="sbz_MidCrate"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="sbz_MidCrate"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_MedievalStorage"] and ThingDef[defName="sbz_MiniPallet"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="sbz_MiniPallet"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="sbz_MiniPallet"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="sbz_MiniPallet"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_MedievalStorage"] and ThingDef[defName="sbz_NarrowDisplayCabinet"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="sbz_NarrowDisplayCabinet"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="sbz_NarrowDisplayCabinet"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="sbz_NarrowDisplayCabinet"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_MedievalStorage"] and ThingDef[defName="sbz_NarrowTallDisplayShelf"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="sbz_NarrowTallDisplayShelf"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="sbz_NarrowTallDisplayShelf"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="sbz_NarrowTallDisplayShelf"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_MedievalStorage"] and ThingDef[defName="sbz_OpenShelf"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="sbz_OpenShelf"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="sbz_OpenShelf"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="sbz_OpenShelf"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_MedievalStorage"] and ThingDef[defName="sbz_Pallet"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="sbz_Pallet"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="sbz_Pallet"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="sbz_Pallet"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_MedievalStorage"] and ThingDef[defName="sbz_RoundPedestal"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="sbz_RoundPedestal"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="sbz_RoundPedestal"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="sbz_RoundPedestal"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_IndustrialStorage"] and ThingDef[defName="sbz_Safe"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="sbz_Safe"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="sbz_Safe"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_IndustrialStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="sbz_Safe"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_IndustrialStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_Fridges"] and ThingDef[defName="sbz_SingleChestFridge"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="sbz_SingleChestFridge"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="sbz_SingleChestFridge"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_Fridges</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="sbz_SingleChestFridge"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_Fridges</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_Fridges"] and ThingDef[defName="sbz_SingleWallFridge"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="sbz_SingleWallFridge"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="sbz_SingleWallFridge"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_Fridges</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="sbz_SingleWallFridge"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_Fridges</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_MedievalStorage"] and ThingDef[defName="sbz_SmallCrate"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="sbz_SmallCrate"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="sbz_SmallCrate"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="sbz_SmallCrate"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_MedievalStorage"] and ThingDef[defName="sbz_SmallDisplayShelf"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="sbz_SmallDisplayShelf"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="sbz_SmallDisplayShelf"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="sbz_SmallDisplayShelf"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_MedievalStorage"] and ThingDef[defName="sbz_TallCrate"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="sbz_TallCrate"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="sbz_TallCrate"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="sbz_TallCrate"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_MedievalStorage"] and ThingDef[defName="sbz_TallDisplayShelf"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="sbz_TallDisplayShelf"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="sbz_TallDisplayShelf"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="sbz_TallDisplayShelf"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_MedievalStorage"] and ThingDef[defName="sbz_TextileRack"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="sbz_TextileRack"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="sbz_TextileRack"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="sbz_TextileRack"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_MedievalStorage"] and ThingDef[defName="sbz_TwoTierDisplayShelf"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="sbz_TwoTierDisplayShelf"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="sbz_TwoTierDisplayShelf"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="sbz_TwoTierDisplayShelf"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_IndustrialStorage"] and ThingDef[defName="sbz_VerticalWeaponRack"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="sbz_VerticalWeaponRack"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="sbz_VerticalWeaponRack"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_IndustrialStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="sbz_VerticalWeaponRack"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_IndustrialStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_MedievalStorage"] and ThingDef[defName="sbz_WeaponRack"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="sbz_WeaponRack"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="sbz_WeaponRack"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="sbz_WeaponRack"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_MedievalStorage"] and ThingDef[defName="sbz_WideHangerShelf"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="sbz_WideHangerShelf"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="sbz_WideHangerShelf"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="sbz_WideHangerShelf"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="AdvancedFabrication"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="AdvancedFabrication"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -1069,7 +2693,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="AdvancedGravtech"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="AdvancedGravtech"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="AdvancedGravtech"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -1121,7 +2745,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="AirConditioning"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="AirConditioning"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="AirConditioning"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -1173,7 +2797,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="Archogenetics"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="Archogenetics"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="Archogenetics"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -1225,7 +2849,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="ArtificialMetabolism"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="ArtificialMetabolism"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="ArtificialMetabolism"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -1277,7 +2901,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="Asc_IndustrialMastery"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_IndustrialMastery"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="Asc_IndustrialMastery"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -1329,7 +2953,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="Asc_MedievalMastery"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_MedievalMastery"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="Asc_MedievalMastery"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -1381,7 +3005,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="Asc_NeolithicMastery"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_NeolithicMastery"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="Asc_NeolithicMastery"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -1433,7 +3057,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="Asc_SpacerMastery"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_SpacerMastery"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="Asc_SpacerMastery"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -1485,7 +3109,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="Asc_UltraMastery"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_UltraMastery"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="Asc_UltraMastery"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -1537,7 +3161,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="Autodoors"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="Autodoors"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="Autodoors"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -1589,7 +3213,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="BasicGravtech"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="BasicGravtech"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="BasicGravtech"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -1641,7 +3265,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="BasicMechtech"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="BasicMechtech"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="BasicMechtech"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -1693,7 +3317,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="Batteries"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="Batteries"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="Batteries"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -1745,7 +3369,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="BeamWeapons"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="BeamWeapons"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="BeamWeapons"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -1797,7 +3421,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="BiofuelRefining"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="BiofuelRefining"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="BiofuelRefining"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -1849,7 +3473,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="Bionics"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="Bionics"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="Bionics"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -1901,7 +3525,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="Bioregeneration"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="Bioregeneration"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="Bioregeneration"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -1953,7 +3577,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="Biosculpting"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="Biosculpting"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="Biosculpting"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -2005,7 +3629,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="BlowbackOperation"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="BlowbackOperation"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="BlowbackOperation"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -2057,7 +3681,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="BrainWiring"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="BrainWiring"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="BrainWiring"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -2109,7 +3733,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="CarpetMaking"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="CarpetMaking"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="CarpetMaking"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -2161,7 +3785,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="CataphractArmor"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="CataphractArmor"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="CataphractArmor"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -2213,7 +3837,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="ChargedShot"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="ChargedShot"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="ChargedShot"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -2265,7 +3889,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="CircadianInfluence"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="CircadianInfluence"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="CircadianInfluence"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -2317,7 +3941,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="ColoredLights"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="ColoredLights"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="ColoredLights"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -2369,7 +3993,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="CompactWeaponry"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="CompactWeaponry"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="CompactWeaponry"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -2421,7 +4045,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="ComplexClothing"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="ComplexClothing"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="ComplexClothing"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -2473,7 +4097,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="ComplexFurniture"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="ComplexFurniture"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="ComplexFurniture"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -2525,7 +4149,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="Cryptosleep"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="Cryptosleep"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="Cryptosleep"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -2577,7 +4201,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="Deathrest"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="Deathrest"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="Deathrest"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -2629,7 +4253,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="DeepDrilling"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="DeepDrilling"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="DeepDrilling"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -2681,7 +4305,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="DrugProduction"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="DrugProduction"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="DrugProduction"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -2733,7 +4357,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="Electricity"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="Electricity"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="Electricity"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -2785,7 +4409,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="Fabrication"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="Fabrication"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="Fabrication"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -2837,7 +4461,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="FertilityProcedures"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="FertilityProcedures"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="FertilityProcedures"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -2889,7 +4513,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="Firefoam"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="Firefoam"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="Firefoam"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -2941,7 +4565,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="FlakArmor"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="FlakArmor"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="FlakArmor"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -2993,7 +4617,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="FlatscreenTelevision"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="FlatscreenTelevision"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="FlatscreenTelevision"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -3045,7 +4669,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="FleshShaping"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="FleshShaping"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="FleshShaping"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -3097,7 +4721,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="FoamTurret"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="FoamTurret"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="FoamTurret"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -3149,7 +4773,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="GasOperation"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="GasOperation"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="GasOperation"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -3201,7 +4825,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="GeneProcessor"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="GeneProcessor"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="GeneProcessor"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -3253,7 +4877,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="GeothermalPower"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="GeothermalPower"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="GeothermalPower"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -3305,7 +4929,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="GoJuiceProduction"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="GoJuiceProduction"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="GoJuiceProduction"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -3357,7 +4981,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="Greatbow"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="Greatbow"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="Greatbow"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -3409,7 +5033,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="GroundPenetratingScanner"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="GroundPenetratingScanner"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="GroundPenetratingScanner"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -3461,7 +5085,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="GrowthVats"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="GrowthVats"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="GrowthVats"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -3513,7 +5137,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="GunTurrets"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="GunTurrets"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="GunTurrets"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -3565,7 +5189,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="Gunlink"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="Gunlink"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="Gunlink"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -3617,7 +5241,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="Gunsmithing"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="Gunsmithing"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="Gunsmithing"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -3669,7 +5293,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="Harp"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="Harp"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="Harp"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -3721,7 +5345,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="Harpsichord"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="Harpsichord"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="Harpsichord"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -3773,7 +5397,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="HealingFactors"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="HealingFactors"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="HealingFactors"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -3825,7 +5449,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="HeavyBridges"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="HeavyBridges"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="HeavyBridges"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -3877,7 +5501,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="HeavyTurrets"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="HeavyTurrets"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="HeavyTurrets"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -3929,7 +5553,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="HighMechtech"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="HighMechtech"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="HighMechtech"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -3981,7 +5605,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="HospitalBed"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="HospitalBed"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="HospitalBed"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -4033,7 +5657,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="HunterDrones"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="HunterDrones"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="HunterDrones"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -4085,7 +5709,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="Hydroponics"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="Hydroponics"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="Hydroponics"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -4137,7 +5761,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="IEDs"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="IEDs"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="IEDs"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -4189,7 +5813,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="JumpPack"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="JumpPack"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="JumpPack"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -4241,7 +5865,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="LongBlades"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="LongBlades"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="LongBlades"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -4293,7 +5917,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="LongRangeMineralScanner"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="LongRangeMineralScanner"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="LongRangeMineralScanner"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -4345,7 +5969,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="MF_BasicFurniture"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="MF_BasicFurniture"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="MF_BasicFurniture"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -4397,7 +6021,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="MF_ModernFurniture"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="MF_ModernFurniture"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="MF_ModernFurniture"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -4449,7 +6073,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="MF_RoyalFurniture"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="MF_RoyalFurniture"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="MF_RoyalFurniture"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -4501,7 +6125,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="MF_WasteDisposal"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="MF_WasteDisposal"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="MF_WasteDisposal"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -4553,7 +6177,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="Machining"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="Machining"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="Machining"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -4605,7 +6229,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="MedicineProduction"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="MedicineProduction"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="MedicineProduction"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -4657,7 +6281,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="MicroelectronicsBasics"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="MicroelectronicsBasics"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="MicroelectronicsBasics"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -4709,7 +6333,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="MoisturePump"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="MoisturePump"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="MoisturePump"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -4761,7 +6385,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="MolecularAnalysis"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="MolecularAnalysis"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="MolecularAnalysis"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -4813,7 +6437,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="Mortars"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="Mortars"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="Mortars"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -4865,7 +6489,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="MultiAnalyzer"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="MultiAnalyzer"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="MultiAnalyzer"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -4917,7 +6541,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="MultibarrelWeapons"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="MultibarrelWeapons"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="MultibarrelWeapons"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -4969,7 +6593,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="NeuralComputation"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="NeuralComputation"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="NeuralComputation"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -5021,7 +6645,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="NeuralSupercharger"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="NeuralSupercharger"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="NeuralSupercharger"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -5073,7 +6697,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="NobleApparel"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="NobleApparel"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="NobleApparel"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -5125,7 +6749,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="NutrientPaste"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="NutrientPaste"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="NutrientPaste"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -5177,7 +6801,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="OrbitalTech"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="OrbitalTech"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="OrbitalTech"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -5229,7 +6853,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="PackagedSurvivalMeal"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="PackagedSurvivalMeal"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="PackagedSurvivalMeal"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -5281,7 +6905,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="PenoxycylineProduction"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="PenoxycylineProduction"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="PenoxycylineProduction"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -5333,7 +6957,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="Piano"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="Piano"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="Piano"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -5385,7 +7009,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="PlateArmor"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="PlateArmor"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="PlateArmor"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -5437,7 +7061,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="PoweredArmor"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="PoweredArmor"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="PoweredArmor"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -5489,7 +7113,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="PrecisionRifling"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="PrecisionRifling"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="PrecisionRifling"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -5541,7 +7165,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="Prosthetics"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="Prosthetics"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="Prosthetics"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -5593,7 +7217,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="PsychiteRefining"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="PsychiteRefining"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="PsychiteRefining"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -5645,7 +7269,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="PsychoidBrewing"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="PsychoidBrewing"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="PsychoidBrewing"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -5697,7 +7321,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="ReconArmor"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="ReconArmor"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="ReconArmor"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -5749,7 +7373,215 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="RocketswarmLauncher"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="ReelIndustrialStorage"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="ReelIndustrialStorage"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="ReelIndustrialStorage"]/researchViewX</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="ReelIndustrialStorage"]/researchViewX</xpath>
+            <value>
+              <researchViewX>11</researchViewX>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="ReelIndustrialStorage"]</xpath>
+            <value>
+              <researchViewX>11</researchViewX>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="ReelIndustrialStorage"]/researchViewY</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="ReelIndustrialStorage"]/researchViewY</xpath>
+            <value>
+              <researchViewY>4.9</researchViewY>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="ReelIndustrialStorage"]</xpath>
+            <value>
+              <researchViewY>4.9</researchViewY>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="ReelIndustrialStorage"]/tab</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="ReelIndustrialStorage"]/tab</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="ReelIndustrialStorage"]</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="ReelMedievalStorage"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="ReelMedievalStorage"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="ReelMedievalStorage"]/researchViewX</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="ReelMedievalStorage"]/researchViewX</xpath>
+            <value>
+              <researchViewX>4</researchViewX>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="ReelMedievalStorage"]</xpath>
+            <value>
+              <researchViewX>4</researchViewX>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="ReelMedievalStorage"]/researchViewY</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="ReelMedievalStorage"]/researchViewY</xpath>
+            <value>
+              <researchViewY>0</researchViewY>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="ReelMedievalStorage"]</xpath>
+            <value>
+              <researchViewY>0</researchViewY>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="ReelMedievalStorage"]/tab</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="ReelMedievalStorage"]/tab</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="ReelMedievalStorage"]</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="ReelNeolithicStorage"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="ReelNeolithicStorage"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="ReelNeolithicStorage"]/researchViewX</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="ReelNeolithicStorage"]/researchViewX</xpath>
+            <value>
+              <researchViewX>1</researchViewX>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="ReelNeolithicStorage"]</xpath>
+            <value>
+              <researchViewX>1</researchViewX>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="ReelNeolithicStorage"]/researchViewY</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="ReelNeolithicStorage"]/researchViewY</xpath>
+            <value>
+              <researchViewY>3.5</researchViewY>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="ReelNeolithicStorage"]</xpath>
+            <value>
+              <researchViewY>3.5</researchViewY>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="ReelNeolithicStorage"]/tab</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="ReelNeolithicStorage"]/tab</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="ReelNeolithicStorage"]</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="ReelSpacerStorage"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="ReelSpacerStorage"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="ReelSpacerStorage"]/researchViewX</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="ReelSpacerStorage"]/researchViewX</xpath>
+            <value>
+              <researchViewX>27</researchViewX>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="ReelSpacerStorage"]</xpath>
+            <value>
+              <researchViewX>27</researchViewX>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="ReelSpacerStorage"]/researchViewY</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="ReelSpacerStorage"]/researchViewY</xpath>
+            <value>
+              <researchViewY>1.4</researchViewY>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="ReelSpacerStorage"]</xpath>
+            <value>
+              <researchViewY>1.4</researchViewY>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="ReelSpacerStorage"]/tab</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="ReelSpacerStorage"]/tab</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="ReelSpacerStorage"]</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="RocketswarmLauncher"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="RocketswarmLauncher"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -5801,7 +7633,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="RoyalApparel"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="RoyalApparel"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="RoyalApparel"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -5853,7 +7685,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="SecurityDoor"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="SecurityDoor"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="SecurityDoor"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -5905,7 +7737,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="ShieldBelt"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="ShieldBelt"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="ShieldBelt"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -5957,7 +7789,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="ShipBasics"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="ShipBasics"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="ShipBasics"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -6009,7 +7841,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="ShipComputerCore"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="ShipComputerCore"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="ShipComputerCore"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -6061,7 +7893,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="ShipCryptosleep"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="ShipCryptosleep"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="ShipCryptosleep"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -6113,7 +7945,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="ShipEngine"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="ShipEngine"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="ShipEngine"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -6165,7 +7997,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="ShipReactor"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="ShipReactor"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="ShipReactor"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -6217,7 +8049,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="ShipSensorCluster"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="ShipSensorCluster"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="ShipSensorCluster"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -6269,7 +8101,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="Shuttles"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="Shuttles"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="Shuttles"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -6321,7 +8153,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="SkinHardening"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="SkinHardening"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="SkinHardening"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -6373,7 +8205,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="Smithing"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="Smithing"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="Smithing"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -6425,7 +8257,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="SmokepopBelt"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="SmokepopBelt"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="SmokepopBelt"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -6477,7 +8309,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="SniperTurret"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="SniperTurret"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="SniperTurret"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -6529,7 +8361,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="SolarPanels"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="SolarPanels"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="SolarPanels"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -6581,7 +8413,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="SpecializedLimbs"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="SpecializedLimbs"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="SpecializedLimbs"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -6633,7 +8465,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="StandardGravtech"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="StandardGravtech"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="StandardGravtech"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -6685,7 +8517,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="StandardMechtech"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="StandardMechtech"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="StandardMechtech"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -6737,7 +8569,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="SterileMaterials"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="SterileMaterials"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="SterileMaterials"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -6789,7 +8621,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="Stonecutting"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="Stonecutting"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="Stonecutting"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -6841,7 +8673,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="ToxFiltration"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="ToxFiltration"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="ToxFiltration"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -6893,7 +8725,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="ToxGas"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="ToxGas"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="ToxGas"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -6945,7 +8777,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="ToxifierGenerator"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="ToxifierGenerator"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="ToxifierGenerator"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -6997,7 +8829,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="TransportPod"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="TransportPod"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="TransportPod"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -7049,7 +8881,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="TubeTelevision"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="TubeTelevision"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="TubeTelevision"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -7101,7 +8933,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="TurretPack"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="TurretPack"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="TurretPack"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -7153,7 +8985,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="UltraMechtech"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="UltraMechtech"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="UltraMechtech"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -7205,7 +9037,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="VFEM2_Alchemy"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="VFEM2_Alchemy"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="VFEM2_Alchemy"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -7257,7 +9089,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="VFEM2_Beekeeping"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="VFEM2_Beekeeping"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="VFEM2_Beekeeping"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -7309,7 +9141,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="VFEM2_ComplexWorkshops"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="VFEM2_ComplexWorkshops"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="VFEM2_ComplexWorkshops"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -7361,7 +9193,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="VFEM2_Heraldry"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="VFEM2_Heraldry"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="VFEM2_Heraldry"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -7413,7 +9245,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="VFEM2_Matchlocks"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="VFEM2_Matchlocks"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="VFEM2_Matchlocks"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -7465,7 +9297,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="VFEM2_MedievalArchitecture"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="VFEM2_MedievalArchitecture"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="VFEM2_MedievalArchitecture"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -7517,7 +9349,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="VFEM2_Wine"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="VFEM2_Wine"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="VFEM2_Wine"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -7569,7 +9401,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="VenomSynthesis"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="VenomSynthesis"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="VenomSynthesis"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -7621,7 +9453,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="VitalsMonitor"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="VitalsMonitor"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="VitalsMonitor"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -7673,7 +9505,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="WakeUpProduction"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="WakeUpProduction"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="WakeUpProduction"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -7725,7 +9557,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="WastepackAtomizer"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="WastepackAtomizer"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="WastepackAtomizer"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -7777,7 +9609,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="WatermillGenerator"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="WatermillGenerator"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="WatermillGenerator"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -7829,7 +9661,7 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs[ResearchProjectDef[defName="Xenogermination"] and ResearchTabDef[defName="Main"]]</xpath>
+    <xpath>/Defs[ResearchProjectDef[defName="Xenogermination"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="Xenogermination"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -7956,6 +9788,96 @@
             <xpath>/Defs/ResearchProjectDef[defName="ArtificialMetabolism"]</xpath>
             <value>
               <hiddenPrerequisites Inherit="False" />
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_IndustrialStorage"] and ResearchProjectDef[defName="Asc_MedievalStorage"] and ResearchProjectDef[defName="Electricity"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="Asc_IndustrialStorage"]/prerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_IndustrialStorage"]/prerequisites</xpath>
+            <value>
+              <prerequisites Inherit="False">
+                <li>Electricity</li>
+              </prerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_IndustrialStorage"]</xpath>
+            <value>
+              <prerequisites Inherit="False">
+                <li>Electricity</li>
+              </prerequisites>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="Asc_IndustrialStorage"]/hiddenPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_IndustrialStorage"]/hiddenPrerequisites</xpath>
+            <value>
+              <hiddenPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </hiddenPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_IndustrialStorage"]</xpath>
+            <value>
+              <hiddenPrerequisites Inherit="False">
+                <li>Asc_MedievalStorage</li>
+              </hiddenPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_MedievalStorage"] and ResearchProjectDef[defName="Asc_NeolithicStorage"] and ResearchProjectDef[defName="ComplexFurniture"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="Asc_MedievalStorage"]/prerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_MedievalStorage"]/prerequisites</xpath>
+            <value>
+              <prerequisites Inherit="False">
+                <li>ComplexFurniture</li>
+              </prerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_MedievalStorage"]</xpath>
+            <value>
+              <prerequisites Inherit="False">
+                <li>ComplexFurniture</li>
+              </prerequisites>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="Asc_MedievalStorage"]/hiddenPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_MedievalStorage"]/hiddenPrerequisites</xpath>
+            <value>
+              <hiddenPrerequisites Inherit="False">
+                <li>Asc_NeolithicStorage</li>
+              </hiddenPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_MedievalStorage"]</xpath>
+            <value>
+              <hiddenPrerequisites Inherit="False">
+                <li>Asc_NeolithicStorage</li>
+              </hiddenPrerequisites>
             </value>
           </nomatch>
         </li>
@@ -8996,6 +10918,141 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Electricity"] and ResearchProjectDef[defName="ReelIndustrialStorage"] and ResearchProjectDef[defName="ReelMedievalStorage"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="ReelIndustrialStorage"]/prerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="ReelIndustrialStorage"]/prerequisites</xpath>
+            <value>
+              <prerequisites Inherit="False">
+                <li>Electricity</li>
+              </prerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="ReelIndustrialStorage"]</xpath>
+            <value>
+              <prerequisites Inherit="False">
+                <li>Electricity</li>
+              </prerequisites>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="ReelIndustrialStorage"]/hiddenPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="ReelIndustrialStorage"]/hiddenPrerequisites</xpath>
+            <value>
+              <hiddenPrerequisites Inherit="False">
+                <li>ReelMedievalStorage</li>
+              </hiddenPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="ReelIndustrialStorage"]</xpath>
+            <value>
+              <hiddenPrerequisites Inherit="False">
+                <li>ReelMedievalStorage</li>
+              </hiddenPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="ComplexFurniture"] and ResearchProjectDef[defName="ReelMedievalStorage"] and ResearchProjectDef[defName="ReelNeolithicStorage"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="ReelMedievalStorage"]/prerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="ReelMedievalStorage"]/prerequisites</xpath>
+            <value>
+              <prerequisites Inherit="False">
+                <li>ComplexFurniture</li>
+              </prerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="ReelMedievalStorage"]</xpath>
+            <value>
+              <prerequisites Inherit="False">
+                <li>ComplexFurniture</li>
+              </prerequisites>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="ReelMedievalStorage"]/hiddenPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="ReelMedievalStorage"]/hiddenPrerequisites</xpath>
+            <value>
+              <hiddenPrerequisites Inherit="False">
+                <li>ReelNeolithicStorage</li>
+              </hiddenPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="ReelMedievalStorage"]</xpath>
+            <value>
+              <hiddenPrerequisites Inherit="False">
+                <li>ReelNeolithicStorage</li>
+              </hiddenPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_IndustrialMastery"] and ResearchProjectDef[defName="ReelIndustrialStorage"] and ResearchProjectDef[defName="ReelSpacerStorage"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="ReelSpacerStorage"]/prerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="ReelSpacerStorage"]/prerequisites</xpath>
+            <value>
+              <prerequisites Inherit="False">
+                <li>Asc_IndustrialMastery</li>
+              </prerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="ReelSpacerStorage"]</xpath>
+            <value>
+              <prerequisites Inherit="False">
+                <li>Asc_IndustrialMastery</li>
+              </prerequisites>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="ReelSpacerStorage"]/hiddenPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="ReelSpacerStorage"]/hiddenPrerequisites</xpath>
+            <value>
+              <hiddenPrerequisites Inherit="False">
+                <li>ReelIndustrialStorage</li>
+              </hiddenPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="ReelSpacerStorage"]</xpath>
+            <value>
+              <hiddenPrerequisites Inherit="False">
+                <li>ReelIndustrialStorage</li>
+              </hiddenPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
     <xpath>/Defs[ResearchProjectDef[defName="Asc_IndustrialMastery"] and ResearchProjectDef[defName="ShieldBelt"]]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
@@ -9720,6 +11777,178 @@
               <baseCost>600</baseCost>
             </value>
           </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_IndustrialStorage"] and ResearchProjectDef[defName="ReelIndustrialStorage"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/*/prerequisites[li[text()="Asc_IndustrialStorage"]]/li[text()="ReelIndustrialStorage"]</xpath>
+          <match Class="PatchOperationRemove">
+            <xpath>/Defs/*/prerequisites[li[text()="Asc_IndustrialStorage"]]/li[text()="ReelIndustrialStorage"]</xpath>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/*/prerequisites/li[text()="ReelIndustrialStorage"]</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/*/prerequisites/li[text()="ReelIndustrialStorage"]</xpath>
+            <value>
+              <li>Asc_IndustrialStorage</li>
+            </value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/*/hiddenPrerequisites[li[text()="Asc_IndustrialStorage"]]/li[text()="ReelIndustrialStorage"]</xpath>
+          <match Class="PatchOperationRemove">
+            <xpath>/Defs/*/hiddenPrerequisites[li[text()="Asc_IndustrialStorage"]]/li[text()="ReelIndustrialStorage"]</xpath>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/*/hiddenPrerequisites/li[text()="ReelIndustrialStorage"]</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/*/hiddenPrerequisites/li[text()="ReelIndustrialStorage"]</xpath>
+            <value>
+              <li>Asc_IndustrialStorage</li>
+            </value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="ReelIndustrialStorage"]</xpath>
+          <match Class="PatchOperationRemove">
+            <xpath>/Defs/ResearchProjectDef[defName="ReelIndustrialStorage"]</xpath>
+          </match>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_MedievalStorage"] and ResearchProjectDef[defName="ReelMedievalStorage"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/*/prerequisites[li[text()="Asc_MedievalStorage"]]/li[text()="ReelMedievalStorage"]</xpath>
+          <match Class="PatchOperationRemove">
+            <xpath>/Defs/*/prerequisites[li[text()="Asc_MedievalStorage"]]/li[text()="ReelMedievalStorage"]</xpath>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/*/prerequisites/li[text()="ReelMedievalStorage"]</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/*/prerequisites/li[text()="ReelMedievalStorage"]</xpath>
+            <value>
+              <li>Asc_MedievalStorage</li>
+            </value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/*/hiddenPrerequisites[li[text()="Asc_MedievalStorage"]]/li[text()="ReelMedievalStorage"]</xpath>
+          <match Class="PatchOperationRemove">
+            <xpath>/Defs/*/hiddenPrerequisites[li[text()="Asc_MedievalStorage"]]/li[text()="ReelMedievalStorage"]</xpath>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/*/hiddenPrerequisites/li[text()="ReelMedievalStorage"]</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/*/hiddenPrerequisites/li[text()="ReelMedievalStorage"]</xpath>
+            <value>
+              <li>Asc_MedievalStorage</li>
+            </value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="ReelMedievalStorage"]</xpath>
+          <match Class="PatchOperationRemove">
+            <xpath>/Defs/ResearchProjectDef[defName="ReelMedievalStorage"]</xpath>
+          </match>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_NeolithicStorage"] and ResearchProjectDef[defName="ReelNeolithicStorage"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/*/prerequisites[li[text()="Asc_NeolithicStorage"]]/li[text()="ReelNeolithicStorage"]</xpath>
+          <match Class="PatchOperationRemove">
+            <xpath>/Defs/*/prerequisites[li[text()="Asc_NeolithicStorage"]]/li[text()="ReelNeolithicStorage"]</xpath>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/*/prerequisites/li[text()="ReelNeolithicStorage"]</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/*/prerequisites/li[text()="ReelNeolithicStorage"]</xpath>
+            <value>
+              <li>Asc_NeolithicStorage</li>
+            </value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/*/hiddenPrerequisites[li[text()="Asc_NeolithicStorage"]]/li[text()="ReelNeolithicStorage"]</xpath>
+          <match Class="PatchOperationRemove">
+            <xpath>/Defs/*/hiddenPrerequisites[li[text()="Asc_NeolithicStorage"]]/li[text()="ReelNeolithicStorage"]</xpath>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/*/hiddenPrerequisites/li[text()="ReelNeolithicStorage"]</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/*/hiddenPrerequisites/li[text()="ReelNeolithicStorage"]</xpath>
+            <value>
+              <li>Asc_NeolithicStorage</li>
+            </value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="ReelNeolithicStorage"]</xpath>
+          <match Class="PatchOperationRemove">
+            <xpath>/Defs/ResearchProjectDef[defName="ReelNeolithicStorage"]</xpath>
+          </match>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_SpacerStorage"] and ResearchProjectDef[defName="ReelSpacerStorage"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/*/prerequisites[li[text()="Asc_SpacerStorage"]]/li[text()="ReelSpacerStorage"]</xpath>
+          <match Class="PatchOperationRemove">
+            <xpath>/Defs/*/prerequisites[li[text()="Asc_SpacerStorage"]]/li[text()="ReelSpacerStorage"]</xpath>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/*/prerequisites/li[text()="ReelSpacerStorage"]</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/*/prerequisites/li[text()="ReelSpacerStorage"]</xpath>
+            <value>
+              <li>Asc_SpacerStorage</li>
+            </value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/*/hiddenPrerequisites[li[text()="Asc_SpacerStorage"]]/li[text()="ReelSpacerStorage"]</xpath>
+          <match Class="PatchOperationRemove">
+            <xpath>/Defs/*/hiddenPrerequisites[li[text()="Asc_SpacerStorage"]]/li[text()="ReelSpacerStorage"]</xpath>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/*/hiddenPrerequisites/li[text()="ReelSpacerStorage"]</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/*/hiddenPrerequisites/li[text()="ReelSpacerStorage"]</xpath>
+            <value>
+              <li>Asc_SpacerStorage</li>
+            </value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="ReelSpacerStorage"]</xpath>
+          <match Class="PatchOperationRemove">
+            <xpath>/Defs/ResearchProjectDef[defName="ReelSpacerStorage"]</xpath>
+          </match>
         </li>
       </operations>
     </match>
