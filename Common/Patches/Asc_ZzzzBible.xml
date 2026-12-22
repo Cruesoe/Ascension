@@ -183,6 +183,32 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="ComplexFurniture"] and TerrainDef[defName="RB_FinePlankWood"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/TerrainDef[defName="RB_FinePlankWood"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/TerrainDef[defName="RB_FinePlankWood"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>ComplexFurniture</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/TerrainDef[defName="RB_FinePlankWood"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>ComplexFurniture</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
     <xpath>/Defs[ResearchProjectDef[defName="Asc_Lights"] and ResearchProjectDef[defName="ColoredLights"] and ThingDef[defName="FloodLight"]]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
@@ -257,6 +283,32 @@
               <researchPrerequisites Inherit="False">
                 <li>Asc_Lights</li>
                 <li>ColoredLights</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_Lights"] and ThingDef[defName="RB_FloorLamp"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="RB_FloorLamp"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="RB_FloorLamp"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_Lights</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="RB_FloorLamp"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Asc_Lights</li>
               </researchPrerequisites>
             </value>
           </nomatch>
