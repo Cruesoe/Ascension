@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using Ascension.Quests;
 using RimWorld;
 using UnityEngine;
 using Verse;
@@ -24,7 +25,7 @@ public class Dialog_PickQuest : Window
         absorbInputAroundWindow = true;
         foreach (QuestScriptDef def in DefDatabase<QuestScriptDef>.AllDefsListForReading)
         {
-            if (AscensionMod.Settings.HoldFor(def.defName) == null)
+            if (AscensionMod.Settings.HoldFor(def.defName) == null && !QuestHolds.IsShipped(def.defName))
                 all.Add((def, QuestNames.Label(def.defName)));
         }
         all.SortBy(q => q.label);

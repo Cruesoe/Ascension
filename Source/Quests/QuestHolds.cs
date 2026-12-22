@@ -29,6 +29,8 @@ public static class QuestHolds
         }
     }
 
+    public static bool IsShipped(string quest) => ShippedHolds.Exists(h => h.quest == quest);
+
     public static void Rebuild() => built = false;
 
     private static void EnsureBuilt()

@@ -107,7 +107,7 @@ public static class SettingsPage
                 quests.Add(new QuestRow { quest = hold.quest, label = QuestNames.Label(hold.quest), shippedEra = hold.era });
             foreach (QuestHoldSetting setting in settings.questHolds)
             {
-                if (setting.added && DefDatabase<QuestScriptDef>.GetNamedSilentFail(setting.quest) != null)
+                if (setting.added && !QuestHolds.IsShipped(setting.quest) && DefDatabase<QuestScriptDef>.GetNamedSilentFail(setting.quest) != null)
                     quests.Add(new QuestRow { quest = setting.quest, label = QuestNames.Label(setting.quest), added = true });
             }
         }
