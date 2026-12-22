@@ -57,6 +57,21 @@
   </ResearchProjectDef>
 
   <ResearchProjectDef>
+    <defName>Asc_Fridges</defName>
+    <label>fridges</label>
+    <description>Build powered fridges that keep food and corpses frozen wherever they are stored.</description>
+    <baseCost>500</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>AirConditioning</li>
+      <li>Asc_IndustrialStorage</li>
+    </prerequisites>
+    <tab>Main</tab>
+    <researchViewX>12</researchViewX>
+    <researchViewY>5.6</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
     <defName>Asc_SpacerStorage</defName>
     <label>spacer storage</label>
     <description>Build compact spacer containers that hold large amounts of goods in very little space.</description>
