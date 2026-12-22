@@ -1,6 +1,8 @@
 [b]Ascension splits research into eras and makes your colony earn each new one.[/b]
 
-Research opens one era at a time, and each era ends in a mastery that takes the whole colony forward.
+This is my take on [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3521297585]Progression[/url]. Research opens one era at a time, and each era ends in a mastery that takes the whole colony forward.
+
+Ascension is new and still a work in progress. Limited mod support at present. For now it's built to support [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3856237939]Our Little Colony[/url], and future updates will add support for [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3798004429]Genesis[/url] and [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3851814329]Exodus[/url].
 
 [h2]Features[/h2]
 [list]
@@ -22,8 +24,10 @@ Research opens one era at a time, and each era ends in a mastery that takes the 
 [/list]
 
 [h2]Compatibility[/h2]
-Not compatible with the Progression or ProgressionLESS mods, Node Research, Pacing Manager, Research: Inflation or Research: Unified, which all change the same research.
-Start a new save.
+[list]
+[*]Not compatible with the mods in [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3521297585]The Progression Modpack[/url] named Progression, [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3809921502]ProgressionLESS[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3729878405]Node Research[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3613142246]Pacing Manager[/url] or [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3705261001]Research: Inflation[/url], which all change the same research.
+[*]Not safe to add to an existing save: start a new one.
+[/list]
 
 [h2]Discord[/h2]
 Questions, bug reports and suggestions are welcome on [url=https://discord.gg/3Sfwq5C7np]Discord[/url].
