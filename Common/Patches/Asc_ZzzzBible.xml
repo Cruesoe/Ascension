@@ -12134,6 +12134,47 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="AdvancedManagingSoftware"] and ResearchProjectDef[defName="ManagingSoftware"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="AdvancedManagingSoftware"]/prerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="AdvancedManagingSoftware"]/prerequisites</xpath>
+            <value>
+              <prerequisites Inherit="False" />
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="AdvancedManagingSoftware"]</xpath>
+            <value>
+              <prerequisites Inherit="False" />
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="AdvancedManagingSoftware"]/hiddenPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="AdvancedManagingSoftware"]/hiddenPrerequisites</xpath>
+            <value>
+              <hiddenPrerequisites Inherit="False">
+                <li>ManagingSoftware</li>
+              </hiddenPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="AdvancedManagingSoftware"]</xpath>
+            <value>
+              <hiddenPrerequisites Inherit="False">
+                <li>ManagingSoftware</li>
+              </hiddenPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
     <xpath>/Defs[ResearchProjectDef[defName="ArtificialMetabolism"] and ResearchProjectDef[defName="Asc_SpacerMastery"]]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
@@ -12377,6 +12418,47 @@
             <xpath>/Defs/ResearchProjectDef[defName="BrainWiring"]</xpath>
             <value>
               <hiddenPrerequisites Inherit="False" />
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="CMR_ManagingDesk"] and ResearchProjectDef[defName="CMR_ManagingSpot"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="CMR_ManagingDesk"]/prerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="CMR_ManagingDesk"]/prerequisites</xpath>
+            <value>
+              <prerequisites Inherit="False" />
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="CMR_ManagingDesk"]</xpath>
+            <value>
+              <prerequisites Inherit="False" />
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="CMR_ManagingDesk"]/hiddenPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="CMR_ManagingDesk"]/hiddenPrerequisites</xpath>
+            <value>
+              <hiddenPrerequisites Inherit="False">
+                <li>CMR_ManagingSpot</li>
+              </hiddenPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="CMR_ManagingDesk"]</xpath>
+            <value>
+              <hiddenPrerequisites Inherit="False">
+                <li>CMR_ManagingSpot</li>
+              </hiddenPrerequisites>
             </value>
           </nomatch>
         </li>
