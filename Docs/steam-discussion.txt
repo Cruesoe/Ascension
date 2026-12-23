@@ -9,9 +9,9 @@ Ascension is built for Our Little Colony for now; support for Genesis and Exodus
 
 [h2]Storage[/h2]
 [list]
-[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3237638097]Reel's Expanded Storage[/url]: its storage unlocks with Ascension's neolithic, medieval, industrial and spacer storage, and its fridge with fridges.
-[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3416243474][sbz] Neat Storage[/url]: its storage unlocks with medieval and industrial storage.
-[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3486264784][sbz] Fridge[/url]: its fridges unlock with fridges.
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3237638097]Reel's Expanded Storage[/url]: keeps its own neolithic, medieval, industrial and spacer storage research. Its fridge is left out of the build menu when [sbz] Fridge is loaded.
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3416243474][sbz] Neat Storage[/url]: its storage unlocks with medieval and industrial storage, which are Reel's own projects when Reel's Expanded Storage is loaded.
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3486264784][sbz] Fridge[/url]: its fridges unlock with their own fridges project.
 [*]With both Neat Storage and Reel's Expanded Storage loaded, the weaker of each pair of matching storage buildings is left out of the build menu. Ones already built keep working.
 [/list]
 

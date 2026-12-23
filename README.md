@@ -7,7 +7,7 @@ Climb through the ages. Ascension splits RimWorld's research into eras and makes
 - Optional research inflation: each finished project raises the cost of the rest by 1 to 5%. Off by default.
 - Some quests wait for the right era, and any quest can be held until one.
 - A scenario that starts in a later era asks whether earlier eras' research comes finished or stays open.
-- Storage has research of its own: neolithic, medieval, industrial and spacer storage, and fridges. With both Neat Storage and Reel's Expanded Storage loaded, the weaker of each pair of matching storage buildings is left out of the build menu.
+- With Neat Storage, its shelves, crates and racks get medieval and industrial storage research, or use Reel's Expanded Storage's own storage research when that is loaded too, with the weaker of each pair of matching buildings left out of the build menu. Neat Storage Fridge's fridges get a fridges project.
 
 ## Discord
 

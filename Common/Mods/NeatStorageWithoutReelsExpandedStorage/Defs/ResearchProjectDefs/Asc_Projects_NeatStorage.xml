@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ResearchProjectDef>
+    <defName>Asc_MedievalStorage</defName>
+    <label>medieval storage</label>
+    <description>Build crates, barrels and shelving to store food and materials more efficiently.</description>
+    <baseCost>500</baseCost>
+    <techLevel>Medieval</techLevel>
+    <prerequisites>
+      <li>ComplexFurniture</li>
+    </prerequisites>
+    <tab>Main</tab>
+    <researchViewX>5</researchViewX>
+    <researchViewY>1.4</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>Asc_IndustrialStorage</defName>
+    <label>industrial storage</label>
+    <description>Build sturdy metal crates, lockers and containers that hold large amounts of goods in a small space.</description>
+    <baseCost>1000</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>Electricity</li>
+      <li>Asc_MedievalStorage</li>
+    </prerequisites>
+    <tab>Main</tab>
+    <researchViewX>11</researchViewX>
+    <researchViewY>4.2</researchViewY>
+  </ResearchProjectDef>
+
+</Defs>

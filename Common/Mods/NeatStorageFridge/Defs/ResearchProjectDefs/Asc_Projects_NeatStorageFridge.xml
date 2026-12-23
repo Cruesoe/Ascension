@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ResearchProjectDef>
+    <defName>Asc_Fridges</defName>
+    <label>fridges</label>
+    <description>Build powered fridges that keep food and corpses frozen wherever they are stored.</description>
+    <baseCost>500</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>AirConditioning</li>
+    </prerequisites>
+    <tab>Main</tab>
+    <researchViewX>12</researchViewX>
+    <researchViewY>5.6</researchViewY>
+  </ResearchProjectDef>
+
+</Defs>

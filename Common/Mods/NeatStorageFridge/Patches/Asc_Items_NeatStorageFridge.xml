@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[@Name="sbzFridgeBase" or defName="sbz_CorpseFridge"]/researchPrerequisites/li[text()="AirConditioning"]</xpath>
+    <value>
+      <li>Asc_Fridges</li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="ReelIndustrialStorage"]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="Asc_Fridges"]/prerequisites</xpath>
+      <value>
+        <li>ReelIndustrialStorage</li>
+      </value>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="Asc_IndustrialStorage"]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="Asc_Fridges"]/prerequisites</xpath>
+      <value>
+        <li>Asc_IndustrialStorage</li>
+      </value>
+    </match>
+  </Operation>
+
+</Patch>
