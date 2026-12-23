@@ -6,7 +6,7 @@
     <li IfModActiveAll="reel.expanded.storage,sbz.neatstorage">Common/Mods/ReelsExpandedStorageNeatStorage</li>
     <li IfModActiveAll="reel.expanded.storage,sbz.neatstoragefridge">Common/Mods/ReelsExpandedStorageNeatStorageFridge</li>
     <li IfModActiveAll="DankPyon.Medieval.Overhaul,EEG.MOxASF">Common/Mods/MedievalOverhaulAdaptiveStorage</li>
-    <li IfModActive="DankPyon.Medieval.Overhaul" IfModNotActive="OskarPotocki.VFE.Medieval2">Common/Mods/MedievalOverhaul</li>
+    <li IfModActive="DankPyon.Medieval.Overhaul">Common/Mods/MedievalOverhaul</li>
     <li IfModActive="DankPyon.Medieval.Overhaul">Common/Mods/MedievalOverhaulStorage</li>
     <li>Common</li>
     <!-- <li IfModActive="sarg.alphabooks">Common/Mods/AlphaBooks</li> -->
