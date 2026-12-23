@@ -261,6 +261,58 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="Asc_BasicStorage"] and not(ResearchProjectDef[defName="Asc_BasicStorage"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="Asc_BasicStorage"]/researchViewX</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_BasicStorage"]/researchViewX</xpath>
+            <value>
+              <researchViewX>2</researchViewX>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_BasicStorage"]</xpath>
+            <value>
+              <researchViewX>2</researchViewX>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="Asc_BasicStorage"]/researchViewY</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_BasicStorage"]/researchViewY</xpath>
+            <value>
+              <researchViewY>4.9</researchViewY>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_BasicStorage"]</xpath>
+            <value>
+              <researchViewY>4.9</researchViewY>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="Asc_BasicStorage"]/tab</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_BasicStorage"]/tab</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="Asc_BasicStorage"]</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
     <xpath>/Defs[ResearchProjectDef[defName="Asc_Fridges"] and not(ResearchProjectDef[defName="Asc_Fridges"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>

@@ -8,6 +8,7 @@ Climb through the ages. Ascension splits RimWorld's research into eras and makes
 - Some quests wait for the right era, and any quest can be held until one.
 - A scenario that starts in a later era asks whether earlier eras' research comes finished or stays open.
 - With Neat Storage, its shelves, crates and racks get medieval and industrial storage research, or use Reel's Expanded Storage's own storage research when that is loaded too, with the weaker of each pair of matching buildings left out of the build menu. Neat Storage Fridge's fridges get a fridges project.
+- With Medieval Overhaul, its research joins the rest era by era, and its storage is split between basic and rustic storage. With Medieval Overhaul: Adaptive Storage as well, the storage buildings it replaces are left out of the build menu.
 
 ## Discord
 

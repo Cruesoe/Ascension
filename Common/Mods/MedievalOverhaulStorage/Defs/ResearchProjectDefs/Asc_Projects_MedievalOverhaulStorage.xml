@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ResearchProjectDef>
+    <defName>Asc_BasicStorage</defName>
+    <label>basic storage</label>
+    <description>Fill sacks, stack bales and build simple shelves to keep food and materials in order.</description>
+    <baseCost>300</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <prerequisites>
+      <li>DankPyon_Lumber</li>
+    </prerequisites>
+    <tab>DankPyon_MedievalResearchTab</tab>
+    <researchViewX>3</researchViewX>
+    <researchViewY>1.2</researchViewY>
+  </ResearchProjectDef>
+
+</Defs>

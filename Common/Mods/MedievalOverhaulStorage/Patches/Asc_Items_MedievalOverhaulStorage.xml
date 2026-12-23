@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- Medieval Overhaul's other bales, piles, sacks and small shelves inherit from these -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="DankPyon_Bale1x2c" or defName="DankPyon_BundledSack1x1c" or defName="DankPyon_BundledSack2x2c" or defName="DankPyon_HayPile1x2c" or defName="DankPyon_SackClosed" or defName="DankPyon_SackFlour" or defName="DankPyon_ShelfEmpty"]</xpath>
+    <value>
+      <researchPrerequisites Inherit="False">
+        <li>Asc_BasicStorage</li>
+      </researchPrerequisites>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ResearchProjectDef[defName="DankPyon_RusticStorage"]/prerequisites</xpath>
+    <value>
+      <li>Asc_BasicStorage</li>
+    </value>
+  </Operation>
+
+</Patch>
