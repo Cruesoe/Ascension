@@ -23,6 +23,11 @@ Ascension is built for Our Little Colony for now; support for Genesis and Exodus
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3237084161]Justice For Flagstone[/url]: jade flagstone unlocks with stonecutting, along with the other flagstones.
 [/list]
 
+[h2]Colony management[/h2]
+[list]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3310027356]Colony Manager Redux[/url]: its research sits in its eras, from the managing spot in the neolithic to the AI manager in the spacer era, and basic managing software needs electricity.
+[/list]
+
 [h2]Factions[/h2]
 [list]
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3444347874]Vanilla Factions Expanded - Medieval 2[/url]: its research sits in the medieval era, and its draughts are split across herbal, foraged and fungal draughts.

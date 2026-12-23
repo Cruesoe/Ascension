@@ -1173,6 +1173,58 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="AdvancedManagingSoftware"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="AdvancedManagingSoftware"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="AdvancedManagingSoftware"]/researchViewX</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="AdvancedManagingSoftware"]/researchViewX</xpath>
+            <value>
+              <researchViewX>32</researchViewX>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="AdvancedManagingSoftware"]</xpath>
+            <value>
+              <researchViewX>32</researchViewX>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="AdvancedManagingSoftware"]/researchViewY</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="AdvancedManagingSoftware"]/researchViewY</xpath>
+            <value>
+              <researchViewY>4.9</researchViewY>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="AdvancedManagingSoftware"]</xpath>
+            <value>
+              <researchViewY>4.9</researchViewY>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="AdvancedManagingSoftware"]/tab</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="AdvancedManagingSoftware"]/tab</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="AdvancedManagingSoftware"]</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
     <xpath>/Defs[ResearchProjectDef[defName="AdvancedMechtech"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="AdvancedMechtech"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
@@ -2724,6 +2776,110 @@
           </match>
           <nomatch Class="PatchOperationAdd">
             <xpath>/Defs/ResearchProjectDef[defName="Brewing"]</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="CMR_ManagingDesk"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="CMR_ManagingDesk"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="CMR_ManagingDesk"]/researchViewX</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="CMR_ManagingDesk"]/researchViewX</xpath>
+            <value>
+              <researchViewX>11</researchViewX>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="CMR_ManagingDesk"]</xpath>
+            <value>
+              <researchViewX>11</researchViewX>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="CMR_ManagingDesk"]/researchViewY</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="CMR_ManagingDesk"]/researchViewY</xpath>
+            <value>
+              <researchViewY>2.8</researchViewY>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="CMR_ManagingDesk"]</xpath>
+            <value>
+              <researchViewY>2.8</researchViewY>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="CMR_ManagingDesk"]/tab</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="CMR_ManagingDesk"]/tab</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="CMR_ManagingDesk"]</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="CMR_ManagingSpot"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="CMR_ManagingSpot"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="CMR_ManagingSpot"]/researchViewX</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="CMR_ManagingSpot"]/researchViewX</xpath>
+            <value>
+              <researchViewX>0</researchViewX>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="CMR_ManagingSpot"]</xpath>
+            <value>
+              <researchViewX>0</researchViewX>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="CMR_ManagingSpot"]/researchViewY</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="CMR_ManagingSpot"]/researchViewY</xpath>
+            <value>
+              <researchViewY>1.4</researchViewY>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="CMR_ManagingSpot"]</xpath>
+            <value>
+              <researchViewY>1.4</researchViewY>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="CMR_ManagingSpot"]/tab</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="CMR_ManagingSpot"]/tab</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="CMR_ManagingSpot"]</xpath>
             <value>
               <tab>Main</tab>
             </value>
@@ -8089,6 +8245,58 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="ManagingSoftware"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="ManagingSoftware"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="ManagingSoftware"]/researchViewX</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="ManagingSoftware"]/researchViewX</xpath>
+            <value>
+              <researchViewX>24</researchViewX>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="ManagingSoftware"]</xpath>
+            <value>
+              <researchViewX>24</researchViewX>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="ManagingSoftware"]/researchViewY</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="ManagingSoftware"]/researchViewY</xpath>
+            <value>
+              <researchViewY>4.9</researchViewY>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="ManagingSoftware"]</xpath>
+            <value>
+              <researchViewY>4.9</researchViewY>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="ManagingSoftware"]/tab</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="ManagingSoftware"]/tab</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="ManagingSoftware"]</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
     <xpath>/Defs[ResearchProjectDef[defName="MedicineProduction"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="MedicineProduction"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
@@ -9016,6 +9224,58 @@
           </match>
           <nomatch Class="PatchOperationAdd">
             <xpath>/Defs/ResearchProjectDef[defName="PlateArmor"]</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="PowerManagement"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="PowerManagement"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="PowerManagement"]/researchViewX</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="PowerManagement"]/researchViewX</xpath>
+            <value>
+              <researchViewX>25</researchViewX>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="PowerManagement"]</xpath>
+            <value>
+              <researchViewX>25</researchViewX>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="PowerManagement"]/researchViewY</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="PowerManagement"]/researchViewY</xpath>
+            <value>
+              <researchViewY>4.9</researchViewY>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="PowerManagement"]</xpath>
+            <value>
+              <researchViewY>4.9</researchViewY>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="PowerManagement"]/tab</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="PowerManagement"]/tab</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="PowerManagement"]</xpath>
             <value>
               <tab>Main</tab>
             </value>
@@ -12780,6 +13040,51 @@
             <value>
               <hiddenPrerequisites Inherit="False">
                 <li>Smithing</li>
+              </hiddenPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="CMR_ManagingDesk"] and ResearchProjectDef[defName="Electricity"] and ResearchProjectDef[defName="ManagingSoftware"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="ManagingSoftware"]/prerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="ManagingSoftware"]/prerequisites</xpath>
+            <value>
+              <prerequisites Inherit="False">
+                <li>Electricity</li>
+              </prerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="ManagingSoftware"]</xpath>
+            <value>
+              <prerequisites Inherit="False">
+                <li>Electricity</li>
+              </prerequisites>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="ManagingSoftware"]/hiddenPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="ManagingSoftware"]/hiddenPrerequisites</xpath>
+            <value>
+              <hiddenPrerequisites Inherit="False">
+                <li>CMR_ManagingDesk</li>
+              </hiddenPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="ManagingSoftware"]</xpath>
+            <value>
+              <hiddenPrerequisites Inherit="False">
+                <li>CMR_ManagingDesk</li>
               </hiddenPrerequisites>
             </value>
           </nomatch>
