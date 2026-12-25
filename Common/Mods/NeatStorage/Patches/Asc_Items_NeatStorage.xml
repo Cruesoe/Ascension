@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="ReelMedievalStorage"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[@Name="sbzArtShelfBase" or @Name="sbzCrateBase" or @Name="sbzDisplayShelfBase" or defName="sbz_WeaponRack"]/researchPrerequisites/li[text()="ComplexFurniture"]</xpath>
+      <value>
+        <li>ReelMedievalStorage</li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[@Name="sbzArtShelfBase" or @Name="sbzCrateBase" or @Name="sbzDisplayShelfBase" or defName="sbz_WeaponRack"]/researchPrerequisites/li[text()="ComplexFurniture"]</xpath>
+      <value>
+        <li>Asc_MedievalStorage</li>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="ReelMedievalStorage"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="sbz_MeatHook" or defName="sbz_TextileRack"]/researchPrerequisites/li[text()="Smithing"]</xpath>
+      <value>
+        <li>ReelMedievalStorage</li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="sbz_MeatHook" or defName="sbz_TextileRack"]/researchPrerequisites/li[text()="Smithing"]</xpath>
+      <value>
+        <li>Asc_MedievalStorage</li>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="ReelIndustrialStorage"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[@Name="sbzWeaponRackBase" or defName="sbz_Safe" or defName="sbz_Drum"]/researchPrerequisites/li[text()="Machining"]</xpath>
+      <value>
+        <li>ReelIndustrialStorage</li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[@Name="sbzWeaponRackBase" or defName="sbz_Safe" or defName="sbz_Drum"]/researchPrerequisites/li[text()="Machining"]</xpath>
+      <value>
+        <li>Asc_IndustrialStorage</li>
+      </value>
+    </nomatch>
+  </Operation>
+
+</Patch>

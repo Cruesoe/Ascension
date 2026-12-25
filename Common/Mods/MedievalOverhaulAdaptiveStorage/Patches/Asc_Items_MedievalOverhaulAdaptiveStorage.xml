@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="DankPyon_RusticEmptyShelf1x1Storage" or defName="DankPyon_RusticEmptyShelf1x2Storage" or defName="DankPyon_SackEmpty" or defName="DankPyon_SmallShelf"]</xpath>
+    <value>
+      <researchPrerequisites Inherit="False">
+        <li>Asc_BasicStorage</li>
+      </researchPrerequisites>
+    </value>
+  </Operation>
+
+</Patch>

@@ -13,8 +13,12 @@ Ascension is new and still a work in progress. Limited mod support at present. F
 [*]A mastery's card shows how much of its era is finished, and its tooltip lists what's left.
 [*]Some quests wait for the right era: ancient complexes, monuments, guests and Odyssey's sites don't arrive before your colony is ready for them.
 [*]A scenario that starts above the first era asks whether the research of earlier eras comes finished or stays open.
-[*]Storage has research of its own: neolithic, medieval, industrial and spacer storage, and fridges.
+[*]Neat Storage's shelves, crates and racks get medieval and industrial storage research, or use Reel's Expanded Storage's own storage research when that is loaded too. Neat Storage Fridge's fridges get a fridges project.
+[*]Medieval Overhaul's research joins the rest era by era, with its storage split between basic and rustic storage. With Medieval Overhaul: Adaptive Storage as well, the storage buildings it replaces are left out of the build menu.
 [/list]
+
+[h2]Partner mod[/h2]
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3710900933]Research: Organized[/url] is Ascension's partner mod. It sorts the layout of the research tree, so everything Ascension adds is neatly arranged. It isn't required, but it's the best way to play Ascension.
 
 [h2]Settings[/h2]
 [list]
