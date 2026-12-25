@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_IndustrialGenerators"]/tab</xpath>
+    <value>
+      <tab>Main</tab>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_IndustrialGenerators"]/researchViewX</xpath>
+    <value>
+      <researchViewX>19</researchViewX>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_IndustrialGenerators"]/researchViewY</xpath>
+    <value>
+      <researchViewY>2.1</researchViewY>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_TidalPower"]/tab</xpath>
+    <value>
+      <tab>Main</tab>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_TidalPower"]/researchViewX</xpath>
+    <value>
+      <researchViewX>21</researchViewX>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_TidalPower"]/researchViewY</xpath>
+    <value>
+      <researchViewY>2.1</researchViewY>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_AdvancedBatteries"]/tab</xpath>
+    <value>
+      <tab>Main</tab>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_AdvancedBatteries"]/researchViewX</xpath>
+    <value>
+      <researchViewX>32</researchViewX>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_AdvancedBatteries"]/researchViewY</xpath>
+    <value>
+      <researchViewY>0</researchViewY>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_AdvancedBatteries"]/prerequisites</xpath>
+    <value>
+      <prerequisites>
+        <li>Asc_IndustrialMastery</li>
+      </prerequisites>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_AdvancedBatteries"]</xpath>
+    <value>
+      <hiddenPrerequisites>
+        <li>Batteries</li>
+      </hiddenPrerequisites>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_NuclearPower"]/tab</xpath>
+    <value>
+      <tab>Main</tab>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_NuclearPower"]/researchViewX</xpath>
+    <value>
+      <researchViewX>33</researchViewX>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_NuclearPower"]/researchViewY</xpath>
+    <value>
+      <researchViewY>2.8</researchViewY>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_NuclearPower"]/prerequisites</xpath>
+    <value>
+      <prerequisites>
+        <li>Asc_IndustrialMastery</li>
+      </prerequisites>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_NuclearPower"]</xpath>
+    <value>
+      <hiddenPrerequisites>
+        <li>MicroelectronicsBasics</li>
+      </hiddenPrerequisites>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_AdvancedPowerSources"]/tab</xpath>
+    <value>
+      <tab>Main</tab>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_AdvancedPowerSources"]/researchViewX</xpath>
+    <value>
+      <researchViewX>33</researchViewX>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_AdvancedPowerSources"]/researchViewY</xpath>
+    <value>
+      <researchViewY>3.5</researchViewY>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_AdvancedPowerSources"]/prerequisites</xpath>
+    <value>
+      <prerequisites>
+        <li>Asc_IndustrialMastery</li>
+      </prerequisites>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_AdvancedPowerSources"]</xpath>
+    <value>
+      <hiddenPrerequisites>
+        <li>MicroelectronicsBasics</li>
+      </hiddenPrerequisites>
+    </value>
+  </Operation>
+
+</Patch>
