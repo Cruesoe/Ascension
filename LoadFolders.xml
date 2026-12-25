@@ -13,6 +13,7 @@
     <!-- <li IfModActive="sarg.alphacrafts">Common/Mods/AlphaCrafts</li> -->
     <!-- <li IfModActive="shunter.bettertradersguild">Common/Mods/BetterTradersGuild</li> -->
     <li IfModActive="Ludeon.RimWorld.Biotech">Common/Mods/Biotech</li>
+    <li IfModActive="ilyvion.colonymanagerredux">Common/Mods/ColonyManagerRedux</li>
     <li IfModActive="Ludeon.RimWorld.Ideology">Common/Mods/Ideology</li>
     <li IfModActive="sbz.neatstorage">Common/Mods/NeatStorage</li>
     <li IfModActive="sbz.neatstorage" IfModNotActive="reel.expanded.storage">Common/Mods/NeatStorageWithoutReelsExpandedStorage</li>

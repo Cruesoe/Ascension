@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- has an icon only with Vanilla Textures Expanded -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/MainButtonDef[defName="ColonyManagerRedux_Manager"]/iconPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/MainButtonDef[defName="ColonyManagerRedux_Manager"]/iconPath</xpath>
+      <value>
+        <iconPath>Ascension/ColonyManager/MainBar</iconPath>
+      </value>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="CMR_ManagingSpot"]/graphicData/texPath</xpath>
+    <value>
+      <texPath>Ascension/ColonyManager/ManagingSpot</texPath>
+    </value>
+  </Operation>
+
+</Patch>
