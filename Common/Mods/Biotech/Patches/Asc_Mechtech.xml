@@ -76,6 +76,7 @@
       <value>
         <hiddenPrerequisites Inherit="False">
           <li>MicroelectronicsBasics</li>
+          <li MayRequire="vanillaquestsexpanded.dronefactory">VQE_Dronetech</li>
         </hiddenPrerequisites>
       </value>
     </match>
@@ -84,7 +85,60 @@
       <value>
         <hiddenPrerequisites Inherit="False">
           <li>MicroelectronicsBasics</li>
+          <li MayRequire="vanillaquestsexpanded.dronefactory">VQE_Dronetech</li>
         </hiddenPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]/requiresMechanitor</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]/requiresMechanitor</xpath>
+      <value>
+        <requiresMechanitor>false</requiresMechanitor>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]</xpath>
+      <value>
+        <requiresMechanitor>false</requiresMechanitor>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]/requiredResearchBuilding</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]/requiredResearchBuilding</xpath>
+      <value>
+        <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]</xpath>
+      <value>
+        <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]/requiredResearchFacilities</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]/requiredResearchFacilities</xpath>
+      <value>
+        <requiredResearchFacilities Inherit="False">
+          <li>MultiAnalyzer</li>
+        </requiredResearchFacilities>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]</xpath>
+      <value>
+        <requiredResearchFacilities Inherit="False">
+          <li>MultiAnalyzer</li>
+        </requiredResearchFacilities>
       </value>
     </nomatch>
   </Operation>
@@ -153,6 +207,58 @@
         <prerequisites Inherit="False">
           <li>BasicMechtech</li>
         </prerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="StandardMechtech"]/requiresMechanitor</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ResearchProjectDef[defName="StandardMechtech"]/requiresMechanitor</xpath>
+      <value>
+        <requiresMechanitor>false</requiresMechanitor>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="StandardMechtech"]</xpath>
+      <value>
+        <requiresMechanitor>false</requiresMechanitor>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="StandardMechtech"]/requiredResearchBuilding</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ResearchProjectDef[defName="StandardMechtech"]/requiredResearchBuilding</xpath>
+      <value>
+        <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="StandardMechtech"]</xpath>
+      <value>
+        <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="StandardMechtech"]/requiredResearchFacilities</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ResearchProjectDef[defName="StandardMechtech"]/requiredResearchFacilities</xpath>
+      <value>
+        <requiredResearchFacilities Inherit="False">
+          <li>MultiAnalyzer</li>
+        </requiredResearchFacilities>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="StandardMechtech"]</xpath>
+      <value>
+        <requiredResearchFacilities Inherit="False">
+          <li>MultiAnalyzer</li>
+        </requiredResearchFacilities>
       </value>
     </nomatch>
   </Operation>
@@ -241,6 +347,38 @@
         <hiddenPrerequisites Inherit="False">
           <li>MultiAnalyzer</li>
         </hiddenPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="HighMechtech"]/requiresMechanitor</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ResearchProjectDef[defName="HighMechtech"]/requiresMechanitor</xpath>
+      <value>
+        <requiresMechanitor>false</requiresMechanitor>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="HighMechtech"]</xpath>
+      <value>
+        <requiresMechanitor>false</requiresMechanitor>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="UltraMechtech"]/requiresMechanitor</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ResearchProjectDef[defName="UltraMechtech"]/requiresMechanitor</xpath>
+      <value>
+        <requiresMechanitor>false</requiresMechanitor>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="UltraMechtech"]</xpath>
+      <value>
+        <requiresMechanitor>false</requiresMechanitor>
       </value>
     </nomatch>
   </Operation>

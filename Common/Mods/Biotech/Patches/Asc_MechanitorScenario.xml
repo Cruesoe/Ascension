@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- starts in the spacer era, where its mechtech research is -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ScenarioDef[defName="Mechanitor"]/scenario/playerFaction</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ScenarioDef[defName="Mechanitor"]/scenario/playerFaction/factionDef</xpath>
+      <value>
+        <factionDef>Asc_SpacerArrivals</factionDef>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ScenarioDef[defName="Mechanitor"]/scenario</xpath>
+      <value>
+        <playerFaction>
+          <factionDef>Asc_SpacerArrivals</factionDef>
+        </playerFaction>
+      </value>
+    </nomatch>
+  </Operation>
+
+</Patch>

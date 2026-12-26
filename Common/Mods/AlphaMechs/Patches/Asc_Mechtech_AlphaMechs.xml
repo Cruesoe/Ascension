@@ -9,4 +9,11 @@
     </value>
   </Operation>
 
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[@Name="AM_MechtechBase"]/requiresMechanitor</xpath>
+    <value>
+      <requiresMechanitor>false</requiresMechanitor>
+    </value>
+  </Operation>
+
 </Patch>
