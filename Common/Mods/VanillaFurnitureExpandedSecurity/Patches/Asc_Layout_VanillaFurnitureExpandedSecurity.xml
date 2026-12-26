@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ResearchProjectDef[defName="VFES_SiegeEquipment"]</xpath>
+    <value>
+      <tab>Main</tab>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFES_SiegeEquipment"]/researchViewX</xpath>
+    <value>
+      <researchViewX>7</researchViewX>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFES_SiegeEquipment"]/researchViewY</xpath>
+    <value>
+      <researchViewY>6.3</researchViewY>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VWE_TrenchWarfare"]/tab</xpath>
+    <value>
+      <tab>Main</tab>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VWE_TrenchWarfare"]/researchViewX</xpath>
+    <value>
+      <researchViewX>19</researchViewX>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VWE_TrenchWarfare"]/researchViewY</xpath>
+    <value>
+      <researchViewY>3.5</researchViewY>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ResearchProjectDef[defName="VFES_ConcealedDefenses"]</xpath>
+    <value>
+      <tab>Main</tab>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFES_ConcealedDefenses"]/researchViewX</xpath>
+    <value>
+      <researchViewX>23</researchViewX>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFES_ConcealedDefenses"]/researchViewY</xpath>
+    <value>
+      <researchViewY>4.9</researchViewY>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ResearchProjectDef[defName="VFES_EMPCannon"]</xpath>
+    <value>
+      <tab>Main</tab>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFES_EMPCannon"]/researchViewX</xpath>
+    <value>
+      <researchViewX>34</researchViewX>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFES_EMPCannon"]/researchViewY</xpath>
+    <value>
+      <researchViewY>4.2</researchViewY>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFES_EMPCannon"]/prerequisites</xpath>
+    <value>
+      <prerequisites>
+        <li>ChargedShot</li>
+      </prerequisites>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ResearchProjectDef[defName="VFES_EMPCannon"]</xpath>
+    <value>
+      <hiddenPrerequisites>
+        <li>HeavyTurrets</li>
+      </hiddenPrerequisites>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ResearchProjectDef[defName="VFES_Railgun"]</xpath>
+    <value>
+      <tab>Main</tab>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFES_Railgun"]/researchViewX</xpath>
+    <value>
+      <researchViewX>34</researchViewX>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFES_Railgun"]/researchViewY</xpath>
+    <value>
+      <researchViewY>4.9</researchViewY>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFES_Railgun"]/prerequisites</xpath>
+    <value>
+      <prerequisites>
+        <li>ChargedShot</li>
+      </prerequisites>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ResearchProjectDef[defName="VFES_Railgun"]</xpath>
+    <value>
+      <hiddenPrerequisites>
+        <li>SniperTurret</li>
+      </hiddenPrerequisites>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ResearchProjectDef[defName="VFES_RepulsorTechnology"]</xpath>
+    <value>
+      <tab>Main</tab>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFES_RepulsorTechnology"]/researchViewX</xpath>
+    <value>
+      <researchViewX>37</researchViewX>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFES_RepulsorTechnology"]/researchViewY</xpath>
+    <value>
+      <researchViewY>0</researchViewY>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFES_RepulsorTechnology"]/prerequisites</xpath>
+    <value>
+      <prerequisites>
+        <li>Asc_SpacerMastery</li>
+      </prerequisites>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ResearchProjectDef[defName="VFES_RepulsorTechnology"]</xpath>
+    <value>
+      <hiddenPrerequisites>
+        <li>AdvancedFabrication</li>
+        <li>ShieldBelt</li>
+      </hiddenPrerequisites>
+    </value>
+  </Operation>
+
+</Patch>

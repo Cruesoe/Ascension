@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_Manufacturing"]/tab</xpath>
+    <value>
+      <tab>Main</tab>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_Manufacturing"]/researchViewX</xpath>
+    <value>
+      <researchViewX>28</researchViewX>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_Manufacturing"]/researchViewY</xpath>
+    <value>
+      <researchViewY>2.8</researchViewY>
+    </value>
+  </Operation>
+
+</Patch>
