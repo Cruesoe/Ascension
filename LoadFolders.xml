@@ -8,11 +8,12 @@
     <li IfModActiveAll="DankPyon.Medieval.Overhaul,EEG.MOxASF">Common/Mods/MedievalOverhaulAdaptiveStorage</li>
     <li IfModActive="DankPyon.Medieval.Overhaul">Common/Mods/MedievalOverhaul</li>
     <li IfModActive="DankPyon.Medieval.Overhaul">Common/Mods/MedievalOverhaulStorage</li>
+    <li IfModActive="Ludeon.RimWorld.Biotech">Common/Mods/Biotech</li>
     <li>Common</li>
     <!-- <li IfModActive="sarg.alphabooks">Common/Mods/AlphaBooks</li> -->
     <!-- <li IfModActive="sarg.alphacrafts">Common/Mods/AlphaCrafts</li> -->
+    <li IfModActiveAll="sarg.alphamechs,Ludeon.RimWorld.Biotech">Common/Mods/AlphaMechs</li>
     <!-- <li IfModActive="shunter.bettertradersguild">Common/Mods/BetterTradersGuild</li> -->
-    <li IfModActive="Ludeon.RimWorld.Biotech">Common/Mods/Biotech</li>
     <li IfModActive="ilyvion.colonymanagerredux">Common/Mods/ColonyManagerRedux</li>
     <li IfModActive="Ludeon.RimWorld.Ideology">Common/Mods/Ideology</li>
     <li IfModActive="sbz.neatstorage">Common/Mods/NeatStorage</li>

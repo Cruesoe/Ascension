@@ -1,0 +1,386 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]/techLevel</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]/techLevel</xpath>
+      <value>
+        <techLevel>Spacer</techLevel>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]</xpath>
+      <value>
+        <techLevel>Spacer</techLevel>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]/researchViewX</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]/researchViewX</xpath>
+      <value>
+        <researchViewX>31</researchViewX>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]</xpath>
+      <value>
+        <researchViewX>31</researchViewX>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]/researchViewY</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]/researchViewY</xpath>
+      <value>
+        <researchViewY>6.3</researchViewY>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]</xpath>
+      <value>
+        <researchViewY>6.3</researchViewY>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]/prerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]/prerequisites</xpath>
+      <value>
+        <prerequisites Inherit="False">
+          <li>Asc_IndustrialMastery</li>
+        </prerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]</xpath>
+      <value>
+        <prerequisites Inherit="False">
+          <li>Asc_IndustrialMastery</li>
+        </prerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]/hiddenPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]/hiddenPrerequisites</xpath>
+      <value>
+        <hiddenPrerequisites Inherit="False">
+          <li>MicroelectronicsBasics</li>
+          <li MayRequire="vanillaquestsexpanded.dronefactory">VQE_Dronetech</li>
+        </hiddenPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]</xpath>
+      <value>
+        <hiddenPrerequisites Inherit="False">
+          <li>MicroelectronicsBasics</li>
+          <li MayRequire="vanillaquestsexpanded.dronefactory">VQE_Dronetech</li>
+        </hiddenPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]/requiresMechanitor</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]/requiresMechanitor</xpath>
+      <value>
+        <requiresMechanitor>false</requiresMechanitor>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]</xpath>
+      <value>
+        <requiresMechanitor>false</requiresMechanitor>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]/requiredResearchBuilding</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]/requiredResearchBuilding</xpath>
+      <value>
+        <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]</xpath>
+      <value>
+        <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]/requiredResearchFacilities</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]/requiredResearchFacilities</xpath>
+      <value>
+        <requiredResearchFacilities Inherit="False">
+          <li>MultiAnalyzer</li>
+        </requiredResearchFacilities>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]</xpath>
+      <value>
+        <requiredResearchFacilities Inherit="False">
+          <li>MultiAnalyzer</li>
+        </requiredResearchFacilities>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="StandardMechtech"]/techLevel</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ResearchProjectDef[defName="StandardMechtech"]/techLevel</xpath>
+      <value>
+        <techLevel>Spacer</techLevel>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="StandardMechtech"]</xpath>
+      <value>
+        <techLevel>Spacer</techLevel>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="StandardMechtech"]/researchViewX</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ResearchProjectDef[defName="StandardMechtech"]/researchViewX</xpath>
+      <value>
+        <researchViewX>32</researchViewX>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="StandardMechtech"]</xpath>
+      <value>
+        <researchViewX>32</researchViewX>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="StandardMechtech"]/researchViewY</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ResearchProjectDef[defName="StandardMechtech"]/researchViewY</xpath>
+      <value>
+        <researchViewY>6.3</researchViewY>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="StandardMechtech"]</xpath>
+      <value>
+        <researchViewY>6.3</researchViewY>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="StandardMechtech"]/prerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ResearchProjectDef[defName="StandardMechtech"]/prerequisites</xpath>
+      <value>
+        <prerequisites Inherit="False">
+          <li>BasicMechtech</li>
+        </prerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="StandardMechtech"]</xpath>
+      <value>
+        <prerequisites Inherit="False">
+          <li>BasicMechtech</li>
+        </prerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="StandardMechtech"]/requiresMechanitor</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ResearchProjectDef[defName="StandardMechtech"]/requiresMechanitor</xpath>
+      <value>
+        <requiresMechanitor>false</requiresMechanitor>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="StandardMechtech"]</xpath>
+      <value>
+        <requiresMechanitor>false</requiresMechanitor>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="StandardMechtech"]/requiredResearchBuilding</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ResearchProjectDef[defName="StandardMechtech"]/requiredResearchBuilding</xpath>
+      <value>
+        <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="StandardMechtech"]</xpath>
+      <value>
+        <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="StandardMechtech"]/requiredResearchFacilities</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ResearchProjectDef[defName="StandardMechtech"]/requiredResearchFacilities</xpath>
+      <value>
+        <requiredResearchFacilities Inherit="False">
+          <li>MultiAnalyzer</li>
+        </requiredResearchFacilities>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="StandardMechtech"]</xpath>
+      <value>
+        <requiredResearchFacilities Inherit="False">
+          <li>MultiAnalyzer</li>
+        </requiredResearchFacilities>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="HighMechtech"]/techLevel</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ResearchProjectDef[defName="HighMechtech"]/techLevel</xpath>
+      <value>
+        <techLevel>Spacer</techLevel>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="HighMechtech"]</xpath>
+      <value>
+        <techLevel>Spacer</techLevel>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="HighMechtech"]/researchViewX</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ResearchProjectDef[defName="HighMechtech"]/researchViewX</xpath>
+      <value>
+        <researchViewX>33</researchViewX>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="HighMechtech"]</xpath>
+      <value>
+        <researchViewX>33</researchViewX>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="HighMechtech"]/researchViewY</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ResearchProjectDef[defName="HighMechtech"]/researchViewY</xpath>
+      <value>
+        <researchViewY>6.3</researchViewY>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="HighMechtech"]</xpath>
+      <value>
+        <researchViewY>6.3</researchViewY>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="HighMechtech"]/prerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ResearchProjectDef[defName="HighMechtech"]/prerequisites</xpath>
+      <value>
+        <prerequisites Inherit="False">
+          <li>StandardMechtech</li>
+        </prerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="HighMechtech"]</xpath>
+      <value>
+        <prerequisites Inherit="False">
+          <li>StandardMechtech</li>
+        </prerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="HighMechtech"]/hiddenPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ResearchProjectDef[defName="HighMechtech"]/hiddenPrerequisites</xpath>
+      <value>
+        <hiddenPrerequisites Inherit="False">
+          <li>MultiAnalyzer</li>
+        </hiddenPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="HighMechtech"]</xpath>
+      <value>
+        <hiddenPrerequisites Inherit="False">
+          <li>MultiAnalyzer</li>
+        </hiddenPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="HighMechtech"]/requiresMechanitor</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ResearchProjectDef[defName="HighMechtech"]/requiresMechanitor</xpath>
+      <value>
+        <requiresMechanitor>false</requiresMechanitor>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="HighMechtech"]</xpath>
+      <value>
+        <requiresMechanitor>false</requiresMechanitor>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="UltraMechtech"]/requiresMechanitor</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ResearchProjectDef[defName="UltraMechtech"]/requiresMechanitor</xpath>
+      <value>
+        <requiresMechanitor>false</requiresMechanitor>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="UltraMechtech"]</xpath>
+      <value>
+        <requiresMechanitor>false</requiresMechanitor>
+      </value>
+    </nomatch>
+  </Operation>
+
+</Patch>
