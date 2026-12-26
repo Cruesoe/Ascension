@@ -1,7 +1,94 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
 
-  <!-- both need a chip from a mech boss, which industrial mastery would otherwise wait for -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]/techLevel</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]/techLevel</xpath>
+      <value>
+        <techLevel>Spacer</techLevel>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]</xpath>
+      <value>
+        <techLevel>Spacer</techLevel>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]/researchViewX</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]/researchViewX</xpath>
+      <value>
+        <researchViewX>31</researchViewX>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]</xpath>
+      <value>
+        <researchViewX>31</researchViewX>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]/researchViewY</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]/researchViewY</xpath>
+      <value>
+        <researchViewY>6.3</researchViewY>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]</xpath>
+      <value>
+        <researchViewY>6.3</researchViewY>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]/prerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]/prerequisites</xpath>
+      <value>
+        <prerequisites Inherit="False">
+          <li>Asc_IndustrialMastery</li>
+        </prerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]</xpath>
+      <value>
+        <prerequisites Inherit="False">
+          <li>Asc_IndustrialMastery</li>
+        </prerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]/hiddenPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]/hiddenPrerequisites</xpath>
+      <value>
+        <hiddenPrerequisites Inherit="False">
+          <li>MicroelectronicsBasics</li>
+        </hiddenPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]</xpath>
+      <value>
+        <hiddenPrerequisites Inherit="False">
+          <li>MicroelectronicsBasics</li>
+        </hiddenPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ResearchProjectDef[defName="StandardMechtech"]/techLevel</xpath>
     <match Class="PatchOperationReplace">
@@ -23,13 +110,13 @@
     <match Class="PatchOperationReplace">
       <xpath>Defs/ResearchProjectDef[defName="StandardMechtech"]/researchViewX</xpath>
       <value>
-        <researchViewX>34</researchViewX>
+        <researchViewX>32</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>Defs/ResearchProjectDef[defName="StandardMechtech"]</xpath>
       <value>
-        <researchViewX>34</researchViewX>
+        <researchViewX>32</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -39,13 +126,13 @@
     <match Class="PatchOperationReplace">
       <xpath>Defs/ResearchProjectDef[defName="StandardMechtech"]/researchViewY</xpath>
       <value>
-        <researchViewY>5.6</researchViewY>
+        <researchViewY>6.3</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>Defs/ResearchProjectDef[defName="StandardMechtech"]</xpath>
       <value>
-        <researchViewY>5.6</researchViewY>
+        <researchViewY>6.3</researchViewY>
       </value>
     </nomatch>
   </Operation>
@@ -56,7 +143,7 @@
       <xpath>Defs/ResearchProjectDef[defName="StandardMechtech"]/prerequisites</xpath>
       <value>
         <prerequisites Inherit="False">
-          <li>Asc_IndustrialMastery</li>
+          <li>BasicMechtech</li>
         </prerequisites>
       </value>
     </match>
@@ -64,28 +151,8 @@
       <xpath>Defs/ResearchProjectDef[defName="StandardMechtech"]</xpath>
       <value>
         <prerequisites Inherit="False">
-          <li>Asc_IndustrialMastery</li>
+          <li>BasicMechtech</li>
         </prerequisites>
-      </value>
-    </nomatch>
-  </Operation>
-
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs/ResearchProjectDef[defName="StandardMechtech"]/hiddenPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>Defs/ResearchProjectDef[defName="StandardMechtech"]/hiddenPrerequisites</xpath>
-      <value>
-        <hiddenPrerequisites Inherit="False">
-          <li>BasicMechtech</li>
-        </hiddenPrerequisites>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>Defs/ResearchProjectDef[defName="StandardMechtech"]</xpath>
-      <value>
-        <hiddenPrerequisites Inherit="False">
-          <li>BasicMechtech</li>
-        </hiddenPrerequisites>
       </value>
     </nomatch>
   </Operation>
@@ -111,13 +178,13 @@
     <match Class="PatchOperationReplace">
       <xpath>Defs/ResearchProjectDef[defName="HighMechtech"]/researchViewX</xpath>
       <value>
-        <researchViewX>35</researchViewX>
+        <researchViewX>33</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>Defs/ResearchProjectDef[defName="HighMechtech"]</xpath>
       <value>
-        <researchViewX>35</researchViewX>
+        <researchViewX>33</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -127,13 +194,13 @@
     <match Class="PatchOperationReplace">
       <xpath>Defs/ResearchProjectDef[defName="HighMechtech"]/researchViewY</xpath>
       <value>
-        <researchViewY>5.6</researchViewY>
+        <researchViewY>6.3</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>Defs/ResearchProjectDef[defName="HighMechtech"]</xpath>
       <value>
-        <researchViewY>5.6</researchViewY>
+        <researchViewY>6.3</researchViewY>
       </value>
     </nomatch>
   </Operation>

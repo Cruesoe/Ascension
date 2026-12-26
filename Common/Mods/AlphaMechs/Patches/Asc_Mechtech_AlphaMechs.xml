@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
 
-  <!-- these need standard and high mechtech, which are spacer research; the era they inherit is industrial -->
+  <!-- these need basic, standard and high mechtech, which are spacer research; the era they inherit is industrial -->
   <Operation Class="PatchOperationAdd">
-    <xpath>Defs/ResearchProjectDef[defName="AM_StandardMechtech" or defName="AM_HeavyMechtech"]</xpath>
+    <xpath>Defs/ResearchProjectDef[defName="AM_WorkerStandardMechtech" or defName="AM_StandardMechtech" or defName="AM_HeavyMechtech"]</xpath>
     <value>
       <techLevel>Spacer</techLevel>
     </value>
