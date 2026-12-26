@@ -37,7 +37,19 @@ public static class Inflation
         }
     }
 
-    public static List<ResearchProjectDef> Save() => new List<ResearchProjectDef>(Finished);
+    // Leaves out research another mod has opened again since, so loading doesn't finish it.
+    public static List<ResearchProjectDef> Save()
+    {
+        var list = new List<ResearchProjectDef>();
+        foreach (ResearchProjectDef project in Finished)
+        {
+            if (project.IsFinished)
+                list.Add(project);
+        }
+        return list;
+    }
+
+    public static IEnumerable<ResearchProjectDef> FinishedProjects => Finished;
 
     // For saves made before the list was kept, and research other code finished by setting progress.
     public static void AddReached()
