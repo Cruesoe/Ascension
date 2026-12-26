@@ -58,6 +58,22 @@ public static class StartResearch
         }
     }
 
+    // A save keeps the points research had when it finished, so research that costs more since would open again.
+    public static void KeepFinished(ResearchManager manager)
+    {
+        Dictionary<ResearchProjectDef, float> progress = Progress(manager);
+        bool raised = false;
+        foreach (ResearchProjectDef project in Inflation.Inflation.FinishedProjects)
+        {
+            if (progress.TryGetValue(project, out float points) && points >= project.baseCost)
+                continue;
+            progress[project] = project.baseCost;
+            raised = true;
+        }
+        if (raised)
+            manager.ReapplyAllMods();
+    }
+
     private static void Finish(Dictionary<ResearchProjectDef, float> progress, ResearchProjectDef project)
     {
         Inflation.Inflation.Add(project);

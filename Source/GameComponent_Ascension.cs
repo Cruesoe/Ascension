@@ -70,6 +70,7 @@ public class GameComponent_Ascension : GameComponent
             Inflation.Inflation.AddReached();
             inflationTracked = true;
         }
+        StartResearch.KeepFinished(Find.ResearchManager);
         EraLock.Invalidate();
     }
 
