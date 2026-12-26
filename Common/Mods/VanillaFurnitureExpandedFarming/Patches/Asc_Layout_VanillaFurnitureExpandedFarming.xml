@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_Res_FarmingTechniques"]/tab</xpath>
+    <value>
+      <tab>Main</tab>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_Res_FarmingTechniques"]/researchViewX</xpath>
+    <value>
+      <researchViewX>4</researchViewX>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_Res_FarmingTechniques"]/researchViewY</xpath>
+    <value>
+      <researchViewY>6.3</researchViewY>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_Res_Sprinkler"]/tab</xpath>
+    <value>
+      <tab>Main</tab>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_Res_Sprinkler"]/researchViewX</xpath>
+    <value>
+      <researchViewX>18</researchViewX>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_Res_Sprinkler"]/researchViewY</xpath>
+    <value>
+      <researchViewY>5.6</researchViewY>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_Res_AdvancedHydroponics"]/tab</xpath>
+    <value>
+      <tab>Main</tab>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_Res_AdvancedHydroponics"]/researchViewX</xpath>
+    <value>
+      <researchViewX>33</researchViewX>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_Res_AdvancedHydroponics"]/researchViewY</xpath>
+    <value>
+      <researchViewY>0</researchViewY>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_Res_AdvancedHydroponics"]/prerequisites</xpath>
+    <value>
+      <prerequisites>
+        <li>Asc_IndustrialMastery</li>
+      </prerequisites>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_Res_AdvancedHydroponics"]</xpath>
+    <value>
+      <hiddenPrerequisites>
+        <li>MultiAnalyzer</li>
+        <li>Hydroponics</li>
+      </hiddenPrerequisites>
+    </value>
+  </Operation>
+
+</Patch>

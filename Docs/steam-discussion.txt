@@ -13,6 +13,15 @@ The base game and all five DLCs, plus:
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3237638097]Reel's Expanded Storage[/url]
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3444347874]Vanilla Factions Expanded - Medieval 2[/url]
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=1718190143]Vanilla Furniture Expanded[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=2608762624]Vanilla Furniture Expanded - Architect[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=1968134023]Vanilla Furniture Expanded - Art[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=1957158779]Vanilla Furniture Expanded - Farming[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=1718191613]Vanilla Furniture Expanded - Medical Module[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=2062943477]Vanilla Furniture Expanded - Power[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=1880253632]Vanilla Furniture Expanded - Production[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=2102143149]Vanilla Furniture Expanded - Props and Decor[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=1845154007]Vanilla Furniture Expanded - Security[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=2028381079]Vanilla Furniture Expanded - Spacer Module[/url]
 [/list]
 
 Other mods still load, but their research stays where they put it.

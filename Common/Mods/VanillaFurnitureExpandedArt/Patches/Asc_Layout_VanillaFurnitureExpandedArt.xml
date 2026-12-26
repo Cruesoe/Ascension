@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_Res_Pottery"]/tab</xpath>
+    <value>
+      <tab>Main</tab>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_Res_Pottery"]/researchViewX</xpath>
+    <value>
+      <researchViewX>2</researchViewX>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_Res_Pottery"]/researchViewY</xpath>
+    <value>
+      <researchViewY>2.1</researchViewY>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_Res_WallCarvings"]/tab</xpath>
+    <value>
+      <tab>Main</tab>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_Res_WallCarvings"]/researchViewX</xpath>
+    <value>
+      <researchViewX>2</researchViewX>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_Res_WallCarvings"]/researchViewY</xpath>
+    <value>
+      <researchViewY>2.8</researchViewY>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_Res_Obelisk"]/tab</xpath>
+    <value>
+      <tab>Main</tab>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_Res_Obelisk"]/researchViewX</xpath>
+    <value>
+      <researchViewX>2</researchViewX>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_Res_Obelisk"]/researchViewY</xpath>
+    <value>
+      <researchViewY>3.5</researchViewY>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_Res_ArtfulDisplay"]/tab</xpath>
+    <value>
+      <tab>Main</tab>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_Res_ArtfulDisplay"]/researchViewX</xpath>
+    <value>
+      <researchViewX>8</researchViewX>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_Res_ArtfulDisplay"]/researchViewY</xpath>
+    <value>
+      <researchViewY>6.3</researchViewY>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_Res_Statues"]/tab</xpath>
+    <value>
+      <tab>Main</tab>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_Res_Statues"]/researchViewX</xpath>
+    <value>
+      <researchViewX>9</researchViewX>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_Res_Statues"]/researchViewY</xpath>
+    <value>
+      <researchViewY>6.3</researchViewY>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_Res_Monuments"]/tab</xpath>
+    <value>
+      <tab>Main</tab>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_Res_Monuments"]/researchViewX</xpath>
+    <value>
+      <researchViewX>10</researchViewX>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_Res_Monuments"]/researchViewY</xpath>
+    <value>
+      <researchViewY>6.3</researchViewY>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_Res_Rugs"]/tab</xpath>
+    <value>
+      <tab>Main</tab>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_Res_Rugs"]/researchViewX</xpath>
+    <value>
+      <researchViewX>11</researchViewX>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_Res_Rugs"]/researchViewY</xpath>
+    <value>
+      <researchViewY>5.6</researchViewY>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_Res_Wallpapers"]/tab</xpath>
+    <value>
+      <tab>Main</tab>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_Res_Wallpapers"]/researchViewX</xpath>
+    <value>
+      <researchViewX>13</researchViewX>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_Res_Wallpapers"]/researchViewY</xpath>
+    <value>
+      <researchViewY>4.2</researchViewY>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_Res_Holograms"]/tab</xpath>
+    <value>
+      <tab>Main</tab>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_Res_Holograms"]/researchViewX</xpath>
+    <value>
+      <researchViewX>33</researchViewX>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_Res_Holograms"]/researchViewY</xpath>
+    <value>
+      <researchViewY>0.7</researchViewY>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_Res_Holograms"]/prerequisites</xpath>
+    <value>
+      <prerequisites>
+        <li>Asc_IndustrialMastery</li>
+      </prerequisites>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ResearchProjectDef[defName="VFE_Res_Holograms"]</xpath>
+    <value>
+      <hiddenPrerequisites>
+        <li>Fabrication</li>
+      </hiddenPrerequisites>
+    </value>
+  </Operation>
+
+</Patch>

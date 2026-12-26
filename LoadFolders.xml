@@ -26,6 +26,12 @@
     <li IfModActive="OskarPotocki.VFE.Medieval2">Common/Mods/VanillaFactionsExpandedMedieval2</li>
     <!-- <li IfModActive="OskarPotocki.VanillaFactionsExpanded.SettlersModule">Common/Mods/VanillaFactionsExpandedSettlers</li> -->
     <!-- <li IfModActive="OskarPotocki.VFE.Tribals">Common/Mods/VanillaFactionsExpandedTribals</li> -->
+    <li IfModActive="VanillaExpanded.VFEArt">Common/Mods/VanillaFurnitureExpandedArt</li>
+    <li IfModActive="VanillaExpanded.VFEFarming">Common/Mods/VanillaFurnitureExpandedFarming</li>
+    <li IfModActive="VanillaExpanded.VFEPower">Common/Mods/VanillaFurnitureExpandedPower</li>
+    <li IfModActive="VanillaExpanded.VFEProduction">Common/Mods/VanillaFurnitureExpandedProduction</li>
+    <li IfModActive="VanillaExpanded.VFESecurity">Common/Mods/VanillaFurnitureExpandedSecurity</li>
+    <li IfModActive="VanillaExpanded.VFESpacer">Common/Mods/VanillaFurnitureExpandedSpacer</li>
     <!-- <li IfModActive="vanillaexpanded.gravship">Common/Mods/VanillaGravshipExpandedChapter1</li> -->
     <!-- <li IfModActive="vanillaexpanded.gravship2">Common/Mods/VanillaGravshipExpandedChapter2</li> -->
     <!-- <li IfModActive="vanillaquestsexpanded.ancients">Common/Mods/VanillaQuestsExpandedAncients</li> -->
