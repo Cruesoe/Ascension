@@ -6,7 +6,9 @@
     <description>Gather what your people have learned into a way of life. Your colony enters the neolithic era, and its research opens. Opens once every animal project is finished.</description>
     <baseCost>1000</baseCost>
     <techLevel>Animal</techLevel>
-    <tab>Main</tab>
+    <tab>VFET_Basics</tab>
+    <researchViewX>5</researchViewX>
+    <researchViewY>1.4</researchViewY>
     <modExtensions>
       <li Class="Ascension.Eras.GatewayExtension">
         <targetLevel>Neolithic</targetLevel>

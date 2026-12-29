@@ -9,13 +9,15 @@
   <packageId>cruesoe.ascension</packageId>
   <description>Climb through the ages. Ascension splits research into eras and makes your colony earn each new one.
 
-Every era ends in a mastery, such as Neolithic Mastery or Medieval Mastery: a research project that opens only once every project of its era is finished, apart from gravtech and research that needs techprints. Finishing it moves your colony into the next era, marked with a full-screen moment, and every colonist gets a +10 mood boost for 5 days. Research from later eras stays locked until then, shown with a padlock and a tooltip naming the mastery it needs.
+Every era ends in a mastery, such as Neolithic Mastery or Medieval Mastery: a research project that opens only once every project of its era is finished, apart from gravtech and research that needs techprints or a mechanitor. Finishing it moves your colony into the next era, marked with a full-screen moment, and every colonist gets a +10 mood boost for 5 days. Research from later eras stays locked until then, shown with a padlock and a tooltip naming the mastery it needs.
 
 Each era's research costs more than the last, and costs can be scaled for each era in the mod settings, along with each mastery's cost. Research inflation, off by default, makes each finished project raise the cost of the rest by 1 to 5%.
 
 Some quests wait for the right era: ancient complexes, monuments, guests and Odyssey's sites don't arrive before your colony is ready for them. Each held quest can be switched off or moved to another era in the settings, and any other quest can be held too.
 
 When a scenario starts above the first era, you choose whether the research of earlier eras comes finished or stays open to research.
+
+With Vanilla Factions Expanded - Tribals, a tribe that starts in the animal era has its own mastery, Animal Mastery, and masteries replace that mod's advancement rituals.
 
 With Neat Storage, its shelves, crates and racks get medieval and industrial storage research, or use Reel's Expanded Storage's own storage research when that is loaded too, with the weaker of each pair of matching buildings left out of the build menu. Neat Storage Fridge's fridges get a fridges project.
 
@@ -119,5 +121,43 @@ Not compatible with the Progression or ProgressionLESS mods, Node Research, Paci
     <li>vanillaquestsexpanded.deadlife</li>
     <li>vanillaquestsexpanded.dronefactory</li>
     <li>vanillaquestsexpanded.generator</li>
+    <li>CETeam.CombatExtended</li>
+    <li>CETeam.CombatExtendedArmors</li>
+    <li>CETeam.CombatExtendedGuns</li>
+    <li>CETeam.CombatExtendedMelee</li>
+    <li>turkler.advanced.armaments</li>
+    <li>loveydovey.feralmating.withfoxgirlwife</li>
+    <li>rosaline.genericammoexperience</li>
+    <li>rosaline.buffsandnerfs</li>
+    <li>asunib.theseareourpeople</li>
+    <li>dubwise.dubsbadhygiene</li>
+    <li>farxmai2.dbh.expanded</li>
+    <li>kharshuf.justiceforflagstone</li>
+    <li>kidapparelexpanded.goblins4lyfe</li>
+    <li>local.moredoorvariants</li>
+    <li>mortis.apexmechanoids</li>
+    <li>nishe.sicoffeesandteas</li>
+    <li>nuanki.garagedoorsexpanded</li>
+    <li>orion.cashregister</li>
+    <li>oskarpotocki.vanillavehiclesexpanded</li>
+    <li>oskarpotocki.vanillavehiclesexpandedtier3</li>
+    <li>oskarpotocki.vfe.pirates</li>
+    <li>rebuild.cotr.doorsandcorners</li>
+    <li>regrowth.botr.core</li>
+    <li>scpchemfuel.appliances</li>
+    <li>vanillaexpanded.helixiengas</li>
+    <li>vanillaexpanded.recycling</li>
+    <li>vanillaexpanded.temperature</li>
+    <li>vanillaexpanded.vappe</li>
+    <li>vanillaexpanded.varme</li>
+    <li>vanillaexpanded.vbrewe</li>
+    <li>vanillaexpanded.vbrewecandt</li>
+    <li>vanillaexpanded.vcooke</li>
+    <li>vanillaexpanded.vcookehaute</li>
+    <li>vanillaexpanded.vcookestews</li>
+    <li>vanillaexpanded.vfefactory</li>
+    <li>vanillaexpanded.viehar</li>
+    <li>vanillaexpanded.vplantsemore</li>
+    <li>vanillaexpanded.vwe</li>
   </loadAfter>
 </ModMetaData>

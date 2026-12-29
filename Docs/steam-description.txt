@@ -2,17 +2,18 @@
 
 This is my take on [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3521297585]Progression[/url]. Research opens one era at a time, and each era ends in a mastery that takes the whole colony forward.
 
-Ascension is new and still a work in progress. Limited mod support at present. For now it's built to support [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3856237939]Our Little Colony[/url], and future updates will add support for [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3798004429]Genesis[/url] and [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3851814329]Exodus[/url].
+Ascension is new and still a work in progress. Limited mod support at present. For now it's built to support [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3856237939]Our Little Colony[/url].
 
 [h2]Features[/h2]
 [list]
-[*]Every era ends in a mastery, such as Neolithic Mastery or Medieval Mastery: a research project that opens once every project of its era is finished, apart from gravtech and research that needs techprints.
+[*]Every era ends in a mastery, such as Neolithic Mastery or Medieval Mastery: a research project that opens once every project of its era is finished, apart from gravtech and research that needs techprints or a mechanitor.
 [*]Finishing a mastery moves your colony into the next era, marked with a full-screen moment.
 [*]Every colonist gets a +10 mood boost for 5 days when an era is mastered.
 [*]Research from later eras stays locked until its mastery is done, shown with a padlock and a tooltip naming the mastery.
 [*]A mastery's card shows how much of its era is finished, and its tooltip lists what's left.
 [*]Some quests wait for the right era: ancient complexes, monuments, guests and Odyssey's sites don't arrive before your colony is ready for them.
 [*]A scenario that starts above the first era asks whether the research of earlier eras comes finished or stays open.
+[*]With Vanilla Factions Expanded - Tribals, a tribe that starts in the animal era has its own mastery, Animal Mastery, and masteries replace that mod's advancement rituals.
 [*]Neat Storage's shelves, crates and racks get medieval and industrial storage research, or use Reel's Expanded Storage's own storage research when that is loaded too. Neat Storage Fridge's fridges get a fridges project.
 [*]Medieval Overhaul's research joins the rest era by era, with its storage split between basic and rustic storage. With Medieval Overhaul: Adaptive Storage as well, the storage buildings it replaces are left out of the build menu.
 [/list]
@@ -33,7 +34,7 @@ Ascension is new and still a work in progress. Limited mod support at present. F
 [*]The mods whose research Ascension sorts into its eras are listed in [url=https://steamcommunity.com/workshop/filedetails/discussion/3861020663/743820933934954768/]Supported mods[/url].
 [*]Not compatible with the mods in [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3521297585]The Progression Modpack[/url] named Progression, [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3809921502]ProgressionLESS[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3729878405]Node Research[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3613142246]Pacing Manager[/url] or [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3705261001]Research: Inflation[/url], which all change the same research.
 [*]With both [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3416243474]Neat Storage[/url] and [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3237638097]Reel's Expanded Storage[/url] loaded, the weaker of each pair of matching storage buildings is left out of the build menu. Ones already built keep working.
-[*]Can be added to an existing save. Finished research is kept, but your colony begins at its starting era, so later research locks until you finish the masteries before it. A new colony is the best way to play it.
+[*]Not recommended for existing saves. Start a new colony.
 [/list]
 
 [h2]Discord[/h2]

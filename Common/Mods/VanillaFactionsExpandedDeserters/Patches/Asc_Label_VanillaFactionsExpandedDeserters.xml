@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- the mod gives it the same label as VFED_ImperialWarSolutions -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFED_RemoteDemolition"]/label</xpath>
+    <value>
+      <label>remote demolition</label>
+    </value>
+  </Operation>
+
+</Patch>

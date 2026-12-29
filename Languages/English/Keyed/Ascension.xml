@@ -3,7 +3,7 @@
 
   <Ascension_NeedsGateway>Needs {0}, which opens the {1} era.</Ascension_NeedsGateway>
   <Ascension_NoGateway>Opens when the colony reaches the {0} era.</Ascension_NoGateway>
-  <Ascension_GatewayNeeds>Opens once every {0} project is finished, apart from gravtech and research that needs techprints. {1} left:</Ascension_GatewayNeeds>
+  <Ascension_GatewayNeeds>Opens once every {0} project is finished, apart from gravtech and research that needs techprints or a mechanitor. {1} left:</Ascension_GatewayNeeds>
   <Ascension_AndMore>and {0} more</Ascension_AndMore>
   <Ascension_EraMastered>{0} mastered</Ascension_EraMastered>
   <Ascension_EraLine_Neolithic>The first seeds are sown.</Ascension_EraLine_Neolithic>
@@ -45,5 +45,35 @@
   <Ascension_Quest_OpportunitySite_ItemStash_Giver>Item stash</Ascension_Quest_OpportunitySite_ItemStash_Giver>
   <Ascension_Quest_OpportunitySite_AncientComplex>Ancient complex</Ascension_Quest_OpportunitySite_AncientComplex>
   <Ascension_Quest_OpportunitySite_AncientComplex_Mechanitor>Mechanitor complex</Ascension_Quest_OpportunitySite_AncientComplex_Mechanitor>
+  <Ascension_Quest_Abooks_OpportunitySite_RuinedLibrary>Ruined library</Ascension_Quest_Abooks_OpportunitySite_RuinedLibrary>
+  <Ascension_Quest_AC_ArtisanTradeRequest>Artisan trade request</Ascension_Quest_AC_ArtisanTradeRequest>
+  <Ascension_Quest_BTG_SmugglersDen>Smugglers' den</Ascension_Quest_BTG_SmugglersDen>
+  <Ascension_Quest_BTG_TradeRequest>Orbital trade request</Ascension_Quest_BTG_TradeRequest>
+  <Ascension_Quest_VFED_AerodroneStation>Aerodrone station sabotage</Ascension_Quest_VFED_AerodroneStation>
+  <Ascension_Quest_VFED_ControlStationRaid>Control station raid</Ascension_Quest_VFED_ControlStationRaid>
+  <Ascension_Quest_VFED_ImperialConvoy>Imperial convoy</Ascension_Quest_VFED_ImperialConvoy>
+  <Ascension_Quest_VFED_ShuttleStagingPost>Shuttle staging post</Ascension_Quest_VFED_ShuttleStagingPost>
+  <Ascension_Quest_VFED_SupplyDepotRaid>Supply depot raid</Ascension_Quest_VFED_SupplyDepotRaid>
+  <Ascension_Quest_VFED_TechprinterDemolition>Techprinter demolition</Ascension_Quest_VFED_TechprinterDemolition>
+  <Ascension_Quest_VFED_ImperialUnderfarmRaid>Imperial underfarm raid</Ascension_Quest_VFED_ImperialUnderfarmRaid>
+  <Ascension_Quest_VFED_PlotMission>Deserter plot mission</Ascension_Quest_VFED_PlotMission>
+  <Ascension_Quest_VFEE_NobleVisit>Noble visit</Ascension_Quest_VFEE_NobleVisit>
+  <Ascension_Quest_VFEE_GrandBall>Grand ball</Ascension_Quest_VFEE_GrandBall>
+  <Ascension_Quest_VFEE_ArtExhibit>Art exhibit</Ascension_Quest_VFEE_ArtExhibit>
+  <Ascension_Quest_VFEE_Parade>High stellarch ascension</Ascension_Quest_VFEE_Parade>
+  <Ascension_Quest_VFEE_DeserterHideout>Deserter hideout</Ascension_Quest_VFEE_DeserterHideout>
+  <Ascension_Quest_VFES_Wanted>Wanted criminal</Ascension_Quest_VFES_Wanted>
+  <Ascension_Quest_VFES_CaravanRaid>Caravan raid</Ascension_Quest_VFES_CaravanRaid>
+  <Ascension_Quest_VGE_OpportunitySite_SolidCoreAsteroid>Solid core asteroid</Ascension_Quest_VGE_OpportunitySite_SolidCoreAsteroid>
+  <Ascension_Quest_VGE_OpportunitySite_VacstoneMeteor>Vacstone meteor</Ascension_Quest_VGE_OpportunitySite_VacstoneMeteor>
+  <Ascension_Quest_VGE_OpportunitySite_DerelictGravship>Derelict gravship</Ascension_Quest_VGE_OpportunitySite_DerelictGravship>
+  <Ascension_Quest_VGE_OpportunitySite_DormantWarplatform>Dormant warplatform</Ascension_Quest_VGE_OpportunitySite_DormantWarplatform>
+  <Ascension_Quest_VGE_OpportunitySite_GravshipHusk>Gravship husk</Ascension_Quest_VGE_OpportunitySite_GravshipHusk>
+  <Ascension_Quest_VGE_OpportunitySite_InfestedAsteroid>Infested asteroid</Ascension_Quest_VGE_OpportunitySite_InfestedAsteroid>
+  <Ascension_Quest_VQE_AncientLabComplex>Supersoldier lab</Ascension_Quest_VQE_AncientLabComplex>
+  <Ascension_Quest_VQE_Cryptoforge_Chapter1>Scanning for the Cryptoforge</Ascension_Quest_VQE_Cryptoforge_Chapter1>
+  <Ascension_Quest_VQE_Deadlife_AncientSilo>Ancient silo</Ascension_Quest_VQE_Deadlife_AncientSilo>
+  <Ascension_Quest_VQE_DroneScrapyard>Drone scrapyard</Ascension_Quest_VQE_DroneScrapyard>
+  <Ascension_Quest_VQE_PrototypeARC>Prototype generator</Ascension_Quest_VQE_PrototypeARC>
 
 </LanguageData>

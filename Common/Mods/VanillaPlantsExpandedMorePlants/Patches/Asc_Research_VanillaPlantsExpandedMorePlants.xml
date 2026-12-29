@@ -1,0 +1,717 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ThingDef[defName="VCE_AloeVera"] and VFETribals.TribalResearchProjectDef[defName="VFET_Cultivation"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VCE_AloeVera"]/plant</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="VCE_AloeVera"]/plant/sowResearchPrerequisites</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="VCE_AloeVera"]/plant/sowResearchPrerequisites</xpath>
+                  <value>
+                    <sowResearchPrerequisites Inherit="False">
+                      <li>VFET_Cultivation</li>
+                    </sowResearchPrerequisites>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="VCE_AloeVera"]/plant</xpath>
+                  <value>
+                    <sowResearchPrerequisites Inherit="False">
+                      <li>VFET_Cultivation</li>
+                    </sowResearchPrerequisites>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VCE_AloeVera"]</xpath>
+            <value>
+              <plant>
+                <sowResearchPrerequisites Inherit="False">
+                  <li>VFET_Cultivation</li>
+                </sowResearchPrerequisites>
+              </plant>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ThingDef[defName="VCE_Barley"] and VFETribals.TribalResearchProjectDef[defName="VFET_Agriculture"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VCE_Barley"]/plant</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="VCE_Barley"]/plant/sowResearchPrerequisites</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="VCE_Barley"]/plant/sowResearchPrerequisites</xpath>
+                  <value>
+                    <sowResearchPrerequisites Inherit="False">
+                      <li>VFET_Agriculture</li>
+                    </sowResearchPrerequisites>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="VCE_Barley"]/plant</xpath>
+                  <value>
+                    <sowResearchPrerequisites Inherit="False">
+                      <li>VFET_Agriculture</li>
+                    </sowResearchPrerequisites>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VCE_Barley"]</xpath>
+            <value>
+              <plant>
+                <sowResearchPrerequisites Inherit="False">
+                  <li>VFET_Agriculture</li>
+                </sowResearchPrerequisites>
+              </plant>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ThingDef[defName="VCE_Blueberry"] and VFETribals.TribalResearchProjectDef[defName="VFET_Cultivation"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VCE_Blueberry"]/plant</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="VCE_Blueberry"]/plant/sowResearchPrerequisites</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="VCE_Blueberry"]/plant/sowResearchPrerequisites</xpath>
+                  <value>
+                    <sowResearchPrerequisites Inherit="False">
+                      <li>VFET_Cultivation</li>
+                    </sowResearchPrerequisites>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="VCE_Blueberry"]/plant</xpath>
+                  <value>
+                    <sowResearchPrerequisites Inherit="False">
+                      <li>VFET_Cultivation</li>
+                    </sowResearchPrerequisites>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VCE_Blueberry"]</xpath>
+            <value>
+              <plant>
+                <sowResearchPrerequisites Inherit="False">
+                  <li>VFET_Cultivation</li>
+                </sowResearchPrerequisites>
+              </plant>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ThingDef[defName="VCE_ButternutSquash"] and VFETribals.TribalResearchProjectDef[defName="VFET_Cultivation"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VCE_ButternutSquash"]/plant</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="VCE_ButternutSquash"]/plant/sowResearchPrerequisites</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="VCE_ButternutSquash"]/plant/sowResearchPrerequisites</xpath>
+                  <value>
+                    <sowResearchPrerequisites Inherit="False">
+                      <li>VFET_Cultivation</li>
+                    </sowResearchPrerequisites>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="VCE_ButternutSquash"]/plant</xpath>
+                  <value>
+                    <sowResearchPrerequisites Inherit="False">
+                      <li>VFET_Cultivation</li>
+                    </sowResearchPrerequisites>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VCE_ButternutSquash"]</xpath>
+            <value>
+              <plant>
+                <sowResearchPrerequisites Inherit="False">
+                  <li>VFET_Cultivation</li>
+                </sowResearchPrerequisites>
+              </plant>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ThingDef[defName="VCE_Cucumber"] and VFETribals.TribalResearchProjectDef[defName="VFET_Cultivation"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VCE_Cucumber"]/plant</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="VCE_Cucumber"]/plant/sowResearchPrerequisites</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="VCE_Cucumber"]/plant/sowResearchPrerequisites</xpath>
+                  <value>
+                    <sowResearchPrerequisites Inherit="False">
+                      <li>VFET_Cultivation</li>
+                    </sowResearchPrerequisites>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="VCE_Cucumber"]/plant</xpath>
+                  <value>
+                    <sowResearchPrerequisites Inherit="False">
+                      <li>VFET_Cultivation</li>
+                    </sowResearchPrerequisites>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VCE_Cucumber"]</xpath>
+            <value>
+              <plant>
+                <sowResearchPrerequisites Inherit="False">
+                  <li>VFET_Cultivation</li>
+                </sowResearchPrerequisites>
+              </plant>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ThingDef[defName="VCE_Healshroom"] and VFETribals.TribalResearchProjectDef[defName="VFET_Medicine"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VCE_Healshroom"]/plant</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="VCE_Healshroom"]/plant/sowResearchPrerequisites</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="VCE_Healshroom"]/plant/sowResearchPrerequisites</xpath>
+                  <value>
+                    <sowResearchPrerequisites Inherit="False">
+                      <li>VFET_Medicine</li>
+                    </sowResearchPrerequisites>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="VCE_Healshroom"]/plant</xpath>
+                  <value>
+                    <sowResearchPrerequisites Inherit="False">
+                      <li>VFET_Medicine</li>
+                    </sowResearchPrerequisites>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VCE_Healshroom"]</xpath>
+            <value>
+              <plant>
+                <sowResearchPrerequisites Inherit="False">
+                  <li>VFET_Medicine</li>
+                </sowResearchPrerequisites>
+              </plant>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ThingDef[defName="VCE_Melon"] and VFETribals.TribalResearchProjectDef[defName="VFET_Cultivation"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VCE_Melon"]/plant</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="VCE_Melon"]/plant/sowResearchPrerequisites</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="VCE_Melon"]/plant/sowResearchPrerequisites</xpath>
+                  <value>
+                    <sowResearchPrerequisites Inherit="False">
+                      <li>VFET_Cultivation</li>
+                    </sowResearchPrerequisites>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="VCE_Melon"]/plant</xpath>
+                  <value>
+                    <sowResearchPrerequisites Inherit="False">
+                      <li>VFET_Cultivation</li>
+                    </sowResearchPrerequisites>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VCE_Melon"]</xpath>
+            <value>
+              <plant>
+                <sowResearchPrerequisites Inherit="False">
+                  <li>VFET_Cultivation</li>
+                </sowResearchPrerequisites>
+              </plant>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ThingDef[defName="VCE_Moss"] and VFETribals.TribalResearchProjectDef[defName="VFET_Cultivation"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VCE_Moss"]/plant</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="VCE_Moss"]/plant/sowResearchPrerequisites</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="VCE_Moss"]/plant/sowResearchPrerequisites</xpath>
+                  <value>
+                    <sowResearchPrerequisites Inherit="False">
+                      <li>VFET_Cultivation</li>
+                    </sowResearchPrerequisites>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="VCE_Moss"]/plant</xpath>
+                  <value>
+                    <sowResearchPrerequisites Inherit="False">
+                      <li>VFET_Cultivation</li>
+                    </sowResearchPrerequisites>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VCE_Moss"]</xpath>
+            <value>
+              <plant>
+                <sowResearchPrerequisites Inherit="False">
+                  <li>VFET_Cultivation</li>
+                </sowResearchPrerequisites>
+              </plant>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ThingDef[defName="VCE_Oats"] and VFETribals.TribalResearchProjectDef[defName="VFET_Agriculture"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VCE_Oats"]/plant</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="VCE_Oats"]/plant/sowResearchPrerequisites</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="VCE_Oats"]/plant/sowResearchPrerequisites</xpath>
+                  <value>
+                    <sowResearchPrerequisites Inherit="False">
+                      <li>VFET_Agriculture</li>
+                    </sowResearchPrerequisites>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="VCE_Oats"]/plant</xpath>
+                  <value>
+                    <sowResearchPrerequisites Inherit="False">
+                      <li>VFET_Agriculture</li>
+                    </sowResearchPrerequisites>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VCE_Oats"]</xpath>
+            <value>
+              <plant>
+                <sowResearchPrerequisites Inherit="False">
+                  <li>VFET_Agriculture</li>
+                </sowResearchPrerequisites>
+              </plant>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ThingDef[defName="VCE_Rye"] and VFETribals.TribalResearchProjectDef[defName="VFET_Agriculture"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VCE_Rye"]/plant</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="VCE_Rye"]/plant/sowResearchPrerequisites</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="VCE_Rye"]/plant/sowResearchPrerequisites</xpath>
+                  <value>
+                    <sowResearchPrerequisites Inherit="False">
+                      <li>VFET_Agriculture</li>
+                    </sowResearchPrerequisites>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="VCE_Rye"]/plant</xpath>
+                  <value>
+                    <sowResearchPrerequisites Inherit="False">
+                      <li>VFET_Agriculture</li>
+                    </sowResearchPrerequisites>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VCE_Rye"]</xpath>
+            <value>
+              <plant>
+                <sowResearchPrerequisites Inherit="False">
+                  <li>VFET_Agriculture</li>
+                </sowResearchPrerequisites>
+              </plant>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ThingDef[defName="VCE_Sorghum"] and VFETribals.TribalResearchProjectDef[defName="VFET_Agriculture"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VCE_Sorghum"]/plant</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="VCE_Sorghum"]/plant/sowResearchPrerequisites</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="VCE_Sorghum"]/plant/sowResearchPrerequisites</xpath>
+                  <value>
+                    <sowResearchPrerequisites Inherit="False">
+                      <li>VFET_Agriculture</li>
+                    </sowResearchPrerequisites>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="VCE_Sorghum"]/plant</xpath>
+                  <value>
+                    <sowResearchPrerequisites Inherit="False">
+                      <li>VFET_Agriculture</li>
+                    </sowResearchPrerequisites>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VCE_Sorghum"]</xpath>
+            <value>
+              <plant>
+                <sowResearchPrerequisites Inherit="False">
+                  <li>VFET_Agriculture</li>
+                </sowResearchPrerequisites>
+              </plant>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ThingDef[defName="VCE_Taro"] and VFETribals.TribalResearchProjectDef[defName="VFET_Cultivation"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VCE_Taro"]/plant</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="VCE_Taro"]/plant/sowResearchPrerequisites</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="VCE_Taro"]/plant/sowResearchPrerequisites</xpath>
+                  <value>
+                    <sowResearchPrerequisites Inherit="False">
+                      <li>VFET_Cultivation</li>
+                    </sowResearchPrerequisites>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="VCE_Taro"]/plant</xpath>
+                  <value>
+                    <sowResearchPrerequisites Inherit="False">
+                      <li>VFET_Cultivation</li>
+                    </sowResearchPrerequisites>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VCE_Taro"]</xpath>
+            <value>
+              <plant>
+                <sowResearchPrerequisites Inherit="False">
+                  <li>VFET_Cultivation</li>
+                </sowResearchPrerequisites>
+              </plant>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ThingDef[defName="VCE_Tinctshroom"] and VFETribals.TribalResearchProjectDef[defName="VFET_Cultivation"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VCE_Tinctshroom"]/plant</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="VCE_Tinctshroom"]/plant/sowResearchPrerequisites</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="VCE_Tinctshroom"]/plant/sowResearchPrerequisites</xpath>
+                  <value>
+                    <sowResearchPrerequisites Inherit="False">
+                      <li>VFET_Cultivation</li>
+                    </sowResearchPrerequisites>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="VCE_Tinctshroom"]/plant</xpath>
+                  <value>
+                    <sowResearchPrerequisites Inherit="False">
+                      <li>VFET_Cultivation</li>
+                    </sowResearchPrerequisites>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VCE_Tinctshroom"]</xpath>
+            <value>
+              <plant>
+                <sowResearchPrerequisites Inherit="False">
+                  <li>VFET_Cultivation</li>
+                </sowResearchPrerequisites>
+              </plant>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ThingDef[defName="VCE_WaterChestnut"] and VFETribals.TribalResearchProjectDef[defName="VFET_Cultivation"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VCE_WaterChestnut"]/plant</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="VCE_WaterChestnut"]/plant/sowResearchPrerequisites</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="VCE_WaterChestnut"]/plant/sowResearchPrerequisites</xpath>
+                  <value>
+                    <sowResearchPrerequisites Inherit="False">
+                      <li>VFET_Cultivation</li>
+                    </sowResearchPrerequisites>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="VCE_WaterChestnut"]/plant</xpath>
+                  <value>
+                    <sowResearchPrerequisites Inherit="False">
+                      <li>VFET_Cultivation</li>
+                    </sowResearchPrerequisites>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VCE_WaterChestnut"]</xpath>
+            <value>
+              <plant>
+                <sowResearchPrerequisites Inherit="False">
+                  <li>VFET_Cultivation</li>
+                </sowResearchPrerequisites>
+              </plant>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ThingDef[defName="VCE_Watercress"] and VFETribals.TribalResearchProjectDef[defName="VFET_Cultivation"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VCE_Watercress"]/plant</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="VCE_Watercress"]/plant/sowResearchPrerequisites</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="VCE_Watercress"]/plant/sowResearchPrerequisites</xpath>
+                  <value>
+                    <sowResearchPrerequisites Inherit="False">
+                      <li>VFET_Cultivation</li>
+                    </sowResearchPrerequisites>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="VCE_Watercress"]/plant</xpath>
+                  <value>
+                    <sowResearchPrerequisites Inherit="False">
+                      <li>VFET_Cultivation</li>
+                    </sowResearchPrerequisites>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VCE_Watercress"]</xpath>
+            <value>
+              <plant>
+                <sowResearchPrerequisites Inherit="False">
+                  <li>VFET_Cultivation</li>
+                </sowResearchPrerequisites>
+              </plant>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="VCE_VegMilkExtraction"] and ResearchTabDef[defName="Main"] and not(ResearchProjectDef[defName="VCE_VegMilkExtraction"]/tab[text()="Anomaly" or text()="VGE_Gravtech"])]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="VCE_VegMilkExtraction"]/researchViewX</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="VCE_VegMilkExtraction"]/researchViewX</xpath>
+            <value>
+              <researchViewX>16</researchViewX>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="VCE_VegMilkExtraction"]</xpath>
+            <value>
+              <researchViewX>16</researchViewX>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="VCE_VegMilkExtraction"]/researchViewY</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="VCE_VegMilkExtraction"]/researchViewY</xpath>
+            <value>
+              <researchViewY>9.1</researchViewY>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="VCE_VegMilkExtraction"]</xpath>
+            <value>
+              <researchViewY>9.1</researchViewY>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="VCE_VegMilkExtraction"]/tab</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="VCE_VegMilkExtraction"]/tab</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="VCE_VegMilkExtraction"]</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+
+</Patch>

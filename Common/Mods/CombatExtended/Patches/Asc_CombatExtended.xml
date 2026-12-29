@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- its missiles need advanced launchers, which is spacer research -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs[ResearchProjectDef[defName="CE_AdvancedLaunchers"] and ResearchProjectDef[defName="CE_TurretHeavyWeapons"]]/ResearchProjectDef[defName="RocketswarmLauncher"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ResearchProjectDef[defName="RocketswarmLauncher"]/techLevel</xpath>
+      <value>
+        <techLevel>Spacer</techLevel>
+      </value>
+    </match>
+  </Operation>
+
+  <!-- smithing comes from its parent def -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="VFEP_Turret_Cannon"][not(researchPrerequisites)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="VFEP_Turret_Cannon"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>CE_Gunpowder</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+  </Operation>
+
+</Patch>
