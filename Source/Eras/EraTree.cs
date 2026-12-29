@@ -70,13 +70,18 @@ public static class EraTree
 
     public static List<ResearchProjectDef> MembersOf(TechLevel level) => Members[(int)level];
 
-    // Research that waits on a techprint or an inspected grav engine, itself or through a prerequisite.
+    // Research that waits on a techprint, an inspected grav engine or a mechanitor, itself or through a prerequisite.
     private static bool NeedsFind(ResearchProjectDef project, HashSet<ResearchProjectDef> seen)
     {
         if (!seen.Add(project))
             return false;
-        return project.TechprintCount > 0 || project.requireGravEngineInspected || AnyNeedsFind(project.prerequisites, seen) || AnyNeedsFind(project.hiddenPrerequisites, seen);
+        return project.TechprintCount > 0 || project.requireGravEngineInspected || NeedsMechanitor(project) || AnyNeedsFind(project.prerequisites, seen) || AnyNeedsFind(project.hiddenPrerequisites, seen);
     }
+
+    // Mech boss chips can only be studied by a mechanitor. The game ignores a project's own flag without Biotech.
+    private static bool NeedsMechanitor(ResearchProjectDef project) =>
+        (project.requiresMechanitor && ModsConfig.BiotechActive)
+        || (project.requiredAnalyzed != null && project.requiredAnalyzed.Exists(t => t.GetCompProperties<CompProperties_CompAnalyzableUnlockResearch>()?.requiresMechanitor == true));
 
     private static bool AnyNeedsFind(List<ResearchProjectDef> list, HashSet<ResearchProjectDef> seen)
     {

@@ -66,8 +66,8 @@ foreach ($li in $loadFolders.SelectNodes('/loadFolders/v1.7/li')) {
     }
 }
 
-# Masteries can't wait for research that needs a techprint, a grav engine or content the difficulty hides
-foreach ($member in 'TechprintCount', 'requireGravEngineInspected', 'hideWhen') { if (-not $code.Contains("project.$member")) { $failures.Add("The masteries' required projects no longer check $member") } }
+# Masteries can't wait for research that needs a techprint, a grav engine, a mechanitor or content the difficulty hides
+foreach ($member in 'TechprintCount', 'requireGravEngineInspected', 'requiresMechanitor', 'requiredAnalyzed', 'hideWhen') { if (-not $code.Contains("project.$member")) { $failures.Add("The masteries' required projects no longer check $member") } }
 
 # Tribals' rituals stay on while its gateway isn't loaded, and the descriptions don't promise it
 foreach ($file in Get-ChildItem (Join-Path $root 'Source\Eras\Tribals') -Filter 'Patch_*.cs') {
