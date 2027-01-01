@@ -2,7 +2,7 @@
 
 This is my take on [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3521297585]Progression[/url]. Research opens one era at a time, and each era ends in a mastery that takes the whole colony forward.
 
-Ascension is new and still a work in progress. Limited mod support at present. For now it's built to support [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3856237939]Our Little Colony[/url].
+Ascension is new and still a work in progress. Limited mod support at present. For now it's built to support the mod packs below.
 
 [h2]Features[/h2]
 [list]
@@ -15,7 +15,25 @@ Ascension is new and still a work in progress. Limited mod support at present. F
 [*]A scenario that starts above the first era asks whether the research of earlier eras comes finished or stays open.
 [*]With Vanilla Factions Expanded - Tribals, a tribe that starts in the animal era has its own mastery, Animal Mastery, and masteries replace that mod's advancement rituals.
 [*]Neat Storage's shelves, crates and racks get medieval and industrial storage research, or use Reel's Expanded Storage's own storage research when that is loaded too. Neat Storage Fridge's fridges get a fridges project.
-[*]Medieval Overhaul's research joins the rest era by era, with its storage split between basic and rustic storage. With Medieval Overhaul: Adaptive Storage as well, the storage buildings it replaces are left out of the build menu.
+[*]Medieval Overhaul's research joins the rest era by era, with its storage split between basic and rustic storage. With Medieval Overhaul: Adaptive Storage as well, the storage buildings it replaces are left out of the build menu. Research that needs one of its schematics never holds up a mastery or raises its cost. Its longsword takes the place of the base game's, and the warhammer and hood that share its names become the heavy warhammer and plain hood.
+[*]With [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3414187030]World Tech Level[/url], the last era it allows has no mastery: in a world limited to medieval, Medieval Mastery is left out.
+[/list]
+
+[h2]Mod packs[/h2]
+Ascension is the research mod in these packs:
+[list]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3798004429]Genesis[/url]: a large pack for an era-by-era game.
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3840371831]Genesis CE[/url]: Genesis with Combat Extended.
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3851814329]Exodus[/url]: everything all at once, with Ascension's eras turned off.
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3856237939]Our Little Colony[/url]: a peaceful colony builder.
+[/list]
+
+[h2]Recommended starts[/h2]
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3856249506]Ascension Scenarios[/url] has the recommended start for each pack:
+[list]
+[*][b]The Beginning[/b] for Genesis and Genesis CE. It needs Vanilla Factions Expanded - Tribals.
+[*][b]The Exile[/b] for Exodus.
+[*][b]A Fresh Start[/b] for Our Little Colony.
 [/list]
 
 [h2]Partner mod[/h2]
@@ -23,6 +41,7 @@ Ascension is new and still a work in progress. Limited mod support at present. F
 
 [h2]Settings[/h2]
 [list]
+[*][b]Eras[/b]: on by default. Turned off, every era's research is open from the start, in the order its prerequisites set, with no masteries or held quests. Costs by era still apply. Restart the game and start a new colony after changing it.
 [*][b]Research cost by era[/b]: a multiplier for each era's research costs. By default each era after Neolithic adds another 50%: 1.5 for Medieval, 2 for Industrial, up to 3.5 for Archotech.
 [*][b]Research inflation[/b]: each finished project raises the cost of every unfinished one by 1 to 5%, compounding. Off by default.
 [*][b]Mastery costs[/b]: each mastery's cost. Twice the dearest project of the era it leaves by default.

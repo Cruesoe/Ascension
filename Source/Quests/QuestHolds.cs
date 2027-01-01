@@ -41,6 +41,7 @@ public static class QuestHolds
         ByQuest.Clear();
         Shipped.Clear();
         AscensionSettings settings = AscensionMod.Settings;
+        bool holding = AscensionMod.ErasOn;
         foreach (QuestHoldDef def in DefDatabase<QuestHoldDef>.AllDefsListForReading)
         {
             foreach (QuestHold hold in def.holds)
@@ -50,14 +51,14 @@ public static class QuestHolds
                     continue;
                 Shipped.Add(hold);
                 QuestHoldSetting changed = settings.HoldFor(hold.quest);
-                if (changed != null && !changed.enabled)
+                if (!holding || (changed != null && !changed.enabled))
                     continue;
                 ByQuest[quest] = new Active { quest = quest, era = changed?.era ?? hold.era, firstDelayDays = hold.firstDelayDays };
             }
         }
         foreach (QuestHoldSetting added in settings.questHolds)
         {
-            if (!added.added || !added.enabled)
+            if (!holding || !added.added || !added.enabled)
                 continue;
             QuestScriptDef quest = DefDatabase<QuestScriptDef>.GetNamedSilentFail(added.quest);
             if (quest != null && !ByQuest.ContainsKey(quest))

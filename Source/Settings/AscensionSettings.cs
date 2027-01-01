@@ -7,6 +7,9 @@ namespace Ascension.Settings;
 
 public class AscensionSettings : ModSettings
 {
+    // Off: no era locks, masteries or held quests. Applied at startup.
+    public bool eras = true;
+
     public Dictionary<TechLevel, float> multipliers = new Dictionary<TechLevel, float>();
 
     // Gateway defName to cost; a gateway missing here costs its default.
@@ -35,6 +38,7 @@ public class AscensionSettings : ModSettings
 
     public override void ExposeData()
     {
+        Scribe_Values.Look(ref eras, "eras", true);
         Scribe_Collections.Look(ref multipliers, "multipliers", LookMode.Value, LookMode.Value);
         Scribe_Collections.Look(ref gatewayCosts, "gatewayCosts", LookMode.Value, LookMode.Value);
         Scribe_Collections.Look(ref questHolds, "questHolds", LookMode.Deep);

@@ -27,7 +27,7 @@ public static class Pacing
             if (project.baseCost <= 0f)
                 continue;
             project.baseCost *= settings.Multiplier(EraTree.EraOf(project));
-            if (!EraTree.Excluded(project) && project.baseCost > dearest[(int)EraTree.EraOf(project)])
+            if (!EraTree.Excluded(project) && !EraTree.NeedsSchematic(project) && project.baseCost > dearest[(int)EraTree.EraOf(project)])
                 dearest[(int)EraTree.EraOf(project)] = project.baseCost;
         }
         DefaultGatewayCosts.Clear();

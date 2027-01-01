@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 using RimWorld;
 using Verse;
@@ -54,7 +55,7 @@ public static class EraTree
                 continue;
             int era = (int)EraOf(project);
             Members[era].Add(project);
-            if (!NeedsFind(project, new HashSet<ResearchProjectDef>()))
+            if (!NeedsFind(project))
                 Required[era].Add(project);
             Totals[era] += project.baseCost;
             Counted.Add(project);
@@ -70,30 +71,28 @@ public static class EraTree
 
     public static List<ResearchProjectDef> MembersOf(TechLevel level) => Members[(int)level];
 
-    // Research that waits on a techprint, an inspected grav engine or a mechanitor, itself or through a prerequisite.
-    private static bool NeedsFind(ResearchProjectDef project, HashSet<ResearchProjectDef> seen)
-    {
-        if (!seen.Add(project))
-            return false;
-        return project.TechprintCount > 0 || project.requireGravEngineInspected || NeedsMechanitor(project) || AnyNeedsFind(project.prerequisites, seen) || AnyNeedsFind(project.hiddenPrerequisites, seen);
-    }
+    // Research that waits on a techprint, an inspected grav engine, a mechanitor or a schematic, itself or through a prerequisite.
+    private static bool NeedsFind(ResearchProjectDef project) => SelfOrPrerequisite(project, WaitsOnFind, new HashSet<ResearchProjectDef>());
+
+    // Research that can't start without a Medieval Overhaul schematic, itself or through a prerequisite.
+    public static bool NeedsSchematic(ResearchProjectDef project) => SelfOrPrerequisite(project, RequiresSchematic, new HashSet<ResearchProjectDef>());
+
+    private static bool WaitsOnFind(ResearchProjectDef project) =>
+        project.TechprintCount > 0 || project.requireGravEngineInspected || NeedsMechanitor(project) || RequiresSchematic(project);
+
+    private static bool RequiresSchematic(ResearchProjectDef project) =>
+        project.modExtensions != null && project.modExtensions.Exists(e => e.GetType().FullName == "MedievalOverhaul.RequiredSchematic");
 
     // Mech boss chips can only be studied by a mechanitor. The game ignores a project's own flag without Biotech.
     private static bool NeedsMechanitor(ResearchProjectDef project) =>
         (project.requiresMechanitor && ModsConfig.BiotechActive)
         || (project.requiredAnalyzed != null && project.requiredAnalyzed.Exists(t => t.GetCompProperties<CompProperties_CompAnalyzableUnlockResearch>()?.requiresMechanitor == true));
 
-    private static bool AnyNeedsFind(List<ResearchProjectDef> list, HashSet<ResearchProjectDef> seen)
-    {
-        if (list == null)
-            return false;
-        foreach (ResearchProjectDef project in list)
-        {
-            if (NeedsFind(project, seen))
-                return true;
-        }
-        return false;
-    }
+    private static bool SelfOrPrerequisite(ResearchProjectDef project, Predicate<ResearchProjectDef> test, HashSet<ResearchProjectDef> seen) =>
+        seen.Add(project) && (test(project) || AnyOf(project.prerequisites, test, seen) || AnyOf(project.hiddenPrerequisites, test, seen));
+
+    private static bool AnyOf(List<ResearchProjectDef> list, Predicate<ResearchProjectDef> test, HashSet<ResearchProjectDef> seen) =>
+        list != null && list.Exists(p => SelfOrPrerequisite(p, test, seen));
 
     // The era's unfinished projects that need nothing else from the era, nor a techprint still to be found.
     public static List<ResearchProjectDef> EntryProjects(TechLevel level)
@@ -101,7 +100,7 @@ public static class EraTree
         var result = new List<ResearchProjectDef>();
         foreach (ResearchProjectDef project in MembersOf(level))
         {
-            if (!project.IsFinished && project.TechprintRequirementMet && !EraLock.HiddenByDifficulty(project) && !AnyInEra(project.prerequisites, level) && !AnyInEra(project.hiddenPrerequisites, level))
+            if (!project.IsFinished && project.TechprintRequirementMet && !EraLock.HiddenFromPlayer(project) && !AnyInEra(project.prerequisites, level) && !AnyInEra(project.hiddenPrerequisites, level))
                 result.Add(project);
         }
         result.SortBy(p => p.ResearchViewY);
@@ -120,7 +119,7 @@ public static class EraTree
         return false;
     }
 
-    // The era's projects its gateway waits for, before any the difficulty hides are left out.
+    // The era's projects its gateway waits for, before any hidden from the player are left out.
     public static List<ResearchProjectDef> RequiredFor(TechLevel level) => Required[(int)level];
 
     public static float TotalCost(TechLevel level) => Totals[(int)level];

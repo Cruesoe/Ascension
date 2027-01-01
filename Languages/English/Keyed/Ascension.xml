@@ -3,7 +3,7 @@
 
   <Ascension_NeedsGateway>Needs {0}, which opens the {1} era.</Ascension_NeedsGateway>
   <Ascension_NoGateway>Opens when the colony reaches the {0} era.</Ascension_NoGateway>
-  <Ascension_GatewayNeeds>Opens once every {0} project is finished, apart from gravtech and research that needs techprints or a mechanitor. {1} left:</Ascension_GatewayNeeds>
+  <Ascension_GatewayNeeds>Opens once every {0} project is finished, apart from gravtech and research that needs techprints, a mechanitor or a particular schematic. {1} left:</Ascension_GatewayNeeds>
   <Ascension_AndMore>and {0} more</Ascension_AndMore>
   <Ascension_EraMastered>{0} mastered</Ascension_EraMastered>
   <Ascension_EraLine_Neolithic>The first seeds are sown.</Ascension_EraLine_Neolithic>
@@ -16,6 +16,9 @@
   <Ascension_Continue>Continue</Ascension_Continue>
   <Ascension_StartQuestionTitle>Earlier eras</Ascension_StartQuestionTitle>
   <Ascension_StartQuestion>This scenario starts in the {0} era. Complete all research from earlier eras?\n\nIf you don't, it stays open to research at any time, and the next era's mastery needs it finished.</Ascension_StartQuestion>
+  <Ascension_Eras>Eras</Ascension_Eras>
+  <Ascension_ErasHint>Research opens one era at a time, each era ends in a mastery, and some quests wait for theirs. Turned off, every era's research is open from the start, in the order its prerequisites set, and there are no masteries or held quests. Costs by era still apply. Changes apply when you restart the game; start a new colony after changing it.</Ascension_ErasHint>
+  <Ascension_NeedsEras>Needs Eras turned on.</Ascension_NeedsEras>
   <Ascension_CostsHeading>Research cost by era</Ascension_CostsHeading>
   <Ascension_CostsHint>Each project's cost is multiplied by its era's multiplier.</Ascension_CostsHint>
   <Ascension_EraRow>{0}: {1} projects, {2} points</Ascension_EraRow>

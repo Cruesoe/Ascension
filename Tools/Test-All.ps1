@@ -44,6 +44,10 @@ foreach ($li in $loadFolders.SelectNodes('/loadFolders/v1.7/li')) {
     }
 }
 
+# Patches apply from the last folder to the first: Before must run first of all patches and After last
+$patching = @($loadFolders.SelectNodes('/loadFolders/v1.7/li') | ForEach-Object { $_.InnerText.Trim('/', ' ') } | Where-Object { Test-Path (Join-Path $root "$_\Patches") })
+if ($patching[0] -ne 'Common/After' -or $patching[-1] -ne 'Common/Before') { $failures.Add('LoadFolders.xml: Common/After must be the first folder with patches and Common/Before the last') }
+
 # Translation keys use the mod's prefix
 [xml]$keys = [IO.File]::ReadAllText((Join-Path $root 'Languages\English\Keyed\Ascension.xml'))
 foreach ($k in $keys.LanguageData.ChildNodes) { if ($k.NodeType -eq 'Element' -and -not $k.get_Name().StartsWith('Ascension_')) { $failures.Add("Translation key $($k.get_Name()) lacks the Ascension_ prefix") } }

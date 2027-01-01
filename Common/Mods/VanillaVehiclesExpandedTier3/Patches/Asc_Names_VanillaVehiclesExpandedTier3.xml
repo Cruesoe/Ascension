@@ -1,0 +1,530 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Badger" or defName="VVE_Badger_Blueprint"]/label</xpath>
+    <value>
+      <label>assault carrier</label>
+    </value>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Badger" or defName="VVE_Badger_Blueprint"]/description</xpath>
+    <from>the Badger</from>
+    <to>the assault carrier</to>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_BigRig" or defName="VVE_BigRig_Blueprint"]/label</xpath>
+    <value>
+      <label>freight truck</label>
+    </value>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_BigRig" or defName="VVE_BigRig_Blueprint"]/description</xpath>
+    <from>the Big Rig</from>
+    <to>the freight truck</to>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Burya" or defName="VVE_Burya_Blueprint"]/label</xpath>
+    <value>
+      <label>missile artillery truck</label>
+    </value>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Burya" or defName="VVE_Burya_Blueprint"]/description</xpath>
+    <from>the Burya</from>
+    <to>the missile artillery truck</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Burya" or defName="VVE_Burya_Blueprint"]/description</xpath>
+    <from>missiles, Burya</from>
+    <to>missiles, it</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Burya" or defName="VVE_Burya_Blueprint"]/description</xpath>
+    <from>fire, Burya</from>
+    <to>fire, it</to>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Cherokee" or defName="VVE_Cherokee_Blueprint"]/label</xpath>
+    <value>
+      <label>cargo helicopter</label>
+    </value>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Cherokee" or defName="VVE_Cherokee_Blueprint"]/description</xpath>
+    <from>the Cherokee</from>
+    <to>the cargo helicopter</to>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Goliath" or defName="VVE_Goliath_Blueprint"]/label</xpath>
+    <value>
+      <label>heavy siege pod</label>
+    </value>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Goliath" or defName="VVE_Goliath_Blueprint"]/description</xpath>
+    <from>deployment pod, Goliath</from>
+    <to>deployment pod, the heavy siege pod</to>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Hermano" or defName="VVE_Hermano_Blueprint"]/label</xpath>
+    <value>
+      <label>refrigerated truck</label>
+    </value>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Hermano" or defName="VVE_Hermano_Blueprint"]/description</xpath>
+    <from>the Hermano</from>
+    <to>the refrigerated truck</to>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Lightning" or defName="VVE_Lightning_Blueprint"]/label</xpath>
+    <value>
+      <label>supercar</label>
+    </value>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Lightning" or defName="VVE_Lightning_Blueprint"]/description</xpath>
+    <from>the Lightning</from>
+    <to>the supercar</to>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Louie" or defName="VVE_Louie_Blueprint"]/label</xpath>
+    <value>
+      <label>military helicopter</label>
+    </value>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Louie" or defName="VVE_Louie_Blueprint"]/description</xpath>
+    <from>the Louie</from>
+    <to>the military helicopter</to>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Marshal" or defName="VVE_Marshal_Blueprint"]/label</xpath>
+    <value>
+      <label>heavy tank</label>
+    </value>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Marshal" or defName="VVE_Marshal_Blueprint"]/description</xpath>
+    <from>the Marshal</from>
+    <to>the heavy tank</to>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Nomad" or defName="VVE_Nomad_Blueprint"]/label</xpath>
+    <value>
+      <label>off-road jeep</label>
+    </value>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Nomad" or defName="VVE_Nomad_Blueprint"]/description</xpath>
+    <from>the Nomad</from>
+    <to>the off-road jeep</to>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Paladin" or defName="VVE_Paladin_Blueprint"]/label</xpath>
+    <value>
+      <label>armored scout</label>
+    </value>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Paladin" or defName="VVE_Paladin_Blueprint"]/description</xpath>
+    <from>the Paladin</from>
+    <to>the armored scout</to>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Springbok" or defName="VVE_Springbok_Blueprint"]/label</xpath>
+    <value>
+      <label>vintage car</label>
+    </value>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Springbok" or defName="VVE_Springbok_Blueprint"]/description</xpath>
+    <from>the Springbok</from>
+    <to>the vintage car</to>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Udar" or defName="VVE_Udar_Blueprint"]/label</xpath>
+    <value>
+      <label>SPG</label>
+    </value>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Udar" or defName="VVE_Udar_Blueprint"]/description</xpath>
+    <from>the Udar</from>
+    <to>the SPG</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Udar" or defName="VVE_Udar_Blueprint"]/description</xpath>
+    <from>well-defended Udar</from>
+    <to>well-defended SPG</to>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_Louie"]/label</xpath>
+    <value>
+      <label>military helicopter</label>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_BigRigs"]/label</xpath>
+    <value>
+      <label>freight trucks</label>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_Cherokee"]/label</xpath>
+    <value>
+      <label>cargo helicopter</label>
+    </value>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_ClassicCars"]</xpath>
+    <from>the springbok</from>
+    <to>the vintage car</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_ClassicCars"]</xpath>
+    <from>a springbok</from>
+    <to>a vintage car</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_SuperCars"]</xpath>
+    <from>supercars such as the lightning</from>
+    <to>supercars</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_SuperCars"]</xpath>
+    <from>a lightning</from>
+    <to>a supercar</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_BattleTanks"]</xpath>
+    <from>the marshal</from>
+    <to>the heavy tank</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_BattleTanks"]</xpath>
+    <from>a marshal</from>
+    <to>a heavy tank</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_LightArmoredVehicles"]</xpath>
+    <from>the paladin or the badger</from>
+    <to>the armored scout or the assault carrier</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_LightArmoredVehicles"]</xpath>
+    <from>a paladin or badger</from>
+    <to>an armored scout or assault carrier</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_LightArmoredVehicles"]</xpath>
+    <from>the paladin or badger</from>
+    <to>the armored scout or assault carrier</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_OffroadJeeps"]</xpath>
+    <from>the nomad</from>
+    <to>the off-road jeep</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_OffroadJeeps"]</xpath>
+    <from>a nomad</from>
+    <to>an off-road jeep</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_Louie"]</xpath>
+    <from>a large transport helicopter called louie</from>
+    <to>a large transport helicopter</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_Louie"]</xpath>
+    <from>a louie wreck</from>
+    <to>a military helicopter wreck</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_Louie"]</xpath>
+    <from>the louie, a large transport helicopter</from>
+    <to>the military helicopter, a large transport helicopter</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_Louie"]</xpath>
+    <from>louie helicopter</from>
+    <to>military helicopter</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_BigRigs"]</xpath>
+    <from>the big rig or hermano</from>
+    <to>the freight truck or refrigerated truck</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_BigRigs"]</xpath>
+    <from>a big rig or hermano</from>
+    <to>a freight truck or refrigerated truck</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_BigRigs"]</xpath>
+    <from>big rig trucking</from>
+    <to>freight trucking</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_Cherokee"]</xpath>
+    <from>a dual-rotor cargo helicopter called cherokee</from>
+    <to>a dual-rotor cargo helicopter</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_Cherokee"]</xpath>
+    <from>a cherokee wreck</from>
+    <to>a cargo helicopter wreck</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_Cherokee"]</xpath>
+    <from>the cherokee, a dual-rotor cargo helicopter</from>
+    <to>a dual-rotor cargo helicopter</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_Cherokee"]</xpath>
+    <from>cherokee helicopter</from>
+    <to>cargo helicopter</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_SelfpropelledArtillery"]</xpath>
+    <from>the famous udar</from>
+    <to>the SPG</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_SelfpropelledArtillery"]</xpath>
+    <from>an udar</from>
+    <to>an SPG</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_SelfpropelledArtillery"]</xpath>
+    <from>the udar</from>
+    <to>the SPG</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_RocketArtillery"]</xpath>
+    <from>the burya</from>
+    <to>the missile artillery truck</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_RocketArtillery"]</xpath>
+    <from>a burya</from>
+    <to>a missile artillery truck</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_SiegePods"]</xpath>
+    <from>a goliath</from>
+    <to>a heavy siege pod</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/Vehicles.VehicleTurretDef[defName="Badger_MainTurret"]</xpath>
+    <from>badger chain gun</from>
+    <to>assault carrier chain gun</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/Vehicles.VehicleTurretDef[defName="Badger_MainTurret"]</xpath>
+    <from>a Badger Infantry Fighting Vehicle</from>
+    <to>an assault carrier</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/Vehicles.VehicleTurretDef[defName="Burya_MainTurret"]</xpath>
+    <from>on Burya</from>
+    <to>on missile artillery trucks</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/Vehicles.VehicleTurretDef[defName="Goliath_MilitaryTurret"]</xpath>
+    <from>goliath military turret</from>
+    <to>heavy siege pod military turret</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/Vehicles.VehicleTurretDef[defName="Goliath_MilitaryTurret"]</xpath>
+    <from>Goliath siegepods</from>
+    <to>heavy siege pods</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/Vehicles.VehicleTurretDef[defName="Goliath_SwarmTurret"]</xpath>
+    <from>goliath artillery</from>
+    <to>heavy siege pod artillery</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/Vehicles.VehicleTurretDef[defName="Marshal_MainTurret"]</xpath>
+    <from>Marshal tanks</from>
+    <to>heavy tanks</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/Vehicles.VehicleTurretDef[defName="Marshal_MountedTurret"]</xpath>
+    <from>a marshal tank</from>
+    <to>a heavy tank</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/Vehicles.VehicleTurretDef[defName="Paladin_MainTurret"]</xpath>
+    <from>paladin smoke</from>
+    <to>armored scout smoke</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/Vehicles.VehicleTurretDef[defName="Paladin_MainTurret"]</xpath>
+    <from>a Paladin LAV</from>
+    <to>an armored scout</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/Vehicles.VehicleTurretDef[defName="Udar_MainTurret"]</xpath>
+    <from>udar artillery</from>
+    <to>SPG artillery</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/Vehicles.VehicleTurretDef[defName="Udar_MainTurret"]</xpath>
+    <from>Usually mounted on Udar artillery</from>
+    <to>Usually mounted on SPGs</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ThingDef[defName="VVE_ClassicCarWreck"]</xpath>
+    <from>a Springbok</from>
+    <to>a vintage car</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ThingDef[defName="VVE_SupercarWreck"]</xpath>
+    <from>a Lightning</from>
+    <to>a supercar</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ThingDef[defName="VVE_BattleTankWreck"]</xpath>
+    <from>a Marshal</from>
+    <to>a heavy tank</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ThingDef[defName="VVE_LightArmoredVehicleWreck"]</xpath>
+    <from>a Paladin</from>
+    <to>an armored scout</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ThingDef[defName="VVE_OffroadJeepWreck"]</xpath>
+    <from>a Nomad</from>
+    <to>an off-road jeep</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ThingDef[defName="VVE_HelicopterWreck"]</xpath>
+    <from>a Louie</from>
+    <to>a military helicopter</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ThingDef[defName="VVE_TruckWreck"]</xpath>
+    <from>a Big Rig</from>
+    <to>a freight truck</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ThingDef[defName="VVE_ArtilleryWreck"]</xpath>
+    <from>an Udar</from>
+    <to>an SPG</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ThingDef[defName="VVE_CargoHelicopterWreck"]</xpath>
+    <from>a Cherokee</from>
+    <to>a cargo helicopter</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ThingDef[defName="VVE_RefrigeratedTruckWreck"]</xpath>
+    <from>a Hermano</from>
+    <to>a refrigerated truck</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ThingDef[defName="VVE_InfantryFightingVehicleWreck"]</xpath>
+    <from>a Badger</from>
+    <to>an assault carrier</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ThingDef[defName="VVE_RocketArtilleryWreck"]</xpath>
+    <from>a Burya</from>
+    <to>a missile artillery truck</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ThingDef[defName="VVE_SiegePodWreck"]</xpath>
+    <from>a Goliath</from>
+    <to>a heavy siege pod</to>
+  </Operation>
+
+</Patch>

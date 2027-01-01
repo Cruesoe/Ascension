@@ -122,6 +122,10 @@ public static class SettingsPage
         Listing_Standard listing = Listing;
         listing.Begin(view);
 
+        listing.CheckboxLabeled(Strings.Get("Eras"), ref settings.eras);
+        listing.Label(Strings.Get("ErasHint"));
+        bool eraSettings = settings.eras;
+        listing.GapLine();
         listing.Label(Strings.Get("CostsHeading"));
         listing.Label(Strings.Get("CostsHint"));
         foreach (EraRow row in eras)
@@ -138,6 +142,9 @@ public static class SettingsPage
             }
         }
         listing.GapLine();
+        float gatewaysTop = listing.CurHeight;
+        GUI.enabled = eraSettings;
+        GUI.color = eraSettings ? Color.white : Color.gray;
         listing.Label(Strings.Get("GatewaysHeading"));
         foreach (GatewayRow row in gateways)
         {
@@ -153,6 +160,8 @@ public static class SettingsPage
                     settings.gatewayCosts[row.defName] = value;
             }
         }
+        GUI.enabled = true;
+        NoteOff(listing, view.width, gatewaysTop, eraSettings);
         GUI.color = ColorLibrary.Yellow;
         listing.Label(Strings.Get("RestartNeeded"));
         GUI.color = Color.white;
@@ -165,6 +174,9 @@ public static class SettingsPage
         settings.inflationRate = Mathf.RoundToInt(Widgets.HorizontalSlider(rateLine.RightPart(0.65f), settings.inflationRate, 0f, AscensionSettings.MaxInflationRate, middleAlignment: true, roundTo: 1f));
 
         listing.GapLine();
+        float questsTop = listing.CurHeight;
+        GUI.enabled = eraSettings;
+        GUI.color = eraSettings ? Color.white : Color.gray;
         listing.Label(Strings.Get("QuestsHeading"));
         listing.Label(Strings.Get("QuestsHint"));
         QuestRow removed = null;
@@ -176,14 +188,14 @@ public static class SettingsPage
             Rect line = listing.GetRect(RowHeight);
             Rect check = new Rect(line.x, line.y + 3f, 24f, 24f);
             bool was = enabled;
-            Widgets.Checkbox(check.position, ref enabled);
+            Widgets.Checkbox(check.position, ref enabled, disabled: !eraSettings);
             Rect eraButton = new Rect(line.xMax - 150f - (row.added ? 34f : 0f), line.y, 150f, line.height);
             Rect label = new Rect(line.x + 30f, line.y, eraButton.x - line.x - 34f, line.height);
             Widgets.Label(label, row.label);
             TooltipHandler.TipRegion(label, row.quest);
-            if (Widgets.ButtonText(eraButton, eraNames[(int)era]))
+            if (Widgets.ButtonText(eraButton, eraNames[(int)era], active: eraSettings))
                 Find.WindowStack.Add(new FloatMenu(EraOptions(row)));
-            if (row.added && Widgets.ButtonImage(new Rect(line.xMax - 28f, line.y + 3f, 24f, 24f), TexButton.Delete))
+            if (row.added && eraSettings && Widgets.ButtonImage(new Rect(line.xMax - 28f, line.y + 3f, 24f, 24f), TexButton.Delete))
                 removed = row;
             if (was != enabled)
             {
@@ -199,12 +211,21 @@ public static class SettingsPage
         }
         Rect add = listing.GetRect(RowHeight);
         add.width = Mathf.Min(add.width, 200f);
-        if (Widgets.ButtonText(add, Strings.Get("AddQuest")))
+        if (Widgets.ButtonText(add, Strings.Get("AddQuest"), active: eraSettings))
             Find.WindowStack.Add(new Dialog_PickQuest());
+        GUI.enabled = true;
+        GUI.color = Color.white;
+        NoteOff(listing, view.width, questsTop, eraSettings);
 
         listing.End();
         viewHeight = listing.CurHeight + 20f;
         Widgets.EndScrollView();
+    }
+
+    private static void NoteOff(Listing_Standard listing, float width, float top, bool on)
+    {
+        if (!on)
+            TooltipHandler.TipRegion(new Rect(0f, top, width, listing.CurHeight - top), Strings.Get("NeedsEras"));
     }
 
     private static QuestHoldSetting Ensure(QuestRow row)
