@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- soldiers and rewards still have it; only crafting it goes -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="MeleeWeapon_LongSword"]/recipeMaker</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="MeleeWeapon_LongSword"]/recipeMaker</xpath>
+      <value>
+        <recipeMaker Inherit="False" IsNull="True" />
+      </value>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="Apparel_HatHood"]/label</xpath>
+    <value>
+      <label>plain hood</label>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="MeleeWeapon_Warhammer"]/label</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="MeleeWeapon_Warhammer"]/label</xpath>
+      <value>
+        <label>heavy warhammer</label>
+      </value>
+    </match>
+  </Operation>
+
+</Patch>

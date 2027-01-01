@@ -3,7 +3,7 @@
 
   <Ascension_NeedsGateway>Needs {0}, which opens the {1} era.</Ascension_NeedsGateway>
   <Ascension_NoGateway>Opens when the colony reaches the {0} era.</Ascension_NoGateway>
-  <Ascension_GatewayNeeds>Opens once every {0} project is finished, apart from gravtech and research that needs techprints or a mechanitor. {1} left:</Ascension_GatewayNeeds>
+  <Ascension_GatewayNeeds>Opens once every {0} project is finished, apart from gravtech and research that needs techprints, a mechanitor or a particular schematic. {1} left:</Ascension_GatewayNeeds>
   <Ascension_AndMore>and {0} more</Ascension_AndMore>
   <Ascension_EraMastered>{0} mastered</Ascension_EraMastered>
   <Ascension_EraLine_Neolithic>The first seeds are sown.</Ascension_EraLine_Neolithic>
