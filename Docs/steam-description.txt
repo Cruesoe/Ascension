@@ -16,6 +16,7 @@ Ascension is new and still a work in progress. Limited mod support at present. F
 [*]With Vanilla Factions Expanded - Tribals, a tribe that starts in the animal era has its own mastery, Animal Mastery, and masteries replace that mod's advancement rituals.
 [*]Neat Storage's shelves, crates and racks get medieval and industrial storage research, or use Reel's Expanded Storage's own storage research when that is loaded too. Neat Storage Fridge's fridges get a fridges project.
 [*]Medieval Overhaul's research joins the rest era by era, with its storage split between basic and rustic storage. With Medieval Overhaul: Adaptive Storage as well, the storage buildings it replaces are left out of the build menu.
+[*]With [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3414187030]World Tech Level[/url], the last era it allows has no mastery: in a world limited to medieval, Medieval Mastery is left out.
 [/list]
 
 [h2]Partner mod[/h2]

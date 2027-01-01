@@ -10,6 +10,7 @@ Climb through the ages. Ascension splits RimWorld's research into eras and makes
 - With Vanilla Factions Expanded - Tribals, a tribe that starts in the animal era has its own mastery, Animal Mastery, and masteries replace that mod's advancement rituals.
 - With Neat Storage, its shelves, crates and racks get medieval and industrial storage research, or use Reel's Expanded Storage's own storage research when that is loaded too, with the weaker of each pair of matching buildings left out of the build menu. Neat Storage Fridge's fridges get a fridges project.
 - With Medieval Overhaul, its research joins the rest era by era, and its storage is split between basic and rustic storage. With Medieval Overhaul: Adaptive Storage as well, the storage buildings it replaces are left out of the build menu.
+- With World Tech Level, the last era it allows has no mastery: in a world limited to medieval, Medieval Mastery is left out.
 
 ## Discord
 

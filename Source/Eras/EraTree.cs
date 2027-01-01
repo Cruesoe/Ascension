@@ -101,7 +101,7 @@ public static class EraTree
         var result = new List<ResearchProjectDef>();
         foreach (ResearchProjectDef project in MembersOf(level))
         {
-            if (!project.IsFinished && project.TechprintRequirementMet && !EraLock.HiddenByDifficulty(project) && !AnyInEra(project.prerequisites, level) && !AnyInEra(project.hiddenPrerequisites, level))
+            if (!project.IsFinished && project.TechprintRequirementMet && !EraLock.HiddenFromPlayer(project) && !AnyInEra(project.prerequisites, level) && !AnyInEra(project.hiddenPrerequisites, level))
                 result.Add(project);
         }
         result.SortBy(p => p.ResearchViewY);
@@ -120,7 +120,7 @@ public static class EraTree
         return false;
     }
 
-    // The era's projects its gateway waits for, before any the difficulty hides are left out.
+    // The era's projects its gateway waits for, before any hidden from the player are left out.
     public static List<ResearchProjectDef> RequiredFor(TechLevel level) => Required[(int)level];
 
     public static float TotalCost(TechLevel level) => Totals[(int)level];

@@ -12,11 +12,11 @@ public static class EraLock
 
     private static int version;
     private static int countedVersion = -1;
-    private static (TechLevel, bool, bool, bool, bool, bool) seenState;
+    private static (TechLevel, TechLevel, bool, bool, bool, bool, bool) seenState;
     private static readonly int[] Unfinished = new int[EraTree.LevelCount];
     private static readonly List<ResearchProjectDef>[] Required = new List<ResearchProjectDef>[EraTree.LevelCount];
 
-    // Lifetime: until research, the colony's era or the difficulty changes (version).
+    // Lifetime: until research, the colony's era, the world's limit or the difficulty changes (version).
     private static readonly Dictionary<ResearchProjectDef, (int version, string text)> Tips = new Dictionary<ResearchProjectDef, (int, string)>();
     private static readonly Dictionary<ResearchProjectDef, (int version, string text)> Progress = new Dictionary<ResearchProjectDef, (int, string)>();
 
@@ -34,26 +34,26 @@ public static class EraLock
     {
         Difficulty d = Find.Storyteller?.difficulty;
         var state = d == null
-            ? (ColonyEra.Current, true, true, true, true, true)
-            : (ColonyEra.Current, d.allowBigThreats, d.allowTraps, d.allowTurrets, d.allowMortars, d.allowExtremeWeatherIncidents);
+            ? (ColonyEra.Current, WorldLimit.Highest, true, true, true, true, true)
+            : (ColonyEra.Current, WorldLimit.Highest, d.allowBigThreats, d.allowTraps, d.allowTurrets, d.allowMortars, d.allowExtremeWeatherIncidents);
         if (state == seenState)
             return;
         seenState = state;
         Invalidate();
     }
 
-    // The game leaves these out of the research window, so nobody can choose them or what needs them.
-    public static bool HiddenByDifficulty(ResearchProjectDef project)
+    // The difficulty or World Tech Level leaves these out of the research window, so nobody can choose them or what needs them.
+    public static bool HiddenFromPlayer(ResearchProjectDef project)
     {
         Difficulty difficulty = Find.Storyteller?.difficulty;
-        return difficulty != null && Hidden(project, difficulty, new HashSet<ResearchProjectDef>());
+        return Hidden(project, difficulty, new HashSet<ResearchProjectDef>());
     }
 
     private static bool Hidden(ResearchProjectDef project, Difficulty difficulty, HashSet<ResearchProjectDef> seen)
     {
         if (project.IsFinished || !seen.Add(project))
             return false;
-        return !difficulty.AllowedBy(project.hideWhen) || AnyHidden(project.prerequisites, difficulty, seen) || AnyHidden(project.hiddenPrerequisites, difficulty, seen);
+        return (difficulty != null && !difficulty.AllowedBy(project.hideWhen)) || WorldLimit.Hides(project) || AnyHidden(project.prerequisites, difficulty, seen) || AnyHidden(project.hiddenPrerequisites, difficulty, seen);
     }
 
     private static bool AnyHidden(List<ResearchProjectDef> list, Difficulty difficulty, HashSet<ResearchProjectDef> seen)
@@ -73,7 +73,7 @@ public static class EraLock
         if (!EraTree.Ready || Current.Game == null || Faction.OfPlayerSilentFail == null)
             return false;
         if (EraTree.IsGateway(project, out _))
-            return !GatewayOpen(project);
+            return !GatewayOpen(project) || WorldLimit.HidesGateway(project);
         return LockedByEra(project);
     }
 
@@ -121,7 +121,7 @@ public static class EraLock
         for (int i = 0; i < EraTree.LevelCount; i++)
         {
             int n = 0;
-            Required[i] = EraTree.RequiredFor((TechLevel)i).FindAll(p => !HiddenByDifficulty(p));
+            Required[i] = EraTree.RequiredFor((TechLevel)i).FindAll(p => !HiddenFromPlayer(p));
             foreach (ResearchProjectDef project in Required[i])
             {
                 if (!project.IsFinished)

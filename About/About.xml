@@ -23,6 +23,8 @@ With Neat Storage, its shelves, crates and racks get medieval and industrial sto
 
 With Medieval Overhaul, its research joins the rest era by era, and its storage is split between basic and rustic storage. With Medieval Overhaul: Adaptive Storage as well, the storage buildings it replaces are left out of the build menu.
 
+With World Tech Level, the last era it allows has no mastery: in a world limited to medieval, Medieval Mastery is left out.
+
 Not compatible with the Progression or ProgressionLESS mods, Node Research, Pacing Manager, Research: Inflation or Research: Unified, which all change the same research.</description>
   <modDependencies>
     <li>
@@ -121,6 +123,7 @@ Not compatible with the Progression or ProgressionLESS mods, Node Research, Paci
     <li>vanillaquestsexpanded.deadlife</li>
     <li>vanillaquestsexpanded.dronefactory</li>
     <li>vanillaquestsexpanded.generator</li>
+    <li>m00nl1ght.WorldTechLevel</li>
     <li>CETeam.CombatExtended</li>
     <li>CETeam.CombatExtendedArmors</li>
     <li>CETeam.CombatExtendedGuns</li>
