@@ -283,6 +283,12 @@
 
   <Operation Class="Ascension.PatchOperation_ReplaceText">
     <xpath>/Defs/ResearchProjectDef[defName="VVE_Louie"]</xpath>
+    <from>a louie wreck</from>
+    <to>a military helicopter wreck</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_Louie"]</xpath>
     <from>the louie, a large transport helicopter</from>
     <to>the military helicopter, a large transport helicopter</to>
   </Operation>
@@ -315,6 +321,12 @@
     <xpath>/Defs/ResearchProjectDef[defName="VVE_Cherokee"]</xpath>
     <from>a dual-rotor cargo helicopter called cherokee</from>
     <to>a dual-rotor cargo helicopter</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_Cherokee"]</xpath>
+    <from>a cherokee wreck</from>
+    <to>a cargo helicopter wreck</to>
   </Operation>
 
   <Operation Class="Ascension.PatchOperation_ReplaceText">
