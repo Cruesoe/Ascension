@@ -2,7 +2,7 @@
 
 This is my take on [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3521297585]Progression[/url]. Research opens one era at a time, and each era ends in a mastery that takes the whole colony forward.
 
-Ascension is new and still a work in progress. Limited mod support at present. For now it's built to support [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3856237939]Our Little Colony[/url].
+Ascension is new and still a work in progress. Limited mod support at present. For now it's built to support the mod packs below.
 
 [h2]Features[/h2]
 [list]
@@ -17,6 +17,23 @@ Ascension is new and still a work in progress. Limited mod support at present. F
 [*]Neat Storage's shelves, crates and racks get medieval and industrial storage research, or use Reel's Expanded Storage's own storage research when that is loaded too. Neat Storage Fridge's fridges get a fridges project.
 [*]Medieval Overhaul's research joins the rest era by era, with its storage split between basic and rustic storage. With Medieval Overhaul: Adaptive Storage as well, the storage buildings it replaces are left out of the build menu. Research that needs one of its schematics never holds up a mastery or raises its cost. Its longsword takes the place of the base game's, and the warhammer and hood that share its names become the heavy warhammer and plain hood.
 [*]With [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3414187030]World Tech Level[/url], the last era it allows has no mastery: in a world limited to medieval, Medieval Mastery is left out.
+[/list]
+
+[h2]Mod packs[/h2]
+Ascension is the research mod in these packs:
+[list]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3798004429]Genesis[/url]: a large pack for an era-by-era game.
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3840371831]Genesis CE[/url]: Genesis with Combat Extended.
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3851814329]Exodus[/url]: everything all at once, with Ascension's eras turned off.
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3856237939]Our Little Colony[/url]: a peaceful colony builder.
+[/list]
+
+[h2]Recommended starts[/h2]
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3856249506]Ascension Scenarios[/url] has the recommended start for each pack:
+[list]
+[*][b]The Beginning[/b] for Genesis and Genesis CE. It needs Vanilla Factions Expanded - Tribals.
+[*][b]The Exile[/b] for Exodus.
+[*][b]A Fresh Start[/b] for Our Little Colony.
 [/list]
 
 [h2]Partner mod[/h2]
