@@ -188,6 +188,27 @@
     <to>well-defended SPG</to>
   </Operation>
 
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_Louie"]/label</xpath>
+    <value>
+      <label>military helicopter</label>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_BigRigs"]/label</xpath>
+    <value>
+      <label>freight trucks</label>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_Cherokee"]/label</xpath>
+    <value>
+      <label>cargo helicopter</label>
+    </value>
+  </Operation>
+
   <Operation Class="Ascension.PatchOperation_ReplaceText">
     <xpath>/Defs/ResearchProjectDef[defName="VVE_ClassicCars"]</xpath>
     <from>the springbok</from>
@@ -273,12 +294,6 @@
   </Operation>
 
   <Operation Class="Ascension.PatchOperation_ReplaceText">
-    <xpath>/Defs/ResearchProjectDef[defName="VVE_Louie"]</xpath>
-    <from>louie</from>
-    <to>military helicopter</to>
-  </Operation>
-
-  <Operation Class="Ascension.PatchOperation_ReplaceText">
     <xpath>/Defs/ResearchProjectDef[defName="VVE_BigRigs"]</xpath>
     <from>the big rig or hermano</from>
     <to>the freight truck or refrigerated truck</to>
@@ -297,12 +312,6 @@
   </Operation>
 
   <Operation Class="Ascension.PatchOperation_ReplaceText">
-    <xpath>/Defs/ResearchProjectDef[defName="VVE_BigRigs"]</xpath>
-    <from>big rigs</from>
-    <to>freight trucks</to>
-  </Operation>
-
-  <Operation Class="Ascension.PatchOperation_ReplaceText">
     <xpath>/Defs/ResearchProjectDef[defName="VVE_Cherokee"]</xpath>
     <from>a dual-rotor cargo helicopter called cherokee</from>
     <to>a dual-rotor cargo helicopter</to>
@@ -317,12 +326,6 @@
   <Operation Class="Ascension.PatchOperation_ReplaceText">
     <xpath>/Defs/ResearchProjectDef[defName="VVE_Cherokee"]</xpath>
     <from>cherokee helicopter</from>
-    <to>cargo helicopter</to>
-  </Operation>
-
-  <Operation Class="Ascension.PatchOperation_ReplaceText">
-    <xpath>/Defs/ResearchProjectDef[defName="VVE_Cherokee"]</xpath>
-    <from>cherokee</from>
     <to>cargo helicopter</to>
   </Operation>
 
