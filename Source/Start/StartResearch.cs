@@ -23,7 +23,7 @@ public static class StartResearch
 
     public static void Apply(GameComponent_Ascension game)
     {
-        if (!EraTree.Ready)
+        if (!AscensionMod.ErasOn || !EraTree.Ready)
             return;
         // set directly, as FinishProject would run other mods' completion hooks for every project
         Dictionary<ResearchProjectDef, float> progress = Progress(Find.ResearchManager);

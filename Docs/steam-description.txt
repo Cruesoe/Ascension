@@ -24,6 +24,7 @@ Ascension is new and still a work in progress. Limited mod support at present. F
 
 [h2]Settings[/h2]
 [list]
+[*][b]Eras[/b]: on by default. Turned off, every era's research is open from the start, in the order its prerequisites set, with no masteries or held quests. Costs by era still apply. Restart the game and start a new colony after changing it.
 [*][b]Research cost by era[/b]: a multiplier for each era's research costs. By default each era after Neolithic adds another 50%: 1.5 for Medieval, 2 for Industrial, up to 3.5 for Archotech.
 [*][b]Research inflation[/b]: each finished project raises the cost of every unfinished one by 1 to 5%, compounding. Off by default.
 [*][b]Mastery costs[/b]: each mastery's cost. Twice the dearest project of the era it leaves by default.

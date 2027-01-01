@@ -2,6 +2,8 @@
 <loadFolders>
   <v1.7>
     <li>/</li>
+    <!-- patches apply from the last folder to the first: After stays above every other folder with patches, Before below them -->
+    <li>Common/After</li>
     <!-- listed before Common so their patches apply after Common's research changes -->
     <li IfModActiveAll="reel.expanded.storage,sbz.neatstorage">Common/Mods/ReelsExpandedStorageNeatStorage</li>
     <li IfModActiveAll="reel.expanded.storage,sbz.neatstoragefridge">Common/Mods/ReelsExpandedStorageNeatStorageFridge</li>
@@ -41,6 +43,7 @@
     <li IfModActive="vanillaquestsexpanded.deadlife">Common/Mods/VanillaQuestsExpandedDeadlife</li>
     <li IfModActive="vanillaquestsexpanded.dronefactory">Common/Mods/VanillaQuestsExpandedDroneFactory</li>
     <li IfModActive="vanillaquestsexpanded.generator">Common/Mods/VanillaQuestsExpandedGenerator</li>
+    <li>Common/Before</li>
     <li>1.7</li>
   </v1.7>
 </loadFolders>

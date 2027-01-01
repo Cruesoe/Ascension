@@ -9,9 +9,13 @@ public class AscensionMod : Mod
 {
     public static AscensionSettings Settings;
 
+    // The setting as the game started; the research tree is built from it once.
+    public static bool ErasOn = true;
+
     public AscensionMod(ModContentPack content) : base(content)
     {
         Settings = GetSettings<AscensionSettings>();
+        ErasOn = Settings.eras;
         new Harmony("cruesoe.ascension").PatchAll(typeof(AscensionMod).Assembly);
     }
 

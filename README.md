@@ -7,6 +7,7 @@ Climb through the ages. Ascension splits RimWorld's research into eras and makes
 - Optional research inflation: each finished project raises the cost of the rest by 1 to 5%. Off by default.
 - Some quests wait for the right era, and any quest can be held until one.
 - A scenario that starts in a later era asks whether earlier eras' research comes finished or stays open.
+- Eras can be turned off in the mod settings: every era's research is then open from the start, in the order its prerequisites set, with no masteries or held quests. Costs by era still apply.
 - With Vanilla Factions Expanded - Tribals, a tribe that starts in the animal era has its own mastery, Animal Mastery, and masteries replace that mod's advancement rituals.
 - With Neat Storage, its shelves, crates and racks get medieval and industrial storage research, or use Reel's Expanded Storage's own storage research when that is loaded too, with the weaker of each pair of matching buildings left out of the build menu. Neat Storage Fridge's fridges get a fridges project.
 - With Medieval Overhaul, its research joins the rest era by era, and its storage is split between basic and rustic storage. With Medieval Overhaul: Adaptive Storage as well, the storage buildings it replaces are left out of the build menu.

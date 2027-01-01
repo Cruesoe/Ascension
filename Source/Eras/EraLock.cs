@@ -78,7 +78,7 @@ public static class EraLock
     }
 
     public static bool LockedByEra(ResearchProjectDef project) =>
-        EraTree.Ready && Current.Game != null && Faction.OfPlayerSilentFail != null && EraTree.Counts(project) && EraTree.EraOf(project) > ColonyEra.Current;
+        AscensionMod.ErasOn && EraTree.Ready && Current.Game != null && Faction.OfPlayerSilentFail != null && EraTree.Counts(project) && EraTree.EraOf(project) > ColonyEra.Current;
 
     public static bool GatewayOpen(ResearchProjectDef gateway)
     {

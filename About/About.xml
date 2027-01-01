@@ -17,6 +17,8 @@ Some quests wait for the right era: ancient complexes, monuments, guests and Ody
 
 When a scenario starts above the first era, you choose whether the research of earlier eras comes finished or stays open to research.
 
+Eras can be turned off in the mod settings: every era's research is then open from the start, in the order its prerequisites set, with no masteries or held quests. Costs by era still apply.
+
 With Vanilla Factions Expanded - Tribals, a tribe that starts in the animal era has its own mastery, Animal Mastery, and masteries replace that mod's advancement rituals.
 
 With Neat Storage, its shelves, crates and racks get medieval and industrial storage research, or use Reel's Expanded Storage's own storage research when that is loaded too, with the weaker of each pair of matching buildings left out of the build menu. Neat Storage Fridge's fridges get a fridges project.

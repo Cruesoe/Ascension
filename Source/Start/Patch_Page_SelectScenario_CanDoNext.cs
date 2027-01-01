@@ -11,7 +11,7 @@ public static class Patch_Page_SelectScenario_CanDoNext
     public static void Postfix(bool __result)
     {
         GameComponent_Ascension game = GameComponent_Ascension.Instance;
-        if (!__result || Current.Game == null || game == null || LongEventHandler.AnyEventNowOrWaiting || !EraTree.Ready)
+        if (!AscensionMod.ErasOn || !__result || Current.Game == null || game == null || LongEventHandler.AnyEventNowOrWaiting || !EraTree.Ready)
             return;
         TechLevel start = StartResearch.ScenarioLevel(Current.Game.Scenario);
         if (!EraTree.AnyBetweenAnimalAnd(start))
