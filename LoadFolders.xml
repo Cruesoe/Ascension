@@ -43,6 +43,8 @@
     <li IfModActive="vanillaquestsexpanded.deadlife">Common/Mods/VanillaQuestsExpandedDeadlife</li>
     <li IfModActive="vanillaquestsexpanded.dronefactory">Common/Mods/VanillaQuestsExpandedDroneFactory</li>
     <li IfModActive="vanillaquestsexpanded.generator">Common/Mods/VanillaQuestsExpandedGenerator</li>
+    <li IfModActive="OskarPotocki.VanillaVehiclesExpanded">Common/Mods/VanillaVehiclesExpanded</li>
+    <li IfModActive="OskarPotocki.VanillaVehiclesExpandedTier3">Common/Mods/VanillaVehiclesExpandedTier3</li>
     <li>Common/Before</li>
     <li>1.7</li>
   </v1.7>

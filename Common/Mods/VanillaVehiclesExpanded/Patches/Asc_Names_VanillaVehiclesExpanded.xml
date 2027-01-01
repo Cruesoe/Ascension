@@ -1,0 +1,417 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Mule" or defName="VVE_Mule_Blueprint"]/label</xpath>
+    <value>
+      <label>small truck</label>
+    </value>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Mule" or defName="VVE_Mule_Blueprint"]/description</xpath>
+    <from>the Mule</from>
+    <to>the small truck</to>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Roadrunner" or defName="VVE_Roadrunner_Blueprint"]/label</xpath>
+    <value>
+      <label>cargo pickup truck</label>
+    </value>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Roadrunner" or defName="VVE_Roadrunner_Blueprint"]/description</xpath>
+    <from>the Roadrunner</from>
+    <to>the cargo pickup truck</to>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Traveller" or defName="VVE_Traveller_Blueprint"]/label</xpath>
+    <value>
+      <label>makeshift car</label>
+    </value>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Traveller" or defName="VVE_Traveller_Blueprint"]/description</xpath>
+    <from>the Traveller</from>
+    <to>the makeshift car</to>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Wagon" or defName="VVE_Wagon_Blueprint"]/label</xpath>
+    <value>
+      <label>compact hatchback</label>
+    </value>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Wagon" or defName="VVE_Wagon_Blueprint"]/description</xpath>
+    <from>the Wagon</from>
+    <to>the compact hatchback</to>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Prowler" or defName="VVE_Prowler_Blueprint"]/label</xpath>
+    <value>
+      <label>off-roader</label>
+    </value>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Prowler" or defName="VVE_Prowler_Blueprint"]/description</xpath>
+    <from>the Prowler</from>
+    <to>the off-roader</to>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_BangBus" or defName="VVE_BangBus_Blueprint"]/label</xpath>
+    <value>
+      <label>minivan</label>
+    </value>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_BangBus" or defName="VVE_BangBus_Blueprint"]/description</xpath>
+    <from>the Bangbus</from>
+    <to>the minivan</to>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Snatcher" or defName="VVE_Snatcher_Blueprint"]/label</xpath>
+    <value>
+      <label>van</label>
+    </value>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Snatcher" or defName="VVE_Snatcher_Blueprint"]/description</xpath>
+    <from>the Snatcher</from>
+    <to>the van</to>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Dirtbike" or defName="VVE_Dirtbike_Blueprint"]/label</xpath>
+    <value>
+      <label>dirt bike</label>
+    </value>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Dirtbike" or defName="VVE_Dirtbike_Blueprint"]/description</xpath>
+    <from>the Dirtbike</from>
+    <to>the dirt bike</to>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Charley" or defName="VVE_Charley_Blueprint"]/label</xpath>
+    <value>
+      <label>motorcycle</label>
+    </value>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Charley" or defName="VVE_Charley_Blueprint"]/description</xpath>
+    <from>the Charley</from>
+    <to>the motorcycle</to>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Dinghy" or defName="VVE_Dinghy_Blueprint"]/label</xpath>
+    <value>
+      <label>small boat</label>
+    </value>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Dinghy" or defName="VVE_Dinghy_Blueprint"]/description</xpath>
+    <from>the Dingy</from>
+    <to>the small boat</to>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Trawler" or defName="VVE_Trawler_Blueprint"]/label</xpath>
+    <value>
+      <label>large boat</label>
+    </value>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Trawler" or defName="VVE_Trawler_Blueprint"]/description</xpath>
+    <from>the Trawler</from>
+    <to>the large boat</to>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Smuggler" or defName="VVE_Smuggler_Blueprint"]/label</xpath>
+    <value>
+      <label>airplane</label>
+    </value>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Smuggler" or defName="VVE_Smuggler_Blueprint"]/description</xpath>
+    <from>the Smuggler</from>
+    <to>the airplane</to>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Warbird" or defName="VVE_Warbird_Blueprint"]/label</xpath>
+    <value>
+      <label>fighter plane</label>
+    </value>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Warbird" or defName="VVE_Warbird_Blueprint"]/description</xpath>
+    <from>the Warbird</from>
+    <to>the fighter plane</to>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Mosquito" or defName="VVE_Mosquito_Blueprint"]/label</xpath>
+    <value>
+      <label>helicopter</label>
+    </value>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Mosquito" or defName="VVE_Mosquito_Blueprint"]/description</xpath>
+    <from>the Mosquito</from>
+    <to>the helicopter</to>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Frog" or defName="VVE_Frog_Blueprint"]/label</xpath>
+    <value>
+      <label>rocket pod</label>
+    </value>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Frog" or defName="VVE_Frog_Blueprint"]/description</xpath>
+    <from>the Frog</from>
+    <to>the rocket pod</to>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Toad" or defName="VVE_Toad_Blueprint"]/label</xpath>
+    <value>
+      <label>siege pod</label>
+    </value>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Toad" or defName="VVE_Toad_Blueprint"]/description</xpath>
+    <from>the Toad</from>
+    <to>the siege pod</to>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Highwayman" or defName="VVE_Highwayman_Blueprint"]/label</xpath>
+    <value>
+      <label>armored car</label>
+    </value>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Highwayman" or defName="VVE_Highwayman_Blueprint"]/description</xpath>
+    <from>the Highwayman</from>
+    <to>the armored car</to>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Tango" or defName="VVE_Tango_Blueprint"]/label</xpath>
+    <value>
+      <label>armored personnel carrier</label>
+    </value>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Tango" or defName="VVE_Tango_Blueprint"]/description</xpath>
+    <from>the Tango</from>
+    <to>the armored personnel carrier</to>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Wisent" or defName="VVE_Wisent_Blueprint"]/label</xpath>
+    <value>
+      <label>field carrier</label>
+    </value>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Wisent" or defName="VVE_Wisent_Blueprint"]/description</xpath>
+    <from>the Wisent</from>
+    <to>the field carrier</to>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Roadkill" or defName="VVE_Roadkill_Blueprint"]/label</xpath>
+    <value>
+      <label>light tank</label>
+    </value>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Roadkill" or defName="VVE_Roadkill_Blueprint"]/description</xpath>
+    <from>the Roadkill</from>
+    <to>the light tank</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Roadkill" or defName="VVE_Roadkill_Blueprint"]/description</xpath>
+    <from>A basic medium tank</from>
+    <to>A basic tank</to>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Bulldog" or defName="VVE_Bulldog_Blueprint"]/label</xpath>
+    <value>
+      <label>medium tank</label>
+    </value>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Bulldog" or defName="VVE_Bulldog_Blueprint"]/description</xpath>
+    <from>the Bulldog</from>
+    <to>the medium tank</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Bulldog" or defName="VVE_Bulldog_Blueprint"]/description</xpath>
+    <from>A general main battle tank</from>
+    <to>A main battle tank</to>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Bunsen" or defName="VVE_Bunsen_Blueprint"]/label</xpath>
+    <value>
+      <label>flame tank</label>
+    </value>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Bunsen" or defName="VVE_Bunsen_Blueprint"]/description</xpath>
+    <from>the Bunsen</from>
+    <to>the flame tank</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Bunsen" or defName="VVE_Bunsen_Blueprint"]/description</xpath>
+    <from>A basic light tank</from>
+    <to>A basic tank</to>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Scytheman" or defName="VVE_Scytheman_Blueprint"]/label</xpath>
+    <value>
+      <label>rocket artillery</label>
+    </value>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/*[self::Vehicles.VehicleDef or self::Vehicles.VehicleBuildDef][defName="VVE_Scytheman" or defName="VVE_Scytheman_Blueprint"]/description</xpath>
+    <from>the Scytheman</from>
+    <to>the rocket artillery</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_BasicVehicles"]</xpath>
+    <from>prowler buggy to roadkill single-person tanks</from>
+    <to>off-roader to light tank</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_ComplexVehicles"]</xpath>
+    <from>wagons, roadrunners and snatchers</from>
+    <to>hatchbacks, cargo pickup trucks and vans</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_AerialVehicles"]</xpath>
+    <from>a mosquito helicopter and a smuggler cargo airplane</from>
+    <to>a helicopter and an airplane</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_CombatVehicles"]</xpath>
+    <from>bulldog battle tanks, tango armored personnel carriers and warbird combat airplanes</from>
+    <to>medium tanks, armored personnel carriers and fighter planes</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/Vehicles.VehicleTurretDef[defName="VVE_Bunsen_MainTurret"]</xpath>
+    <from>on bunsen tanks</from>
+    <to>on flame tanks</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/Vehicles.VehicleTurretDef[defName="VVE_Bunsen_MainTurret"]</xpath>
+    <from>infantry, bunsen flamethrower struggles</from>
+    <to>infantry, the flamethrower struggles</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/Vehicles.VehicleTurretDef[defName="VVE_Bunsen_MainTurret"]</xpath>
+    <from>bunsen flamethrower</from>
+    <to>flame tank flamethrower</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/Vehicles.VehicleTurretDef[defName="Highwayman_MainTurret"]</xpath>
+    <from>highwayman turret</from>
+    <to>armored car turret</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/Vehicles.VehicleTurretDef[defName="Roadkill_MainTurret"]</xpath>
+    <from>roadkill cannon</from>
+    <to>light tank cannon</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/Vehicles.VehicleTurretDef[defName="Roadkill_MainTurret"]</xpath>
+    <from>Roadkill tanks</from>
+    <to>light tanks</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/Vehicles.VehicleTurretDef[defName="Toad_MainTurret"]</xpath>
+    <from>toad artillery</from>
+    <to>siege pod artillery</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/Vehicles.VehicleTurretDef[defName="Toad_MainTurret"]</xpath>
+    <from>Toad siege pods</from>
+    <to>siege pods</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/Vehicles.VehicleTurretDef[defName="Bulldog_MainTurret"]</xpath>
+    <from>bulldog cannon</from>
+    <to>medium tank cannon</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/Vehicles.VehicleTurretDef[defName="Bulldog_MainTurret"]</xpath>
+    <from>Bulldog tanks</from>
+    <to>medium tanks</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/Vehicles.VehicleTurretDef[defName="Tango_MainTurret"]</xpath>
+    <from>tango autocannon</from>
+    <to>armored personnel carrier autocannon</to>
+  </Operation>
+
+  <Operation Class="Ascension.PatchOperation_ReplaceText">
+    <xpath>/Defs/Vehicles.VehicleTurretDef[defName="Tango_MainTurret"]</xpath>
+    <from>a Tango APC</from>
+    <to>an armored personnel carrier</to>
+  </Operation>
+
+</Patch>
